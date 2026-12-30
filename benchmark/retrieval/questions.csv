@@ -1,0 +1,59 @@
+id,category,answerable,question,example_pmids
+q01,weight,yes,How much weight loss does once-weekly semaglutide 2.4 mg achieve at 68 weeks in adults with overweight or obesity without diabetes?,33567185
+q02,weight,yes,What happens to body weight after discontinuing once-weekly semaglutide?,35441470 33755728
+q03,weight,yes,How does once-weekly semaglutide compare with daily liraglutide for weight loss in adults with overweight or obesity?,35015037
+q04,weight,yes,What mean weight loss was achieved with tirzepatide 15 mg in adults with obesity?,35658024
+q05,weight,yes,"Which leads to more weight loss in obesity, tirzepatide or semaglutide?",40353578
+q06,weight,yes,What is the efficacy of once-weekly semaglutide for weight management in adolescents with obesity?,36322838
+q07,weight,yes,What is the efficacy of liraglutide for weight management in children under 12 years with obesity?,39258838
+q08,weight,yes,How much weight loss does once-weekly semaglutide achieve as an adjunct to intensive behavioural therapy?,33625476
+q09,weight,yes,How much weight do people with type 2 diabetes lose on semaglutide 2.4 mg?,33667417
+q10,weight,yes,What weight loss is achieved with once-daily oral non-peptide GLP-1 receptor agonists in adults with obesity?,37351564
+q11,weight,yes,Does tirzepatide produce additional weight loss following an intensive lifestyle intervention?,37840095
+q12,cardiovascular,yes,Does semaglutide reduce major adverse cardiovascular events in adults with overweight or obesity without diabetes?,37952131
+q13,cardiovascular,yes,Does oral semaglutide reduce cardiovascular events in adults with type 2 diabetes?,31185157 40162642
+q14,cardiovascular,yes,Did liraglutide reduce cardiovascular mortality in adults with type 2 diabetes?,27295427
+q15,cardiovascular,yes,Does dulaglutide reduce cardiovascular events in adults with type 2 diabetes predominantly without established cardiovascular disease?,31189511
+q16,cardiovascular,yes,Did once-weekly exenatide reduce major adverse cardiovascular events compared with placebo in type 2 diabetes?,28910237
+q17,cardiovascular,yes,How did tirzepatide compare with dulaglutide for cardiovascular outcomes?,41406444
+q18,cardiovascular,yes,What is the cardiovascular safety of lixisenatide in patients with type 2 diabetes and a recent acute coronary syndrome?,26630143
+q19,cardiovascular,yes,Does empagliflozin reduce all-cause and cardiovascular mortality in adults with type 2 diabetes and established cardiovascular disease?,26378978
+q20,cardiovascular,yes,Does semaglutide improve walking distance in patients with symptomatic peripheral artery disease and type 2 diabetes?,40169145
+q21,kidney,yes,Does semaglutide slow the decline of kidney function in diabetic kidney disease?,38785209
+q22,kidney,yes,Does dapagliflozin slow chronic kidney disease progression in patients without diabetes?,32970396
+q23,kidney,yes,Does canagliflozin reduce the risk of kidney failure?,30990260
+q24,kidney,yes,Does empagliflozin benefit patients with chronic kidney disease who have low or no albuminuria?,36331190
+q25,heart failure,yes,Does dapagliflozin improve clinical outcomes in patients with heart failure and reduced ejection fraction?,31535829
+q26,heart failure,yes,Do SGLT2 inhibitors improve outcomes in heart failure with ejection fraction >40%?,34449189 36027570
+q27,heart failure,yes,Does semaglutide improve symptoms in patients with obesity and heart failure with preserved ejection fraction?,37622681
+q28,heart failure,yes,What effect does tirzepatide have on worsening heart failure in people with obesity?,39555826
+q29,other conditions,yes,Does semaglutide achieve resolution of steatohepatitis without worsening of liver fibrosis?,33185364 40305708
+q30,other conditions,yes,Does tirzepatide reduce the severity of sleep apnoea?,38912654
+q31,other conditions,yes,Does semaglutide relieve knee pain from osteoarthritis?,39476339
+q32,other conditions,yes,Does exenatide slow the progression of Parkinson's disease?,23728174
+q33,other conditions,yes,Has liraglutide demonstrated cognitive or neuroprotective benefits in Alzheimer's disease?,23158895
+q34,other conditions,yes,Are GLP-1 receptor agonists effective for smoking cessation?,33831213 42189538
+q35,other conditions,yes,Does semaglutide reduce alcohol consumption in adults with alcohol use disorder?,39937469
+q36,other conditions,yes,Do GLP-1 receptor agonists reduce antipsychotic-induced weight gain?,40506208
+q37,other conditions,yes,Do GLP-1 receptor agonists improve menstrual regularity or androgen levels in women with polycystic ovary syndrome?,18460557
+q38,other conditions,yes,Is liraglutide effective for weight management in patients with Prader-Willi syndrome?,36181471
+q39,blood glucose,yes,"Which lowers HbA1c more, semaglutide or dulaglutide?",29397376
+q40,blood glucose,yes,Does tirzepatide lower HbA1c more than semaglutide 1 mg?,34170647
+q41,blood glucose,yes,How does tirzepatide compare with basal insulin for body weight and hypoglycaemia risk in type 2 diabetes?,34370970
+q42,blood glucose,yes,Is oral semaglutide better than sitagliptin at lowering HbA1c?,30903796
+q43,blood glucose,yes,Is there any benefit to adding liraglutide to insulin in type 1 diabetes?,25838513
+q44,safety,yes,Does semaglutide increase the risk of diabetic retinopathy progression or complications?,29178519
+q45,safety,yes,Are GLP-1 receptor agonists associated with an increased risk of acute pancreatitis?,24485345
+q46,safety,yes,Do GLP-1 receptor agonists increase the risk of gallbladder or biliary disease?,31399438
+q47,safety,yes,Does canagliflozin increase the risk of lower-limb amputation?,28605608
+q48,safety,yes,What is the risk of diabetic ketoacidosis with SGLT2 inhibitors?,
+q49,safety,yes,"What is the incidence of nausea and vomiting with semaglutide, and how often do they lead to treatment discontinuation?",34514682
+q50,safety,yes,Do SGLT2 inhibitors increase the risk of genital mycotic infections?,24517339
+q51,unanswerable,no,Are there clinical data on the safety of semaglutide during lactation or breastfeeding?,
+q52,unanswerable,no,Is first-trimester GLP-1 receptor agonist exposure associated with an increased risk of congenital malformations?,
+q53,unanswerable,no,Does semaglutide improve hidradenitis suppurativa?,
+q56,unanswerable,no,Do GLP-1 receptor agonists reduce asthma exacerbations?,
+q57,unanswerable,no,Do GLP-1 receptor agonists reduce the risk of glaucoma?,
+q58,unanswerable,no,Does semaglutide reduce relapses in multiple sclerosis?,
+q59,unanswerable,no,Does tirzepatide slow the progression of Parkinson's disease?,
+q60,unanswerable,no,How much weight loss does tirzepatide achieve in adolescents with obesity without diabetes?,
