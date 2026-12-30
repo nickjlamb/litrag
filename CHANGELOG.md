@@ -12,6 +12,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Fixed
 
+- **Long abstracts are now embedded in full** (`index.py`): `all-MiniLM-L6-v2` drops everything past 256 tokens, so 14 of the 15 sample abstracts were indexed without their endings (53% of all tokens). Passages are now embedded in overlapping windows and averaged into one vector. The published faithfulness benchmark is unaffected, as it does not use retrieval.
+- `get_or_build_index` rebuilds when the corpus, model or window setting changes. Previously it returned whatever index was already on disk, even for a different corpus.
 - `faithfulness.grade_support` now runs on both anthropic SDK 0.x and 1.x (1.x removed the `temperature` kwarg from `messages.create`; it is now passed only where supported) — fixes fresh installs that resolve to SDK >= 1.0.
 
 ## [0.2.0] - 2026-08-28
