@@ -23,6 +23,8 @@ The model must return, for every claim it makes, a **verbatim quote** from a ret
 
 Embedding and retrieval run fully local (Hugging Face `sentence-transformers` + FAISS — no managed vector-DB key). Only generation and the judge call an LLM API.
 
+The embedding model reads only 256 tokens at a time, less than most structured abstracts, so longer passages are embedded in overlapping windows and averaged. Results and conclusions are searchable, not just the background.
+
 ## The benchmark
 
 61 hand-labelled claims over the sample corpus, each labelled twice — does the *cited quote* exist verbatim, and does the *passage* support the *claim* — scored against the faithfulness metrics of RAGAS and DeepEval with the same Claude judge model for all three systems. Full methodology, per-case error analysis, and caveats in [`benchmark/`](benchmark/).
@@ -148,7 +150,7 @@ The pipeline is implemented in LangChain; [docs/framework-notes.md](docs/framewo
 
 - [x] **Live corpus ingestion** — pull fresh abstracts from PubMed via the [PubCrawl](https://www.pharmatools.ai/pubcrawl) MCP server (with an NCBI E-utilities fallback) instead of the static sample — see [Live ingestion via PubCrawl](#live-ingestion-via-pubcrawl)
 - [ ] **LlamaIndex variant** — a small `rag_llamaindex.py` so the framework comparison is code, not prose
-- [x] **Benchmark the eval** — score the faithfulness judge against RAGAS and DeepEval faithfulness metrics on a labelled claim set — see [benchmark/](benchmark/) and [How it benchmarks](#how-it-benchmarks)
+- [x] **Benchmark the eval** — score the faithfulness judge against RAGAS and DeepEval faithfulness metrics on a labelled claim set — see [benchmark/](benchmark/) and [The benchmark](#the-benchmark)
 - [ ] **Larger corpora** — beyond one drug: multi-topic corpora and retrieval quality metrics (recall@k against known-relevant PMIDs)
 - [ ] **CLI** — `litrag ask "..."` entry point with `--corpus` and `--judge` flags
 
