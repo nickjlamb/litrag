@@ -6,9 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-30
+
+**Upgrading:** the first run after updating rebuilds your saved index once. Retrieval results may change, because long abstracts are now searched in full.
+
 ### Added
 
 - **Faithfulness benchmark** (`benchmark/`): 61-claim hand-labelled set over the sample corpus (support level x quote status, incl. fabricated-quote cases) and a harness scoring LitRAG's two-stage judge against RAGAS and DeepEval faithfulness metrics with the same Claude judge model. Offline `--dry-run` validates the dataset without an API key; results land in `benchmark/results/`. First run: LitRAG 0.984 accuracy / 1.000 hallucination recall vs RAGAS 0.934 / 0.912 and DeepEval 0.803 / 0.647 — full error analysis in `benchmark/README.md`.
+
+### Changed
+
+- README leads with the faithfulness benchmark and explains how long abstracts are embedded.
 
 ### Fixed
 
@@ -39,6 +47,7 @@ First tagged release.
 - **Docs**: README with architecture diagram and quick start; from-the-build LangChain vs LlamaIndex framework notes (`docs/framework-notes.md`); contributing guide; issue and PR templates; `CITATION.cff`.
 - **CI**: GitHub Actions workflow running `pytest` and `ruff check` on Python 3.10, 3.11, and 3.12.
 
-[Unreleased]: https://github.com/nickjlamb/litrag/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/nickjlamb/litrag/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/nickjlamb/litrag/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/nickjlamb/litrag/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/nickjlamb/litrag/releases/tag/v0.1.0
