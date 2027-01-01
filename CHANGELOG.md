@@ -6,6 +6,27 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.4.0] - 2027-01-01
+
+**Upgrading:** run `pip install -r requirements.txt` again. `faithfulness.VERDICT_TOOL` is now `VERDICT_SCHEMA`.
+
+### Added
+
+- **Optional Voyage search model** (`index.py`): set `LITRAG_EMBEDDING_MODEL=voyage-4-large`. The default is still local and needs no key.
+- **Retrieval comparison** (`benchmark/retrieval/`): six search systems on 58 questions, with a protocol frozen before any system was run. Results are provisional until the labels have been checked for consistency.
+- `--judge-model` for the faithfulness benchmark. It defaults to the model behind the published figures.
+
+### Changed
+
+- **Generation and judging now use `claude-sonnet-5-6`** instead of `claude-sonnet-4-6`. Newer Claude models reject forced tool use, so both steps now use the API's JSON schema output. Output limits are higher, because they now include the model's thinking. On the 61-claim benchmark the judge's accuracy is unchanged at 0.984, but its one error is now a missed unfaithful claim instead of a false alarm (recall 0.971, was 1.000); see `benchmark/README.md`.
+- The generation prompt asks for each quote as one continuous span, with no ellipsis.
+
+### Fixed
+
+- **Shortened quotes are no longer called fabricated.** A quote joined with "…" is located when every part is in the source, in order.
+- **The judge now sees the source's title**, as the answering model does. Claims that named a trial were marked down when the name was only in the title.
+- An answer or verdict that hits the output limit now raises an error.
+
 ## [0.3.0] - 2026-12-30
 
 **Upgrading:** the first run after updating rebuilds your saved index once. Retrieval results may change, because long abstracts are now searched in full.
@@ -47,7 +68,8 @@ First tagged release.
 - **Docs**: README with architecture diagram and quick start; from-the-build LangChain vs LlamaIndex framework notes (`docs/framework-notes.md`); contributing guide; issue and PR templates; `CITATION.cff`.
 - **CI**: GitHub Actions workflow running `pytest` and `ruff check` on Python 3.10, 3.11, and 3.12.
 
-[Unreleased]: https://github.com/nickjlamb/litrag/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/nickjlamb/litrag/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/nickjlamb/litrag/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/nickjlamb/litrag/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/nickjlamb/litrag/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/nickjlamb/litrag/releases/tag/v0.1.0

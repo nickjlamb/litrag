@@ -21,13 +21,13 @@ The model must return, for every claim it makes, a **verbatim quote** from a ret
 1. **Locate** — a deterministic string check (normalize + fuzzy match) confirms the quote really exists in the source. A fabricated quote is caught here, for free, before any judge is called.
 2. **Judge** — an LLM-as-judge grades whether the located passage actually *supports* the claim: `supports` / `partial` / `contradicts` / `not_found`.
 
-Embedding and retrieval run fully local (Hugging Face `sentence-transformers` + FAISS — no managed vector-DB key). Only generation and the judge call an LLM API.
+By default, embedding and retrieval run fully local (Hugging Face `sentence-transformers` + FAISS — no managed vector-DB key). Only generation and the judge call an LLM API.
 
 The embedding model reads only 256 tokens at a time, less than most structured abstracts, so longer passages are embedded in overlapping windows and averaged. Results and conclusions are searchable, not just the background.
 
 ## The benchmark
 
-61 hand-labelled claims over the sample corpus, each labelled twice — does the *cited quote* exist verbatim, and does the *passage* support the *claim* — scored against the faithfulness metrics of RAGAS and DeepEval with the same Claude judge model for all three systems. Full methodology, per-case error analysis, and caveats in [`benchmark/`](benchmark/).
+61 hand-labelled claims over the sample corpus, each labelled twice — does the *cited quote* exist verbatim, and does the *passage* support the *claim* — scored against the faithfulness metrics of RAGAS and DeepEval with the same Claude judge model for all three systems. Full methodology, per-case error analysis, and caveats in [`benchmark/`](benchmark/). These figures are from August 2026 with `claude-sonnet-4-6` as the judge; LitRAG itself now uses `claude-sonnet-5-6`.
 
 | | LitRAG | RAGAS | DeepEval |
 |---|---|---|---|
@@ -49,7 +49,7 @@ The separating case is a *true* claim citing a *fabricated* quote: both framewor
   <img src="docs/architecture-light.svg" alt="LitRAG architecture: a local ingest and retrieval stage (corpus → passages with provenance → FAISS) feeds an LLM generation step whose every claim carries a verbatim quote; each claim then passes a two-stage faithfulness eval — a deterministic quote locator that flags fabricated quotes without a judge call, then an LLM-as-judge that grades support from the passage only." width="100%">
 </picture>
 
-Built on [LangChain](https://python.langchain.com/) (orchestration), [Hugging Face sentence-transformers](https://www.sbert.net/) (embeddings), and [FAISS](https://github.com/facebookresearch/faiss) (vector store). The judge deliberately drops to the raw [Anthropic SDK](https://github.com/anthropics/anthropic-sdk-python) for forced tool use and prompt caching — see [Framework notes](docs/framework-notes.md) for why.
+Built on [LangChain](https://python.langchain.com/) (orchestration), [Hugging Face sentence-transformers](https://www.sbert.net/) (embeddings), and [FAISS](https://github.com/facebookresearch/faiss) (vector store). The judge deliberately drops to the raw [Anthropic SDK](https://github.com/anthropics/anthropic-sdk-python) for schema-checked JSON and prompt caching — see [Framework notes](docs/framework-notes.md) for why.
 
 ## Quick start
 
@@ -90,6 +90,14 @@ ANSWER: The provided passages do not address dementia or cognitive decline. ...
 ```bash
 python index.py    # builds the index and runs a sample similarity search, fully local
 ```
+
+**Hosted search model (optional).** Voyage's `voyage-4-large` can replace the local model. Add `VOYAGE_API_KEY` to `.env`, then:
+
+```bash
+LITRAG_EMBEDDING_MODEL=voyage-4-large python demo.py
+```
+
+This sends your passages and questions to Voyage. Without a card on the account, Voyage's rate limits make large corpora slow to index.
 
 ## Live ingestion via PubCrawl
 
@@ -137,14 +145,14 @@ The locator + judge design is not original to this repo: it is ported from a coo
 
 A single LLM-as-judge can be argued with; a string match can't. Requiring a verbatim quote per claim turns hallucination detection into two cheap, complementary checks:
 
-- **The locator is unspoofable.** If the model invents a quote, `rapidfuzz.partial_ratio` against the retrieved passages fails, and the claim is flagged as `hallucinated_quote` without spending a judge call. Paraphrases below the 90-point threshold are rejected too — verbatim means verbatim.
-- **The judge grades only from the passage.** With the quote located, the judge answers a narrower, easier question: does *this passage* support *this claim*? It's forbidden from using outside knowledge, forced into a structured verdict via tool use, and the passage block is prompt-cached so grading many claims against one source is cheap.
+- **The locator is unspoofable.** If the model invents a quote, `rapidfuzz.partial_ratio` against the retrieved passages fails, and the claim is flagged as `hallucinated_quote` without spending a judge call. Paraphrases below the 90-point threshold are rejected too — verbatim means verbatim. A quote shortened with "…" passes only if every part is in the source, in order.
+- **The judge grades only from the passage.** With the quote located, the judge answers a narrower, easier question: does *this passage* support *this claim*? It's forbidden from using outside knowledge, held to a fixed JSON verdict, and the passage block is prompt-cached so grading many claims against one source is cheap.
 
 An answer that honestly abstains ("the sources don't say") makes no claims and is grounded by definition.
 
 ## Framework notes
 
-The pipeline is implemented in LangChain; [docs/framework-notes.md](docs/framework-notes.md) is an honest, from-the-build write-up of where the framework earned its keep (`Document` metadata plumbing, `with_structured_output`) and where the project dropped to the raw SDK on purpose (the judge needs forced tool use + per-block prompt caching that the abstraction hides). It also maps the design onto LlamaIndex primitive-by-primitive and explains why swapping frameworks isn't a free lunch here.
+The pipeline is implemented in LangChain; [docs/framework-notes.md](docs/framework-notes.md) is an honest, from-the-build write-up of where the framework earned its keep (`Document` metadata plumbing, `with_structured_output`) and where the project dropped to the raw SDK on purpose (the judge needs per-block prompt caching that the abstraction hides). It also maps the design onto LlamaIndex primitive-by-primitive and explains why swapping frameworks isn't a free lunch here.
 
 ## Roadmap
 

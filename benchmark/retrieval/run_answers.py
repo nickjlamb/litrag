@@ -3,6 +3,9 @@
 Uses LitRAG's own prompt, answer format, models and citation check. Each answer is saved as
 it finishes, so a stopped run can resume. Needs ANTHROPIC_API_KEY in .env.
 
+The saved answers came from LitRAG v0.3.0. Later versions use a different model, prompt and
+citation check, so check out the tag `retrieval-answers` to make new ones. --summary works anywhere.
+
     python benchmark/retrieval/run_answers.py --limit 1    # trial: one question per system
     python benchmark/retrieval/run_answers.py              # the rest
     python benchmark/retrieval/run_answers.py --summary    # results so far, no API calls
@@ -164,6 +167,11 @@ def main() -> None:
     OUT.mkdir(exist_ok=True)
     if args.summary:
         return summarise(questions)
+
+    import rag
+
+    if rag.GEN_MODEL != "claude-sonnet-4-6":
+        raise SystemExit("This LitRAG version differs from the one tested. Check out the tag retrieval-answers.")
 
     rankings = {s: json.loads((HERE / "rankings" / f"{s}.json").read_text()) for s in SYSTEMS}
     jobs = [

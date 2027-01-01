@@ -14,12 +14,15 @@ unspoofable string check in front of an LLM judge that grades ONLY from the pass
 
 from __future__ import annotations
 
+import json
 import re
 
 from rapidfuzz import fuzz
 
-JUDGE_MODEL = "claude-sonnet-4-6"
+JUDGE_MODEL = "claude-sonnet-5-6"
+JUDGE_MAX_TOKENS = 4096  # includes the model's thinking
 FUZZY_THRESHOLD = 90.0
+_ELLIPSIS = re.compile(r"\[?(?:\.\s?\.\s?\.|…)\]?")
 
 
 def _norm(s: str) -> str:
@@ -27,17 +30,40 @@ def _norm(s: str) -> str:
     return re.sub(r"\s+", " ", s or "").strip().casefold()
 
 
+def _find(text: str, source: str, start: int, threshold: float) -> tuple[float, int]:
+    """Best match for ``text`` in ``source`` from ``start`` on: (score, end position)."""
+    at = source.find(text, start)
+    if at >= 0:
+        return 100.0, at + len(text)
+    # Short fragments match by chance too easily, so they must be exact.
+    if len(text.split()) < 5:
+        return 0.0, start
+    hit = fuzz.partial_ratio_alignment(text, source[start:], score_cutoff=threshold)
+    return (float(hit.score), start + hit.dest_end) if hit else (0.0, start)
+
+
 def locate(quote: str, source: str, threshold: float = FUZZY_THRESHOLD) -> dict:
     """Locate ``quote`` in ``source``; return {"found", "score"}.
 
     Exact (normalized) substring first, then a fuzzy ``partial_ratio`` fallback tolerant
     of OCR/whitespace drift. The threshold stops paraphrases from passing as verbatim.
+
+    A quote shortened with an ellipsis is located when every part is in the source, in
+    the same order. The judge still reads the full passage, including what was left out.
     """
     nq, ns = _norm(quote), _norm(source)
     if not nq:
         return {"found": False, "score": 0.0}
     if nq in ns:
         return {"found": True, "score": 100.0}
+    parts = [p for p in (part.strip(" .,;:") for part in _ELLIPSIS.split(nq)) if p]
+    if len(parts) > 1:
+        scores, position = [], 0
+        for part in parts:
+            score, position = _find(part, ns, position, threshold)
+            scores.append(score)
+        if min(scores) >= threshold:
+            return {"found": True, "score": min(scores)}
     score = float(fuzz.partial_ratio(nq, ns))
     return {"found": score >= threshold, "score": score}
 
@@ -47,7 +73,7 @@ def locate_quote(quote: str, source: str, threshold: float = FUZZY_THRESHOLD) ->
     return locate(quote, source, threshold)["found"]
 
 
-# --- Stage 2: LLM-as-judge support grading (forced tool use for structured output) ---
+# --- Stage 2: LLM-as-judge support grading (structured output) ---
 
 RUBRIC = """You are a strict grader assessing whether a SOURCE PASSAGE supports a CLAIM.
 
@@ -65,77 +91,60 @@ Grade the support level:
 
 In your rationale, quote the specific phrase from the passage that decides your verdict."""
 
-VERDICT_TOOL = {
-    "name": "submit_verdict",
-    "description": "Submit the support verdict for the claim given the source passage.",
-    "input_schema": {
-        "type": "object",
-        "properties": {
-            "support": {
-                "type": "string",
-                "enum": ["supports", "partial", "contradicts", "not_found"],
-            },
-            "rationale": {
-                "type": "string",
-                "description": "1-2 sentences; quote the deciding phrase from the passage.",
-            },
-            "confidence": {
-                "type": "number",
-                "description": "0.0-1.0 confidence in the verdict.",
-            },
+VERDICT_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "support": {
+            "type": "string",
+            "enum": ["supports", "partial", "contradicts", "not_found"],
         },
-        "required": ["support", "rationale", "confidence"],
+        "rationale": {
+            "type": "string",
+            "description": "1-2 sentences; quote the deciding phrase from the passage.",
+        },
+        "confidence": {
+            "type": "number",
+            "description": "0.0-1.0 confidence in the verdict.",
+        },
     },
+    "required": ["support", "rationale", "confidence"],
+    "additionalProperties": False,
 }
 
 
-def grade_support(claim: str, passage: str, temperature: float = 0.0) -> dict:
+def grade_support(claim: str, passage: str, title: str = "", model: str = JUDGE_MODEL) -> dict:
     """LLM-as-judge: does ``passage`` support ``claim``? Returns support level + rationale.
 
-    Uses forced tool use for validated structured output, and caches the (potentially
-    long) passage so checking several claims against one source reuses it.
-    """
-    import inspect
+    The verdict comes back as JSON that the API holds to ``VERDICT_SCHEMA``. The passage
+    (potentially long) is cached, so checking several claims against one source reuses it.
 
+    Pass the source's ``title`` when the answer's author saw it. Otherwise a claim that
+    names the trial is marked down for a detail the judge was never shown.
+    """
     from anthropic import Anthropic
 
-    client = Anthropic()
-    # anthropic SDK 1.x removed sampling controls (temperature) from
-    # messages.create; pass it only where the installed SDK still accepts it,
-    # so the judge runs on both 0.x and 1.x.
-    sampling = (
-        {"temperature": temperature}
-        if "temperature" in inspect.signature(client.messages.create).parameters
-        else {}
-    )
-    resp = client.messages.create(
-        model=JUDGE_MODEL,
-        max_tokens=512,
+    source = f"SOURCE PASSAGE:\n{passage}"
+    if title:
+        source = f"SOURCE TITLE (part of the source):\n{title}\n\n{source}"
+    resp = Anthropic().messages.create(
+        model=model,
+        max_tokens=JUDGE_MAX_TOKENS,
         system=RUBRIC,
-        **sampling,
-        tools=[VERDICT_TOOL],
-        tool_choice={"type": "tool", "name": "submit_verdict"},
+        output_config={"format": {"type": "json_schema", "schema": VERDICT_SCHEMA}},
         messages=[
             {
                 "role": "user",
                 "content": [
-                    {
-                        "type": "text",
-                        "text": f"SOURCE PASSAGE:\n{passage}",
-                        "cache_control": {"type": "ephemeral"},
-                    },
-                    {
-                        "type": "text",
-                        "text": f"CLAIM:\n{claim}\n\nCall submit_verdict with your graded support level.",
-                    },
+                    {"type": "text", "text": source, "cache_control": {"type": "ephemeral"}},
+                    {"type": "text", "text": f"CLAIM:\n{claim}\n\nGrade the support level."},
                 ],
             }
         ],
     )
-    for block in resp.content:
-        if block.type == "tool_use":
-            return block.input
-    raise RuntimeError("Judge did not return a verdict tool call")
+    if resp.stop_reason != "end_turn":
+        raise RuntimeError(f"Judge stopped early ({resp.stop_reason}), so there is no verdict")
+    # Newer models can put a thinking block first, so pick the text block by type.
+    return json.loads(next(block.text for block in resp.content if block.type == "text"))
 
 
 # --- Wire stages 1+2 over a rag.answer() result ---
@@ -165,6 +174,12 @@ def _passage_for(source: str, retrieved, fallback_all: bool = True) -> str:
     return ""
 
 
+def _title_for(source: str, retrieved) -> str:
+    """Title of the cited source, or "" if it is not among the retrieved docs."""
+    titles = (d.metadata.get("title", "") for d in retrieved if str(d.metadata.get("pmid")) == str(source))
+    return next(titles, "")
+
+
 def grade_claim(claim: dict, retrieved, allow_partial: bool = False) -> dict:
     """Grade a single claim: locate its quote, then (if located) judge support."""
     passage = _passage_for(claim["source"], retrieved)
@@ -182,7 +197,7 @@ def grade_claim(claim: dict, retrieved, allow_partial: bool = False) -> dict:
             "rationale": "Cited quote not found in the retrieved source.",
             "confidence": 1.0,
         }
-    v = grade_support(claim["text"], passage)
+    v = grade_support(claim["text"], passage, title=_title_for(claim["source"], retrieved))
     faithful = v["support"] == "supports" or (allow_partial and v["support"] == "partial")
     return {
         "claim": claim["text"],

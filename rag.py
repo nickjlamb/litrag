@@ -15,7 +15,8 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.runnables import Runnable, RunnableLambda, RunnablePassthrough
 from pydantic import BaseModel, Field
 
-GEN_MODEL = "claude-sonnet-4-6"
+GEN_MODEL = "claude-sonnet-5-6"
+GEN_MAX_TOKENS = 8192  # includes the model's thinking
 
 SYSTEM = """You answer questions strictly from the provided PubMed abstract passages.
 
@@ -23,8 +24,8 @@ Rules:
 - Use ONLY the passages. Do not add facts from your own knowledge.
 - Break your answer into atomic claims. For each claim, quote — VERBATIM — the exact
   span from a passage that supports it, and give that passage's PMID as the source.
-- The cited quote must be copied character-for-character from a passage. Do not
-  paraphrase inside the quote.
+- The cited quote must be copied character-for-character from a passage, as one
+  continuous span. Do not paraphrase inside the quote or join spans with an ellipsis.
 - If the passages do not answer the question, say so plainly in `answer` and return an
   empty `claims` list rather than inventing support. Do NOT fabricate a quote.
 """
@@ -63,7 +64,7 @@ def get_llm():
     """Return the chat model used for generation."""
     from langchain_anthropic import ChatAnthropic
 
-    return ChatAnthropic(model=GEN_MODEL, temperature=0, max_tokens=1024)
+    return ChatAnthropic(model=GEN_MODEL, max_tokens=GEN_MAX_TOKENS)
 
 
 def format_context(docs: list[Document]) -> str:
@@ -84,7 +85,7 @@ def build_chain(retriever, llm=None) -> Runnable:
     :class:`StructuredAnswer`.
     """
     llm = llm or get_llm()
-    structured = llm.with_structured_output(StructuredAnswer)
+    structured = llm.with_structured_output(StructuredAnswer, method="json_schema")
     return (
         {
             "context": retriever | RunnableLambda(format_context),

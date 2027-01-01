@@ -30,7 +30,8 @@ LitRAG's pipeline is implemented in LangChain. This document records where the f
   `Expected a Runnable, callable or dict` from deep in `coerce_to_runnable`, far from
   the line you wrote. (Hit this verbatim while wiring a test stub.)
 - **The judge left the framework on purpose.** `faithfulness.grade_support` uses the raw
-  Anthropic SDK, not LangChain — because it wants *forced* tool use **and**
+  Anthropic SDK, not LangChain — because it wants a
+  schema-checked JSON verdict (forced tool use, until newer Claude models dropped it) **and**
   `cache_control` on the source-passage content block (so checking many claims against
   one long abstract reuses the cached passage). `with_structured_output` abstracts the
   tool away, but it also abstracts away per-block cache control — so the one place I most
@@ -71,7 +72,7 @@ on with a Pydantic schema — it's the default contract. For a product whose ent
 is grounded citations, that's a genuine fit advantage.
 
 **What would stay exactly the same.** The faithfulness judge. `faithfulness.grade_support`
-would still drop to the raw Anthropic SDK for *forced* tool use + `cache_control` on the
+would still drop to the raw Anthropic SDK for its JSON verdict + `cache_control` on the
 passage — LlamaIndex abstracts those away just as LangChain does. The honest seam
 (framework for retrieval, SDK for the eval that *is* the product) is identical either
 way; the framework choice only ever touches the boring 80%.
@@ -93,7 +94,7 @@ on the [roadmap](../README.md#roadmap).)
 For a 5-file pipeline the framework earns its place on the *glue* — the
 `Document`/metadata plumbing and `with_structured_output` — and costs a layer exactly
 where the product lives: the faithfulness judge, which I built on the Anthropic SDK
-directly for forced tool use + caching. Neither framework touches the two things that
+directly for the JSON verdict + caching. Neither framework touches the two things that
 make this repo more than a demo (the per-claim `cited_quote` contract and the two-stage
 groundedness check) — those are plain Pydantic + the SDK. So: reach for the framework
 for the boring 80% (load → embed → retrieve → structure); drop to the SDK for the 20%

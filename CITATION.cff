@@ -9,8 +9,8 @@ authors:
 repository-code: "https://github.com/nickjlamb/litrag"
 url: "https://www.pharmatools.ai/litrag"
 license: MIT
-version: 0.3.0
-date-released: 2026-12-30
+version: 0.4.0
+date-released: 2027-01-01
 keywords:
   - retrieval-augmented generation
   - hallucination detection

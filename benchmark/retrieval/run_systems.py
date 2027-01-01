@@ -101,7 +101,7 @@ def minilm_scores(questions: list[str], texts: list[str], windowed: bool) -> np.
     from index import DEFAULT_MODEL, get_embedder
 
     if windowed:
-        embedder = get_embedder()
+        embedder = get_embedder(DEFAULT_MODEL)
     else:
         embedder = HuggingFaceEmbeddings(
             model_name=DEFAULT_MODEL, encode_kwargs={"normalize_embeddings": True}

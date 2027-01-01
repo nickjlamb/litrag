@@ -7,7 +7,7 @@ the semaglutide corpus with gold faithfulness labels):
   ragas     ragas.metrics.collections.Faithfulness
   deepeval  deepeval.metrics.FaithfulnessMetric
 
-All three use the SAME Claude judge model (faithfulness.JUDGE_MODEL), so the
+All three use the SAME Claude judge model (--judge-model), so the
 comparison isolates the method, not the model. RAGAS and DeepEval judge the claim
 text against the source passage; they have no concept of a cited quote — which is
 exactly the gap the fabricated-quote cases probe.
@@ -38,7 +38,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
-from faithfulness import JUDGE_MODEL, grade_support, locate  # noqa: E402
+from faithfulness import grade_support, locate  # noqa: E402
 from ingest import load_corpus  # noqa: E402
 
 QUESTION = "What does the clinical evidence on semaglutide show?"
@@ -62,7 +62,7 @@ def response_text(claim: dict, with_quote: bool) -> str:
 # --- Systems -----------------------------------------------------------------
 
 
-def run_litrag(claims: list[dict], passages: dict[str, str], allow_partial: bool) -> list[dict]:
+def run_litrag(claims: list[dict], passages: dict[str, str], allow_partial: bool, judge: str) -> list[dict]:
     """Stage 1 locator, then stage 2 judge only when the quote is located."""
     out = []
     for c in claims:
@@ -72,7 +72,7 @@ def run_litrag(claims: list[dict], passages: dict[str, str], allow_partial: bool
         if not loc["found"]:
             pred, detail, calls = False, "hallucinated_quote", 0
         else:
-            v = grade_support(c["claim"], passage)
+            v = grade_support(c["claim"], passage, model=judge)
             pred = v["support"] == "supports" or (allow_partial and v["support"] == "partial")
             detail, calls = v["support"], 1
         out.append({"id": c["id"], "pred_faithful": pred, "detail": detail,
@@ -80,14 +80,16 @@ def run_litrag(claims: list[dict], passages: dict[str, str], allow_partial: bool
     return out
 
 
-def run_ragas(claims: list[dict], passages: dict[str, str], threshold: float, with_quote: bool) -> list[dict]:
+def run_ragas(
+    claims: list[dict], passages: dict[str, str], threshold: float, with_quote: bool, judge: str
+) -> list[dict]:
     import asyncio
 
     from anthropic import AsyncAnthropic
     from ragas.llms import llm_factory
     from ragas.metrics.collections import Faithfulness
 
-    llm = llm_factory(JUDGE_MODEL, provider="anthropic", client=AsyncAnthropic())
+    llm = llm_factory(judge, provider="anthropic", client=AsyncAnthropic())
     # Newer Claude models reject `temperature` and `top_p` specified together;
     # ragas 0.4.3's anthropic path sends both by default, so drop top_p.
     if isinstance(getattr(llm, "model_args", None), dict):
@@ -117,13 +119,15 @@ def run_ragas(claims: list[dict], passages: dict[str, str], threshold: float, wi
     return asyncio.run(score_all())
 
 
-def run_deepeval(claims: list[dict], passages: dict[str, str], threshold: float, with_quote: bool) -> list[dict]:
+def run_deepeval(
+    claims: list[dict], passages: dict[str, str], threshold: float, with_quote: bool, judge: str
+) -> list[dict]:
     os.environ.setdefault("DEEPEVAL_TELEMETRY_OPT_OUT", "YES")
     from deepeval.metrics import FaithfulnessMetric
     from deepeval.models import AnthropicModel
     from deepeval.test_case import LLMTestCase
 
-    model = AnthropicModel(model=JUDGE_MODEL, temperature=0)
+    model = AnthropicModel(model=judge, temperature=0)
     out = []
     for c in claims:
         t0 = time.perf_counter()
@@ -196,6 +200,7 @@ def main() -> None:
     ap.add_argument("--threshold", type=float, default=0.5, help="binarization threshold for ragas/deepeval scores")
     ap.add_argument("--allow-partial", action="store_true", help="LitRAG counts 'partial' support as faithful")
     ap.add_argument("--with-quote", action="store_true", help="append the cited quote to the answer text ragas/deepeval judge")
+    ap.add_argument("--judge-model", default="claude-sonnet-4-6", help="judge for all systems (published runs used the default)")
     ap.add_argument("--dry-run", action="store_true", help="validate the dataset offline; no API calls")
     ap.add_argument("--out", default=str(Path(__file__).parent / "results"))
     args = ap.parse_args()
@@ -224,11 +229,11 @@ def main() -> None:
     if not os.environ.get("ANTHROPIC_API_KEY"):
         sys.exit("ANTHROPIC_API_KEY is not set (try: source ../.env or export it). Use --dry-run for the offline check.")
 
-    runners = {"litrag": lambda: run_litrag(claims, passages, args.allow_partial),
-               "ragas": lambda: run_ragas(claims, passages, args.threshold, args.with_quote),
-               "deepeval": lambda: run_deepeval(claims, passages, args.threshold, args.with_quote)}
+    runners = {"litrag": lambda: run_litrag(claims, passages, args.allow_partial, args.judge_model),
+               "ragas": lambda: run_ragas(claims, passages, args.threshold, args.with_quote, args.judge_model),
+               "deepeval": lambda: run_deepeval(claims, passages, args.threshold, args.with_quote, args.judge_model)}
 
-    results: dict = {"config": vars(args) | {"judge_model": JUDGE_MODEL, "n_claims": len(claims)}, "systems": {}}
+    results: dict = {"config": vars(args) | {"judge_model": args.judge_model, "n_claims": len(claims)}, "systems": {}}
     for name in [s.strip() for s in args.systems.split(",") if s.strip()]:
         print(f"\n=== {name} ===")
         preds = runners[name]()

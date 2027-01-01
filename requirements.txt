@@ -1,19 +1,20 @@
 # Orchestration
 langchain
 langchain-community
-langchain-anthropic
+langchain-anthropic>=1.6
 langchain-huggingface
 
 # Embeddings + vector store (local, no managed key)
 sentence-transformers
 faiss-cpu
+requests  # only for the optional Voyage embedder
 
 # Live corpus ingestion — client for the PubCrawl MCP server
 # (server install: npm install -g @pharmatools/pubcrawl)
 mcp
 
 # LLM client + eval helpers
-anthropic
+anthropic>=0.125
 rapidfuzz
 pandas
 python-dotenv

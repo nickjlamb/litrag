@@ -11,7 +11,7 @@ pytest.importorskip("faiss")
 import numpy as np
 from langchain_core.documents import Document
 
-from index import get_embedder, get_or_build_index, window_spans
+from index import VoyageEmbeddings, get_embedder, get_or_build_index, window_spans
 from ingest import load_documents
 
 
@@ -51,3 +51,40 @@ def test_changed_corpus_rebuilds_the_index(embedder, tmp_path):
     second = first + [Document(page_content="kidney", metadata={"pmid": "2"})]
     assert get_or_build_index(first, path, embedder).index.ntotal == 1
     assert get_or_build_index(second, path, embedder).index.ntotal == 2
+
+
+def test_voyage_is_chosen_by_environment_variable(monkeypatch):
+    monkeypatch.setenv("LITRAG_EMBEDDING_MODEL", "voyage-4-large")
+    assert get_embedder().model_name == "voyage-4-large"
+    monkeypatch.delenv("LITRAG_EMBEDDING_MODEL")
+    assert "MiniLM" in get_embedder().model_name
+
+
+def test_voyage_batches_orders_and_waits_out_rate_limits(monkeypatch):
+    calls = []
+
+    class Reply:
+        def __init__(self, code, texts=()):
+            self.status_code, self.ok, self.text = code, code == 200, ""
+            self.data = [{"index": i, "embedding": [float(t)]} for i, t in enumerate(texts)]
+
+        def json(self):
+            return {"data": self.data[::-1]}
+
+    def post(_url, json, headers, timeout):
+        calls.append((json["input_type"], len(json["input"])))
+        return Reply(429) if len(calls) == 1 else Reply(200, json["input"])
+
+    monkeypatch.setenv("VOYAGE_API_KEY", "test")
+    monkeypatch.setattr("requests.post", post)
+    embedder = VoyageEmbeddings("voyage-4-large")
+    embedder.wait = 0
+    assert embedder.embed_documents([str(i) for i in range(10)]) == [[float(i)] for i in range(10)]
+    assert embedder.embed_query("7") == [7.0]
+    assert calls == [("document", 8), ("document", 8), ("document", 2), ("query", 1)]
+
+
+def test_voyage_without_a_key_says_so(monkeypatch):
+    monkeypatch.delenv("VOYAGE_API_KEY", raising=False)
+    with pytest.raises(RuntimeError, match="VOYAGE_API_KEY"):
+        VoyageEmbeddings("voyage-4-large").embed_query("x")

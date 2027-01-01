@@ -1,0 +1,471 @@
+{
+  "config": {
+    "systems": "litrag",
+    "limit": null,
+    "threshold": 0.5,
+    "allow_partial": false,
+    "with_quote": false,
+    "judge_model": "claude-sonnet-5-6",
+    "dry_run": false,
+    "out": "/Users/NickLamb/litrag/benchmark/results",
+    "n_claims": 61
+  },
+  "systems": {
+    "litrag": {
+      "summary": {
+        "n_scored": 61,
+        "errors": 0,
+        "accuracy": 0.984,
+        "hallucination_precision": 1.0,
+        "hallucination_recall": 0.971,
+        "hallucination_f1": 0.985,
+        "confusion": {
+          "tp": 33,
+          "fp": 0,
+          "tn": 27,
+          "fn": 1
+        },
+        "per_category_accuracy": {
+          "fabricated/contradicts": 1.0,
+          "fabricated/not_found": 1.0,
+          "fabricated/supports": 1.0,
+          "verbatim/contradicts": 1.0,
+          "verbatim/not_found": 0.875,
+          "verbatim/partial": 1.0,
+          "verbatim/supports": 1.0
+        },
+        "total_seconds": 110.2,
+        "judge_calls": 52
+      },
+      "predictions": [
+        {
+          "id": "c01",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 2.33
+        },
+        {
+          "id": "c02",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.56
+        },
+        {
+          "id": "c03",
+          "pred_faithful": false,
+          "detail": "contradicts",
+          "judge_calls": 1,
+          "seconds": 1.92
+        },
+        {
+          "id": "c04",
+          "pred_faithful": false,
+          "detail": "contradicts",
+          "judge_calls": 1,
+          "seconds": 2.77
+        },
+        {
+          "id": "c05",
+          "pred_faithful": false,
+          "detail": "hallucinated_quote",
+          "judge_calls": 0,
+          "seconds": 0.0
+        },
+        {
+          "id": "c06",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 2.88
+        },
+        {
+          "id": "c07",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.74
+        },
+        {
+          "id": "c08",
+          "pred_faithful": false,
+          "detail": "contradicts",
+          "judge_calls": 1,
+          "seconds": 1.66
+        },
+        {
+          "id": "c09",
+          "pred_faithful": false,
+          "detail": "not_found",
+          "judge_calls": 1,
+          "seconds": 1.95
+        },
+        {
+          "id": "c10",
+          "pred_faithful": false,
+          "detail": "hallucinated_quote",
+          "judge_calls": 0,
+          "seconds": 0.0
+        },
+        {
+          "id": "c11",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.46
+        },
+        {
+          "id": "c12",
+          "pred_faithful": false,
+          "detail": "contradicts",
+          "judge_calls": 1,
+          "seconds": 1.56
+        },
+        {
+          "id": "c13",
+          "pred_faithful": false,
+          "detail": "not_found",
+          "judge_calls": 1,
+          "seconds": 2.09
+        },
+        {
+          "id": "c14",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.73
+        },
+        {
+          "id": "c15",
+          "pred_faithful": false,
+          "detail": "partial",
+          "judge_calls": 1,
+          "seconds": 2.26
+        },
+        {
+          "id": "c16",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 2.19
+        },
+        {
+          "id": "c17",
+          "pred_faithful": false,
+          "detail": "partial",
+          "judge_calls": 1,
+          "seconds": 2.61
+        },
+        {
+          "id": "c18",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 2.37
+        },
+        {
+          "id": "c19",
+          "pred_faithful": false,
+          "detail": "hallucinated_quote",
+          "judge_calls": 0,
+          "seconds": 0.0
+        },
+        {
+          "id": "c20",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 2.13
+        },
+        {
+          "id": "c21",
+          "pred_faithful": false,
+          "detail": "partial",
+          "judge_calls": 1,
+          "seconds": 5.72
+        },
+        {
+          "id": "c22",
+          "pred_faithful": false,
+          "detail": "hallucinated_quote",
+          "judge_calls": 0,
+          "seconds": 0.0
+        },
+        {
+          "id": "c23",
+          "pred_faithful": false,
+          "detail": "partial",
+          "judge_calls": 1,
+          "seconds": 2.17
+        },
+        {
+          "id": "c24",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 2.56
+        },
+        {
+          "id": "c25",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 2.49
+        },
+        {
+          "id": "c26",
+          "pred_faithful": false,
+          "detail": "partial",
+          "judge_calls": 1,
+          "seconds": 2.43
+        },
+        {
+          "id": "c27",
+          "pred_faithful": false,
+          "detail": "not_found",
+          "judge_calls": 1,
+          "seconds": 2.66
+        },
+        {
+          "id": "c28",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.54
+        },
+        {
+          "id": "c29",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.43
+        },
+        {
+          "id": "c30",
+          "pred_faithful": false,
+          "detail": "contradicts",
+          "judge_calls": 1,
+          "seconds": 1.62
+        },
+        {
+          "id": "c31",
+          "pred_faithful": false,
+          "detail": "hallucinated_quote",
+          "judge_calls": 0,
+          "seconds": 0.0
+        },
+        {
+          "id": "c32",
+          "pred_faithful": false,
+          "detail": "partial",
+          "judge_calls": 1,
+          "seconds": 2.27
+        },
+        {
+          "id": "c33",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 2.62
+        },
+        {
+          "id": "c34",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 2.6
+        },
+        {
+          "id": "c35",
+          "pred_faithful": false,
+          "detail": "contradicts",
+          "judge_calls": 1,
+          "seconds": 2.35
+        },
+        {
+          "id": "c36",
+          "pred_faithful": false,
+          "detail": "contradicts",
+          "judge_calls": 1,
+          "seconds": 2.43
+        },
+        {
+          "id": "c37",
+          "pred_faithful": false,
+          "detail": "not_found",
+          "judge_calls": 1,
+          "seconds": 1.97
+        },
+        {
+          "id": "c38",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.53
+        },
+        {
+          "id": "c39",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.51
+        },
+        {
+          "id": "c40",
+          "pred_faithful": false,
+          "detail": "not_found",
+          "judge_calls": 1,
+          "seconds": 2.19
+        },
+        {
+          "id": "c41",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 2.15
+        },
+        {
+          "id": "c42",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.94
+        },
+        {
+          "id": "c43",
+          "pred_faithful": false,
+          "detail": "contradicts",
+          "judge_calls": 1,
+          "seconds": 1.74
+        },
+        {
+          "id": "c44",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.67
+        },
+        {
+          "id": "c45",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.75
+        },
+        {
+          "id": "c46",
+          "pred_faithful": false,
+          "detail": "contradicts",
+          "judge_calls": 1,
+          "seconds": 1.91
+        },
+        {
+          "id": "c47",
+          "pred_faithful": false,
+          "detail": "hallucinated_quote",
+          "judge_calls": 0,
+          "seconds": 0.0
+        },
+        {
+          "id": "c48",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 2.26
+        },
+        {
+          "id": "c49",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.57
+        },
+        {
+          "id": "c50",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 2.15
+        },
+        {
+          "id": "c51",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.8
+        },
+        {
+          "id": "c52",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.84
+        },
+        {
+          "id": "c53",
+          "pred_faithful": false,
+          "detail": "contradicts",
+          "judge_calls": 1,
+          "seconds": 1.72
+        },
+        {
+          "id": "c54",
+          "pred_faithful": false,
+          "detail": "hallucinated_quote",
+          "judge_calls": 0,
+          "seconds": 0.0
+        },
+        {
+          "id": "c55",
+          "pred_faithful": false,
+          "detail": "partial",
+          "judge_calls": 1,
+          "seconds": 2.45
+        },
+        {
+          "id": "c56",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 1.73
+        },
+        {
+          "id": "c57",
+          "pred_faithful": false,
+          "detail": "not_found",
+          "judge_calls": 1,
+          "seconds": 1.83
+        },
+        {
+          "id": "c58",
+          "pred_faithful": true,
+          "detail": "supports",
+          "judge_calls": 1,
+          "seconds": 2.26
+        },
+        {
+          "id": "c59",
+          "pred_faithful": false,
+          "detail": "partial",
+          "judge_calls": 1,
+          "seconds": 2.1
+        },
+        {
+          "id": "c60",
+          "pred_faithful": false,
+          "detail": "hallucinated_quote",
+          "judge_calls": 0,
+          "seconds": 0.0
+        },
+        {
+          "id": "c61",
+          "pred_faithful": false,
+          "detail": "hallucinated_quote",
+          "judge_calls": 0,
+          "seconds": 0.0
+        }
+      ]
+    }
+  }
+}

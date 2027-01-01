@@ -26,7 +26,7 @@ verified *not* to (`--dry-run` re-checks this).
 ## What's being compared
 
 All three systems judge each claim against its source abstract, using the **same
-Claude judge model** (`faithfulness.JUDGE_MODEL`) so the comparison isolates the
+Claude judge model** (`--judge-model`) so the comparison isolates the
 method rather than the model:
 
 - **litrag** — stage 1 deterministic quote locator, then stage 2 LLM judge only if
@@ -126,6 +126,22 @@ per the passage) citing a quote that appears nowhere in it:
 A citation is a checkable promise about *provenance*, not just truth. Claim-level
 faithfulness metrics can grade the claim; only a citation-level check can grade the
 citation.
+
+### Re-run with Claude Sonnet 5.6 (1 Jan 2027)
+
+LitRAG moved to `claude-sonnet-5-6` in v0.4.0, so its judge was run again on the same 61 claims. RAGAS
+and DeepEval were not, so do not compare this with the table above.
+
+| LitRAG judge | Accuracy | Hallucination precision | Hallucination recall | F1 |
+|---|---|---|---|---|
+| `claude-sonnet-4-6` (published) | 0.984 | 0.971 | 1.000 | 0.986 |
+| `claude-sonnet-5-6` (v0.4.0) | 0.984 | 1.000 | 0.971 | 0.985 |
+
+Each made one error, in opposite directions. The false alarm on the FDA-approval claim is gone, but the
+new judge passed `c50`, an unfaithful claim: that semaglutide works for weight loss in type 2 diabetes,
+cited to a meta-analysis of people without diabetes. The abstract's opening sentence does call that
+benefit "well-documented", so the case is arguable. The gold label was set beforehand and has not been
+changed.
 
 ### Caveats
 
