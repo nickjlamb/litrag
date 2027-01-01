@@ -112,3 +112,12 @@ For every question, the answer must be stated in the abstract, not inferred or a
 **1 January 2027, after labelling. Note on timestamps.** Nick Lamb read and judged every abstract. For the last 378 pairs he recorded his judgements away from the labelling page and entered them in bulk from 15:59 that day, so their timestamps show when they were entered, not how long each took.
 
 **1 January 2027, after scoring. Change to the consistency check.** Of the 50 pairs labelled again, 25 are now drawn from the bulk-entered labels and 25 from the rest, so that the two can be compared.
+
+**1 January 2027, before any answers were generated. Details of the citation test:**
+
+- E and F tied on success@4, so E is the third system tested: it does the same job with one fewer step.
+- Each system's top 4 abstracts go to LitRAG's own prompt, answer format and citation check. `claude-sonnet-4-6` writes and judges the answers, at temperature 0, once per question.
+- The output limit is 4,096 tokens instead of LitRAG's 1,024, so that a long answer is not cut off and counted as a refusal.
+- An answer counts as declined when it makes no claims, as LitRAG's prompt asks. Any claim at all counts as not declined.
+- A faithful claim is one its source supports. It is not necessarily a claim that answers the question.
+- The same model writes and judges the answers, which may make the judge lenient. This applies equally to all three systems.
