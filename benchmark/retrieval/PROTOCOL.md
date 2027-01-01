@@ -121,3 +121,5 @@ For every question, the answer must be stated in the abstract, not inferred or a
 - An answer counts as declined when it makes no claims, as LitRAG's prompt asks. Any claim at all counts as not declined.
 - A faithful claim is one its source supports. It is not necessarily a claim that answers the question.
 - The same model writes and judges the answers, which may make the judge lenient. This applies equally to all three systems.
+
+**1 January 2027, after a trial on question q01 (3 of 174 answers). One measure added, exploratory.** In the trial, one answer was fully faithful but said the abstracts did not give the figure asked for. Faithfulness alone would miss this. So we also report **grounded answers**: the share of answerable questions where at least one faithful claim cites an abstract labelled 2. It uses the existing labels and no further model calls.

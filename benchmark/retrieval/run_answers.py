@@ -11,6 +11,7 @@ it finishes, so a stopped run can resume. Needs ANTHROPIC_API_KEY in .env.
 from __future__ import annotations
 
 import argparse
+import csv
 import functools
 import json
 import sys
@@ -109,6 +110,8 @@ def run_one(system: str, question: dict, pmids: list[str], corpus: dict[str, dic
 def summarise(questions: list[dict]) -> None:
     """Print and save the measures listed in the protocol."""
     answerable = {q["id"] for q in questions if q["answerable"] == "yes"}
+    with (HERE / "labels.csv").open(newline="", encoding="utf-8") as fh:
+        answers_it = {(r["question_id"], r["pmid"]) for r in csv.DictReader(fh) if r["label"] == "2"}
     summary = {}
     for system in SYSTEMS:
         records = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(OUT.glob(f"{system}_*.json"))]
@@ -123,6 +126,10 @@ def summarise(questions: list[dict]) -> None:
             "labels": dict(Counter(v["label"] for v in verdicts)),
             "answers_with_an_unfaithful_claim": sum(any(not v["faithful"] for v in r["verdicts"]) for r in records),
             "answerable": len(yes),
+            "grounded_answers": sum(
+                any(v["faithful"] and (r["question_id"], str(v["source"])) in answers_it for v in r["verdicts"])
+                for r in yes
+            ),
             "answerable_declined": sorted(r["question_id"] for r in yes if not r["verdicts"]),
             "unanswerable": len(no),
             "unanswerable_declined": sorted(r["question_id"] for r in no if not r["verdicts"]),
@@ -131,7 +138,8 @@ def summarise(questions: list[dict]) -> None:
         share = f"{s['faithful_claims'] / s['claims']:.1%}" if s["claims"] else "n/a"
         print(
             f"{system}: {s['questions']} questions, {s['claims']} claims, {share} faithful, "
-            f"{s['fabricated_quotes']} fabricated quotes | answerable declined "
+            f"{s['fabricated_quotes']} fabricated quotes | grounded answers "
+            f"{s['grounded_answers']}/{s['answerable']} | answerable declined "
             f"{len(s['answerable_declined'])}/{s['answerable']} | unanswerable declined "
             f"{len(s['unanswerable_declined'])}/{s['unanswerable']}"
         )
