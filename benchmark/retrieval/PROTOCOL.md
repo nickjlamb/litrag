@@ -101,4 +101,14 @@ This part is descriptive.
 
 ## Changes after the freeze
 
-None.
+**30 December 2026, after 33 of 962 labels. Clarification of the relevance labels; no results had been seen.** For questions that compare two treatments:
+
+- **2:** the abstract gives a result comparing the two named treatments with each other, directly or indirectly, in words or numbers.
+- **1:** it covers one or both treatments, but only against placebo or other drugs, or ranks them without saying how those two compare.
+- **0:** it is about something else.
+
+For every question, the answer must be stated in the abstract, not inferred or assumed to be in the full paper.
+
+**1 January 2027, after labelling. Note on timestamps.** Nick Lamb read and judged every abstract. For the last 378 pairs he recorded his judgements away from the labelling page and entered them in bulk from 15:59 that day, so their timestamps show when they were entered, not how long each took.
+
+**1 January 2027, after scoring. Change to the consistency check.** Of the 50 pairs labelled again, 25 are now drawn from the bulk-entered labels and 25 from the rest, so that the two can be compared.
