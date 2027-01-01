@@ -1,0 +1,85 @@
+{
+ "system": "C",
+ "question_id": "q27",
+ "pmids": [
+  "39181597",
+  "38599612",
+  "38913003",
+  "38944224"
+ ],
+ "answer": "Yes, semaglutide improves symptoms in patients with obesity and heart failure with preserved ejection fraction (HFpEF). Evidence from the STEP-HFpEF trials and other analyses consistently shows that semaglutide 2.4 mg once weekly significantly improves HF-related symptoms, physical limitations, exercise capacity, and inflammatory markers in obese HFpEF patients, with benefits observed regardless of sex. Additionally, the SELECT trial confirmed reductions in composite heart failure endpoints in HFpEF patients with atherosclerotic cardiovascular disease.",
+ "verdicts": [
+  {
+   "claim": "Semaglutide 2.4 mg once weekly has been observed to yield significant improvement in symptomatology, physical limitations, and exercise capacity, alongside a reduction in inflammatory markers and a more pronounced reduction in body weight compared to placebo in obese HFpEF patients.",
+   "cited_quote": "The administration of a weekly subcutaneous dose of 2.4 mg Semaglutide has been observed to yield significant amelioration in symptomatology, physical limitations, and exercise capacity, alongside a reduction in inflammatory markers and a more pronounced reduction in body weight when compared to a placebo in the study's obese HFpEF cohort.",
+   "source": "38944224",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The administration of a weekly subcutaneous dose of 2.4 mg Semaglutide has been observed to yield significant amelioration in symptomatology, physical limitations, and exercise capacity, alongside a reduction in inflammatory markers and a more pronounced reduction in body weight when compared to a placebo in the study's obese HFpEF cohort.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the STEP-HFpEF trials, semaglutide improved the Kansas City Cardiomyopathy Questionnaire Clinical Summary Score (KCCQ-CSS) regardless of sex, with similar improvements in both women and men.",
+   "cited_quote": "Semaglutide improved KCCQ-CSS regardless of sex (mean difference in women +7.6 points [95% CI: 4.5-10.7 points]; men +7.5 points [95% CI: 4.3-10.6 points]; P interaction = 0.94)",
+   "source": "38913003",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide improved KCCQ-CSS regardless of sex (mean difference in women +7.6 points [95% CI: 4.5-10.7 points]; men +7.5 points [95% CI: 4.3-10.6 points]; P interaction = 0.94)\" confirming similar improvements in both sexes.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide also improved 6-minute walking distance and a hierarchical composite endpoint (including all-cause death, HF events, KCCQ-CSS changes, and 6MWD) in both sexes in the STEP-HFpEF program.",
+   "cited_quote": "Semaglutide improved 6MWD (P interaction = 0.21) and the hierarchical composite endpoint (P interaction = 0.66) in both sexes.",
+   "source": "38913003",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Semaglutide improved 6MWD (P interaction = 0.21) and the hierarchical composite endpoint (P interaction = 0.66) in both sexes,\" and the hierarchical composite endpoint is defined as \"comprising all-cause death, HF events, changes in KCCQ-CSS, and 6MWD.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the SELECT trial, semaglutide reduced the composite heart failure endpoint (cardiovascular death or hospitalisation or urgent hospital visit for heart failure) in patients with HFpEF.",
+   "cited_quote": "Treatment with semaglutide resulted in improved outcomes in both the heart failure with reduced ejection fraction (HR 0·65, 95% CI 0·49-0·87 for MACE; 0·79, 0·58-1·08 for the composite heart failure endpoint) and heart failure with preserved ejection fraction groups (0·69, 0·51-0·91 for MACE; 0·75, 0·52-1·07 for the composite heart failure endpoint)",
+   "source": "39181597",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage reports a hazard ratio of 0·75 (95% CI 0·52-1·07) for the composite heart failure endpoint in the HFpEF group, which is directionally favorable but the confidence interval crosses 1.0, meaning the result was not statistically significant. The passage states semaglutide \"resulted in improved outcomes in both the heart failure with reduced ejection fraction...and heart failure with preserved ejection fraction groups (0·69, 0·51-0·91 for MACE; 0·75, 0·52-1·07 for the composite heart failure endpoint),\" but the non-significant CI for the composite endpoint in HFpEF means the claim of reduction is only partially supported.",
+   "confidence": 0.75
+  },
+  {
+   "claim": "Fewer serious adverse events were reported with semaglutide versus placebo in the STEP-HFpEF trials.",
+   "cited_quote": "Fewer serious adverse events were reported with semaglutide vs placebo.",
+   "source": "38913003",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Fewer serious adverse events were reported with semaglutide vs placebo.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The amelioration of health status is a key objective in HF management, and semaglutide's therapeutic benefits in HFpEF patients with obesity address this goal.",
+   "cited_quote": "The amelioration of health status is a pivotal objective in the management of HF, with extant research suggesting that a considerable number of patients with this condition place equal emphasis on the enhancement of these health dimensions as they do on the prolongation of life.",
+   "source": "38944224",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"The amelioration of health status is a pivotal objective in the management of HF\" and that \"Administration of a weekly subcutaneous dose of 2.4 mg Semaglutide has been observed to yield significant amelioration in symptomatology, physical limitations, and exercise capacity... in the study's obese HFpEF cohort,\" directly supporting the claim.",
+   "confidence": 0.98
+  }
+ ]
+}

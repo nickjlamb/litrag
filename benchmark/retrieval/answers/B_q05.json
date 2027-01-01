@@ -1,0 +1,133 @@
+{
+ "system": "B",
+ "question_id": "q05",
+ "pmids": [
+  "42670242",
+  "40353578",
+  "38463003",
+  "36857477"
+ ],
+ "answer": "Tirzepatide leads to significantly more weight loss than semaglutide in adults with obesity. Multiple studies and meta-analyses consistently show that tirzepatide produces greater reductions in body weight and waist circumference compared to semaglutide.\n\n1. **Head-to-head clinical trial (SURMOUNT-5):** In a phase 3b randomized controlled trial of adults with obesity but without type 2 diabetes, tirzepatide produced a mean weight loss of -20.2% versus -13.7% with semaglutide at 72 weeks — a clinically meaningful difference. Tirzepatide also produced greater reductions in waist circumference (-18.4 cm vs. -13.0 cm).\n\n2. **Systematic review and meta-analysis (head-to-head studies):** Across 10 studies with over 41,000 participants, tirzepatide was associated with ~4.28 percentage points greater weight reduction and ~4.43 kg greater absolute weight loss than semaglutide. Tirzepatide was also more likely to help patients achieve ≥10%, ≥15%, and ≥20% weight loss thresholds.\n\n3. **Systematic review of incretin-based therapies:** The placebo-subtracted weight loss effect was -19.2% for tirzepatide versus -12.9% for semaglutide, and tirzepatide also produced greater reductions in waist circumference (-14.6 cm vs. -9.7 cm).\n\n4. **Mechanistic study:** While tirzepatide produces greater weight loss, differences in appetite scores and energy intake during ad libitum meals did not fully explain the superior weight outcomes, suggesting additional mechanisms may be at play.\n\nHowever, it is important to note that tirzepatide is associated with a higher risk of serious adverse events, though overall and gastrointestinal adverse events are similar between the two drugs.",
+ "verdicts": [
+  {
+   "claim": "In a phase 3b randomized controlled trial, tirzepatide produced a mean weight loss of -20.2% compared to -13.7% with semaglutide at 72 weeks in adults with obesity without type 2 diabetes.",
+   "cited_quote": "The least-squares mean percent change in weight at week 72 was -20.2% (95% confidence interval [CI], -21.4 to -19.1) with tirzepatide and -13.7% (95% CI, -14.9 to -12.6) with semaglutide (P<0.001).",
+   "source": "40353578",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The least-squares mean percent change in weight at week 72 was -20.2% (95% confidence interval [CI], -21.4 to -19.1) with tirzepatide and -13.7% (95% CI, -14.9 to -12.6) with semaglutide\" in a \"phase 3b, open-label, controlled trial\" among \"adult participants with obesity but without type 2 diabetes.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide produced greater reductions in waist circumference than semaglutide in the head-to-head SURMOUNT-5 trial (-18.4 cm vs. -13.0 cm).",
+   "cited_quote": "The least-squares mean change in waist circumference was -18.4 cm (95% CI, -19.6 to -17.2) with tirzepatide and -13.0 cm (95% CI, -14.3 to -11.7) with semaglutide (P<0.001).",
+   "source": "40353578",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The least-squares mean change in waist circumference was -18.4 cm (95% CI, -19.6 to -17.2) with tirzepatide and -13.0 cm (95% CI, -14.3 to -11.7) with semaglutide (P<0.001)\" in the SURMOUNT-5 trial.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Participants treated with tirzepatide were more likely to achieve higher weight-loss thresholds (≥10%, ≥15%, ≥20%, and ≥25%) than those treated with semaglutide.",
+   "cited_quote": "Participants in the tirzepatide group were more likely than those in the semaglutide group to have weight reductions of at least 10%, 15%, 20%, and 25%.",
+   "source": "40353578",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Participants in the tirzepatide group were more likely than those in the semaglutide group to have weight reductions of at least 10%, 15%, 20%, and 25%.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A meta-analysis of head-to-head studies found tirzepatide was associated with approximately 4.28 percentage points greater weight reduction than semaglutide.",
+   "cited_quote": "Tirzepatide was associated with greater percentage weight reduction than semaglutide (MD -4.28 percentage points; 95% CI -5.28 to -3.28; p < 0.00001)",
+   "source": "42670242",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Tirzepatide was associated with greater percentage weight reduction than semaglutide (MD -4.28 percentage points; 95% CI -5.28 to -3.28; p < 0.00001)\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "The same meta-analysis found tirzepatide was associated with approximately 4.43 kg greater absolute weight loss than semaglutide.",
+   "cited_quote": "greater absolute weight loss (MD -4.43 kg; 95% CI -5.56 to -3.30; p < 0.00001)",
+   "source": "42670242",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"greater absolute weight loss (MD -4.43 kg; 95% CI -5.56 to -3.30; p < 0.00001)\" for tirzepatide versus semaglutide.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide was also associated with greater HbA1c reduction compared to semaglutide.",
+   "cited_quote": "HbA1c reduction was greater with tirzepatide (MD -0.29%; p = 0.0002).",
+   "source": "42670242",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"HbA1c reduction was greater with tirzepatide (MD -0.29%; p = 0.0002)\" compared to semaglutide.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Despite greater weight loss, tirzepatide was associated with a higher risk of serious adverse events compared to semaglutide.",
+   "cited_quote": "serious adverse events were more frequent with tirzepatide (RR 1.83; p = 0.007).",
+   "source": "42670242",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Tirzepatide was associated with greater weight reduction...than semaglutide, but with a higher risk of serious adverse events,\" and quantifies this with \"serious adverse events were more frequent with tirzepatide (RR 1.83; p = 0.007).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A systematic review of incretin-based therapies found the placebo-subtracted weight loss effect was -19.2% for tirzepatide versus -12.9% for semaglutide in people with obesity without diabetes.",
+   "cited_quote": "The treatment effect, shown as placebo-subtracted difference, on body weight was -15.0% (95% CI, -17.8 to -12.2) with -12.9% (95% CI, -14.7 to -11.1) for semaglutide and -19.2% (95% CI, -22.2 to -16.2) for tirzepatide.",
+   "source": "38463003",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The treatment effect, shown as placebo-subtracted difference, on body weight was...–12.9% (95% CI, –14.7 to –11.1) for semaglutide and –19.2% (95% CI, –22.2 to –16.2) for tirzepatide\" in people with obesity without diabetes, from a systematic review of randomized controlled trials.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Tirzepatide also produced greater reductions in waist circumference than semaglutide in the systematic review (-14.6 cm vs. -9.7 cm, placebo-subtracted).",
+   "cited_quote": "The treatment effect on waist circumference was -11.4 cm (95% CI, -13.7 to -9.2) with -9.7 cm (95% CI, -10.8 to -8.5) for semaglutide and -14.6 cm (95% CI, -15.8 to -13.4) for tirzepatide.",
+   "source": "38463003",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The treatment effect on waist circumference was -11.4 cm (95% CI, -13.7 to -9.2) with -9.7 cm (95% CI, -10.8 to -8.5) for semaglutide and -14.6 cm (95% CI, -15.8 to -13.4) for tirzepatide,\" confirming tirzepatide produced greater reductions in waist circumference than semaglutide (-14.6 cm vs. -9.7 cm, placebo-subtracted).",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Both tirzepatide and semaglutide reduced appetite versus placebo, but appetite scores and energy intake reductions did not differ significantly between the two drugs, suggesting other mechanisms explain tirzepatide's superior weight loss.",
+   "cited_quote": "Tirzepatide and semaglutide significantly reduced appetite versus placebo. Appetite scores and energy intake reductions did not differ between tirzepatide and semaglutide.",
+   "source": "36857477",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Tirzepatide and semaglutide significantly reduced appetite versus placebo. Appetite scores and energy intake reductions did not differ between tirzepatide and semaglutide,\" and concludes that \"Differences in energy intake during ad libitum lunch were not sufficient to explain the different weight outcomes. Further evaluation is needed to assess mechanistic differences related to tirzepatide actions.\"",
+   "confidence": 0.97
+  }
+ ]
+}

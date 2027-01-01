@@ -1,0 +1,109 @@
+{
+ "system": "C",
+ "question_id": "q22",
+ "pmids": [
+  "33338413",
+  "34619106",
+  "38367893",
+  "32970396"
+ ],
+ "answer": "Yes, dapagliflozin slows chronic kidney disease (CKD) progression in patients without diabetes. Evidence from the DAPA-CKD trial demonstrates that dapagliflozin significantly reduced the risk of major adverse kidney events, cardiovascular events, and all-cause mortality in non-diabetic CKD patients, with effects consistent with those seen in patients with type 2 diabetes. Additionally, dapagliflozin reduced albuminuria and modestly lowered blood pressure in non-diabetic CKD patients, both of which are markers associated with CKD progression.",
+ "verdicts": [
+  {
+   "claim": "The DAPA-CKD trial included patients with CKD both with and without type 2 diabetes, and the effects of dapagliflozin on the primary composite outcome were similar in both groups.",
+   "cited_quote": "The effects of dapagliflozin were similar in participants with type 2 diabetes and in those without type 2 diabetes.",
+   "source": "32970396",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states \"The effects of dapagliflozin were similar in participants with type 2 diabetes and in those without type 2 diabetes,\" and the methods confirm the trial included patients \"with or without type 2 diabetes.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In patients without type 2 diabetes, dapagliflozin reduced the risk of the primary composite outcome (sustained ≥50% eGFR decline, end-stage kidney disease, or kidney/cardiovascular death) with a hazard ratio of 0.50.",
+   "cited_quote": "The relative risk reduction for the primary composite outcome with dapagliflozin was consistent in participants with type 2 diabetes (hazard ratio [HR] 0·64, 95% CI 0·52-0·79) and those without diabetes (0·50, 0·35-0·72; pinteraction=0·24).",
+   "source": "33338413",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"those without diabetes (0·50, 0·35-0·72; pinteraction=0·24)\" for the primary composite outcome, which is defined as \"a composite of sustained decline in eGFR of at least 50%, end-stage kidney disease, or kidney-related or cardiovascular death.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The kidney-specific composite outcome was also reduced in non-diabetic patients, with a hazard ratio of 0.51, consistent with the effect in diabetic patients.",
+   "cited_quote": "Similar findings were seen for the secondary outcomes: kidney-specific composite outcome (0·57 [0·45-0·73] vs 0·51 [0·34-0·75]; Pinteraction=0·57)",
+   "source": "33338413",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states the kidney-specific composite outcome for those without diabetes was \"0·51 [0·34-0·75]\" compared to \"0·57 [0·45-0·73]\" for those with type 2 diabetes, with \"Pinteraction=0·57,\" confirming consistency between the two groups.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "All-cause mortality was also reduced in non-diabetic CKD patients treated with dapagliflozin, with a hazard ratio of 0.52.",
+   "cited_quote": "all-cause mortality (0·74 [0·56-0·98] vs 0·52 [0·29-0·93]; Pinteraction=0·25)",
+   "source": "33338413",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states the all-cause mortality hazard ratio for patients without diabetes: \"all-cause mortality (0·74 [0·56-0·98] vs 0·52 [0·29-0·93])\" where the second figure (0.52) corresponds to those without diabetes.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Dapagliflozin significantly reduced albuminuria in patients without type 2 diabetes, though the reduction was smaller than in those with type 2 diabetes.",
+   "cited_quote": "relative to placebo, treatment with dapagliflozin resulted in a geometric mean percentage change of -35·1% (95% CI -39·4 to -30·6; p<0·0001) in patients with type 2 diabetes and -14·8% (-22·9 to -5·9; p=0·0016) in patients without type 2 diabetes over the follow-up visits",
+   "source": "34619106",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states that dapagliflozin resulted in a geometric mean percentage change of \"-35·1% (95% CI -39·4 to -30·6; p<0·0001) in patients with type 2 diabetes and -14·8% (-22·9 to -5·9; p=0·0016) in patients without type 2 diabetes,\" directly confirming a significant reduction in both groups, with a larger reduction in those with type 2 diabetes.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Larger reductions in albuminuria (UACR) with dapagliflozin were associated with attenuated eGFR decline, suggesting a mechanism by which albuminuria reduction contributes to slowing CKD progression.",
+   "cited_quote": "Larger reductions in UACR at day 14 during dapagliflozin treatment were significantly associated with attenuated eGFR decline during subsequent follow-up (β per log unit UACR change -3·06, 95% CI -5·20 to -0·90; p=0·0056).",
+   "source": "34619106",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage directly states \"Larger reductions in UACR at day 14 during dapagliflozin treatment were significantly associated with attenuated eGFR decline during subsequent follow-up,\" supporting the association. However, the interpretation section notes \"part of the protective effect of dapagliflozin in patients with chronic kidney disease might be mediated through pathways unrelated to reduction in albuminuria,\" which complicates the claim that albuminuria reduction itself contributes to slowing CKD progression — the passage suggests the mechanism is not fully established and may be independent of albuminuria reduction.",
+   "confidence": 0.72
+  },
+  {
+   "claim": "The similar clinical outcomes in patients with and without type 2 diabetes, despite different magnitudes of UACR reduction, suggest dapagliflozin's protective effects in non-diabetic CKD may also involve pathways beyond albuminuria reduction.",
+   "cited_quote": "The similar effects of dapagliflozin on clinical outcomes in patients with or without type 2 diabetes, but different effects on UACR, suggest that part of the protective effect of dapagliflozin in patients with chronic kidney disease might be mediated through pathways unrelated to reduction in albuminuria.",
+   "source": "34619106",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The similar effects of dapagliflozin on clinical outcomes in patients with or without type 2 diabetes, but different effects on UACR, suggest that part of the protective effect of dapagliflozin in patients with chronic kidney disease might be mediated through pathways unrelated to reduction in albuminuria.\"",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Dapagliflozin also modestly reduced systolic blood pressure in patients without diabetes, which may contribute to slowing CKD progression.",
+   "cited_quote": "Time-averaged reductions in SBP were 3.2 mmHg (2.5-4.0 mmHg) in patients with diabetes and 2.3 mmHg (1.2-3.4 mmHg) in patients without diabetes.",
+   "source": "38367893",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage confirms modest SBP reduction in patients without diabetes (\"2.3 mmHg (1.2-3.4 mmHg) in patients without diabetes\"), but does not explicitly state this reduction \"may contribute to slowing CKD progression.\" The passage only notes that \"benefits of dapagliflozin on the primary composite and secondary endpoints were evident across the spectrum of baseline SBP and DBP,\" which is consistent with but does not directly establish the mechanistic claim about BP reduction contributing to CKD slowing.",
+   "confidence": 0.75
+  }
+ ]
+}

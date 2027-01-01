@@ -1,0 +1,61 @@
+{
+ "system": "B",
+ "question_id": "q02",
+ "pmids": [
+  "33755728",
+  "33567185",
+  "40835770",
+  "36216945"
+ ],
+ "answer": "After discontinuing once-weekly semaglutide, body weight increases substantially. Evidence from the STEP 4 trial shows that participants who were switched from semaglutide to placebo regained significant weight over the following 48 weeks, in stark contrast to those who continued treatment. Additionally, a systematic review found that weight recurrence after drug discontinuation was substantial, with participants regaining more than 50–74% of their greatest on-treatment weight loss within months of stopping the drug.",
+ "verdicts": [
+  {
+   "claim": "In the STEP 4 trial, participants who switched from semaglutide to placebo gained back 6.9% of body weight from week 20 to week 68, while those who continued semaglutide lost an additional 7.9%, resulting in a difference of 14.8 percentage points.",
+   "cited_quote": "With continued semaglutide, mean body weight change from week 20 to week 68 was -7.9% vs +6.9% with the switch to placebo (difference, -14.8 [95% CI, -16.0 to -13.5] percentage points; P < .001).",
+   "source": "33755728",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"mean body weight change from week 20 to week 68 was -7.9% vs +6.9% with the switch to placebo (difference, -14.8 [95% CI, -16.0 to -13.5] percentage points; P < .001),\" which exactly matches the claim's figures.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "After discontinuing semaglutide, weight recurrence occurred as early as 12 weeks post-discontinuation.",
+   "cited_quote": "WR occurred at 12 weeks and 24 weeks post-discontinuation.",
+   "source": "40835770",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"WR occurred at 12 weeks and 24 weeks post-discontinuation,\" confirming that weight recurrence was observed as early as 12 weeks after drug discontinuation.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "By the end of the observation period in studies that assessed weight recurrence after drug discontinuation, participants regained 62.7% and 74.3% of their greatest on-treatment weight loss.",
+   "cited_quote": "By the end of the observation period, participants regained 62.7 and 74.3% of greatest on-treatment WL, respectively",
+   "source": "40835770",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"By the end of the observation period, participants regained 62.7 and 74.3% of greatest on-treatment WL, respectively,\" which matches the claim exactly.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Given the substantial weight recurrence after drug discontinuation, surgeons are advised to approach body contouring surgery cautiously until further research clarifies the impact of weight recurrence on surgical outcomes.",
+   "cited_quote": "given initial data indicating weight recurrence exceeding 50% after drug discontinuation, surgeons should approach BCS cautiously until further research clarifies the impact of WR on surgical outcomes.",
+   "source": "40835770",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"given initial data indicating weight recurrence exceeding 50% after drug discontinuation, surgeons should approach BCS cautiously until further research clarifies the impact of WR on surgical outcomes.\"",
+   "confidence": 0.99
+  }
+ ]
+}

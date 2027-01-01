@@ -1,0 +1,109 @@
+{
+ "system": "E",
+ "question_id": "q50",
+ "pmids": [
+  "24517339",
+  "37161691",
+  "22632452",
+  "29419917"
+ ],
+ "answer": "Yes, SGLT2 inhibitors are consistently associated with an increased risk of genital mycotic infections (GMIs) in patients with type 2 diabetes mellitus. Evidence from multiple clinical studies with two different SGLT2 inhibitors — canagliflozin and ertugliflozin — demonstrates this increased risk in both males and females. These infections are generally mild to moderate in intensity, respond to standard antifungal treatments, and rarely lead to study discontinuation. Notably, however, SGLT2 inhibitors do not appear to increase the risk of non-genital skin and soft tissue infections.",
+ "verdicts": [
+  {
+   "claim": "Canagliflozin was associated with higher genital mycotic infection incidence compared to placebo in both females and males in placebo-controlled studies.",
+   "cited_quote": "In Population 1, genital mycotic infection incidence was higher with canagliflozin 100 and 300 mg than placebo (95% confidence intervals excluded zero) in females (10.4%, 11.4%, 3.2%) and males (4.2%, 3.7%, 0.6%).",
+   "source": "24517339",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In Population 1, genital mycotic infection incidence was higher with canagliflozin 100 and 300 mg than placebo (95% confidence intervals excluded zero) in females (10.4%, 11.4%, 3.2%) and males (4.2%, 3.7%, 0.6%),\" with Population 1 being the placebo-controlled studies group.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Genital mycotic infections with canagliflozin were generally mild to moderate in intensity, none were serious, and few led to discontinuation.",
+   "cited_quote": "These were generally mild to moderate in intensity, none were serious, and few led to discontinuation.",
+   "source": "24517339",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"These were generally mild to moderate in intensity, none were serious, and few led to discontinuation.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Most genital mycotic infection events with canagliflozin were treated with antifungal therapies and responded well, with few patients experiencing more than one event.",
+   "cited_quote": "Most events with canagliflozin were treated with antifungal therapies, and median symptom duration following treatment initiation was similar across groups; few patients had >1 event (females, 2.3%; males, 0.9%).",
+   "source": "24517339",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"Most events with canagliflozin were treated with antifungal therapies, and median symptom duration following treatment initiation was similar across groups; few patients had >1 event (females, 2.3%; males, 0.9%)\" and conclusions confirm \"events were generally mild to moderate in intensity and responded to standard treatments.\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "Canagliflozin treatment was associated with an increase in vaginal Candida colonization in women with type 2 diabetes.",
+   "cited_quote": "Of those with negative cultures at baseline, 31% of canagliflozin and 14% of placebo/sitagliptin subjects converted to positive at week 12 (OR, 2.8; 95% CI, 1.0-7.3 for canagliflozin vs. placebo/sitagliptin).",
+   "source": "22632452",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in its conclusion: \"Canagliflozin treatment was associated with an increase in vaginal colonization with Candida species and in VVAE in women with T2DM.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Canagliflozin was associated with an increase in vulvovaginal adverse events in women with type 2 diabetes.",
+   "cited_quote": "Canagliflozin treatment was associated with an increase in vaginal colonization with Candida species and in VVAE in women with T2DM.",
+   "source": "22632452",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion of the passage directly states: \"Canagliflozin treatment was associated with an increase in vaginal colonization with Candida species and in VVAE in women with T2DM,\" and the results confirm this with 10% of canagliflozin subjects experiencing VVAE versus 3% in the placebo/sitagliptin group.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Ertugliflozin, another SGLT2 inhibitor, was also associated with significantly higher incidence of genital mycotic infections in females compared to placebo/metformin.",
+   "cited_quote": "The incidence of genital mycotic infections (GMIs) in females was significantly higher in both ertugliflozin groups (5 mg, 26.9%; 15 mg, 29.0%) vs the placebo/metformin group (9.9%), and in males was significantly higher in the 15 mg group (7.8%) vs the placebo/metformin group (1.2%).",
+   "source": "29419917",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The incidence of genital mycotic infections (GMIs) in females was significantly higher in both ertugliflozin groups (5 mg, 26.9%; 15 mg, 29.0%) vs the placebo/metformin group (9.9%),\" which directly establishes the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Ertugliflozin treatment over 52 weeks increased GMIs, though it also improved glycemic control and reduced body weight and systolic blood pressure.",
+   "cited_quote": "Ertugliflozin treatment over 52 weeks improved glycaemic control and reduced body weight and SBP, but increased GMIs.",
+   "source": "29419917",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage's conclusion directly states: \"Ertugliflozin treatment over 52 weeks improved glycaemic control and reduced body weight and SBP, but increased GMIs,\" which fully establishes the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In contrast to genital mycotic infections, canagliflozin did not increase the risk of non-genital skin and soft tissue infections compared to placebo.",
+   "cited_quote": "No difference was observed in non-genital SSTI rates between canagliflozin and placebo (24.0 events/1000 person-years vs. 23.9 events/1000 person-years, respectively; hazard ratio [HR] 0.97, 95% confidence interval [CI] 0.85-1.11; P = 0.70).",
+   "source": "37161691",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 99.6,
+   "support": "partial",
+   "rationale": "The passage directly supports that canagliflozin did not increase non-genital SSTIs (\"No difference was observed in non-genital SSTI rates between canagliflozin and placebo... HR 0.97, 95% CI 0.85-1.11; P = 0.70\"), but the passage does not mention genital mycotic infections or provide any comparison to them, so the \"in contrast to genital mycotic infections\" portion of the claim cannot be verified from the passage alone.",
+   "confidence": 0.72
+  }
+ ]
+}

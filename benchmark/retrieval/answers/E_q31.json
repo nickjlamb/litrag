@@ -1,0 +1,109 @@
+{
+ "system": "E",
+ "question_id": "q31",
+ "pmids": [
+  "39476339",
+  "40325308",
+  "33471039",
+  "42730869"
+ ],
+ "answer": "Yes, semaglutide has been shown to relieve knee pain from osteoarthritis, particularly in persons with obesity. A large randomized controlled trial (STEP 9) demonstrated that once-weekly injectable semaglutide (2.4 mg) produced significantly greater reductions in knee pain compared to placebo. However, a broader meta-analysis of GLP-1 receptor agonists found no significant change in WOMAC pain scores overall across the drug class, and a network meta-analysis ranked metformin above semaglutide for pain relief efficacy, though semaglutide still showed a favorable balance of efficacy and safety.",
+ "verdicts": [
+  {
+   "claim": "In the STEP 9 trial, semaglutide produced a significantly greater reduction in WOMAC pain score compared to placebo (-41.7 points vs. -27.5 points).",
+   "cited_quote": "The mean change in the WOMAC pain score at week 68 was -41.7 points with semaglutide and -27.5 points with placebo (P<0.001).",
+   "source": "39476339",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean change in the WOMAC pain score at week 68 was -41.7 points with semaglutide and -27.5 points with placebo (P<0.001),\" confirming the claim of a significantly greater reduction with semaglutide.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Semaglutide also resulted in significantly greater reductions in body weight than placebo in the STEP 9 trial (-13.7% vs. -3.2%).",
+   "cited_quote": "The mean change in body weight from baseline to week 68 was -13.7% with semaglutide and -3.2% with placebo (P<0.001).",
+   "source": "39476339",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean change in body weight from baseline to week 68 was -13.7% with semaglutide and -3.2% with placebo (P<0.001),\" confirming significantly greater reductions in body weight with semaglutide in the STEP 9 trial.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Participants on semaglutide had greater improvement in physical function (SF-36) compared to placebo.",
+   "cited_quote": "Participants in the semaglutide group had a greater improvement in SF-36 physical-function score than those in the placebo group (mean change, 12.0 points vs. 6.5 points; P<0.001).",
+   "source": "39476339",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Participants in the semaglutide group had a greater improvement in SF-36 physical-function score than those in the placebo group (mean change, 12.0 points vs. 6.5 points; P<0.001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The STEP 9 trial concluded that semaglutide resulted in significantly greater reductions in body weight and knee osteoarthritis pain than placebo.",
+   "cited_quote": "treatment with once-weekly injectable semaglutide resulted in significantly greater reductions in body weight and pain related to knee osteoarthritis than placebo.",
+   "source": "39476339",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusions section directly states: \"treatment with once-weekly injectable semaglutide resulted in significantly greater reductions in body weight and pain related to knee osteoarthritis than placebo.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In a network meta-analysis, semaglutide showed a mean difference of -0.90 in WOMAC pain score compared to usual care, ranking third behind metformin and Metformin-Phosphatidylcholine for pain relief.",
+   "cited_quote": "For pain relief, metformin demonstrated the largest effect size with a mean difference of - 1.13 (95% CI - 1.48, - 0.78) compared to usual care, followed by Metformin-Phosphatidylcholine (MFPH) (- 0.92, 95% CI - 1.70, - 0.13) and semaglutide (- 0.90, 95% CI - 1.48, - 0.32).",
+   "source": "40325308",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"semaglutide (- 0.90, 95% CI - 1.48, - 0.32)\" for pain relief, listed third after metformin (-1.13) and Metformin-Phosphatidylcholine (-0.92), directly confirming both the mean difference and the ranking.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The network meta-analysis concluded that semaglutide offers a balanced efficacy and safety profile for managing knee osteoarthritis pain in obese patients.",
+   "cited_quote": "Semaglutide offers a balanced efficacy and safety profile, while liraglutide may be a safe option for selected patients.",
+   "source": "40325308",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states in the conclusions: \"Semaglutide offers a balanced efficacy and safety profile,\" directly matching the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A broader meta-analysis of GLP-1 receptor agonists found no significant change in WOMAC pain, physical function, or stiffness across the drug class as a whole.",
+   "cited_quote": "Regarding joint outcome, models revealed no significant change in The Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) pain, physical function and stiffness.",
+   "source": "42730869",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Regarding joint outcome, models revealed no significant change in The Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) pain, physical function and stiffness,\" confirming no significant change across the drug class as a whole in this meta-analysis.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "GLP-1 receptor agonists, including semaglutide, were associated with reductions in lean body mass/fat-free mass, though the clinical significance of this is uncertain.",
+   "cited_quote": "a significant decrease of lean body mass/fat-free mass was consistently observed with GLP-1 RAs in the global model (k = 28, standardised mean difference [SMD] 0.52, 95% confidence interval [CI] -0.8; -0.23, I2 88%, p-value for heterogeneity <0.0001), which remained robust in all sensitivity analyses.",
+   "source": "42730869",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"GLP-1 RAs were associated with reductions in lean body mass/fat-free mass\" with subgroup analyses showing \"the effect was mainly driven by liraglutide and semaglutide,\" and concludes \"Whether these changes translate into clinically meaningful impairments in muscle function or physical performance remains uncertain.\"",
+   "confidence": 0.99
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "system": "C",
+ "question_id": "q52",
+ "pmids": [
+  "42536323",
+  "29703793",
+  "31396537",
+  "33984333"
+ ],
+ "answer": "The provided passages do not contain information about first-trimester GLP-1 receptor agonist exposure and the risk of congenital malformations. The passage most relevant to pregnancy outcomes (PMID: 42536323) focuses specifically on hypertensive disorders of pregnancy (HDP) and does not report on congenital malformation outcomes. Therefore, this question cannot be answered based on the available passages.",
+ "verdicts": []
+}

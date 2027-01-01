@@ -1,0 +1,49 @@
+{
+ "system": "B",
+ "question_id": "q40",
+ "pmids": [
+  "37231074",
+  "38613667",
+  "36274410",
+  "38777128"
+ ],
+ "answer": "Yes, based on the available evidence, tirzepatide lowers HbA1c more than semaglutide 1 mg. A network meta-analysis found that all doses of tirzepatide were superior to semaglutide 1.0 mg in reducing HbA1c. Additionally, a systematic review and meta-analysis confirmed that tirzepatide showed dose-dependent superiority over GLP-1 receptor agonists (a class that includes semaglutide) in HbA1c reduction.",
+ "verdicts": [
+  {
+   "claim": "In between-drug comparisons from a network meta-analysis, all tirzepatide doses were superior to semaglutide 1.0 mg in reducing HbA1c.",
+   "cited_quote": "In between-drug comparisons, all tirzepatide doses were comparable with semaglutide 2.0 mg and superior to semaglutide 1.0 mg and 0.5 mg.",
+   "source": "38613667",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage states \"all tirzepatide doses were comparable with semaglutide 2.0 mg and superior to semaglutide 1.0 mg and 0.5 mg,\" which supports that all tirzepatide doses were superior to semaglutide 1.0 mg. However, the passage does not explicitly specify that this comparison is specifically for HbA1c reduction (it appears in the HbA1c results section but the statement could be read as a general summary), making the support partial rather than fully direct.",
+   "confidence": 0.8
+  },
+  {
+   "claim": "Compared with placebo, tirzepatide 15 mg was the most efficacious in reducing HbA1c, followed by tirzepatide 10 mg, semaglutide 2.0 mg, tirzepatide 5 mg, semaglutide 1.0 mg, and semaglutide 0.5 mg, indicating tirzepatide 10 mg and 15 mg outperform semaglutide 1.0 mg.",
+   "cited_quote": "Compared with placebo, tirzepatide 15 mg was the most efficacious treatment in reducing HbA1c (mean difference -21.61 mmol/mol [-1.96%]) followed by tirzepatide 10 mg (-20.19 mmol/mol [-1.84%]), semaglutide 2.0 mg (-17.74 mmol/mol [-1.59%]), tirzepatide 5 mg (-17.60 mmol/mol [-1.60%]), semaglutide 1.0 mg (-15.25 mmol/mol [-1.39%]) and semaglutide 0.5 mg (-12.00 mmol/mol [-1.09%]).",
+   "source": "38613667",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states the ranking: \"tirzepatide 15 mg was the most efficacious treatment in reducing HbA1c...followed by tirzepatide 10 mg (-20.19 mmol/mol), semaglutide 2.0 mg (-17.74 mmol/mol), tirzepatide 5 mg (-17.60 mmol/mol), semaglutide 1.0 mg (-15.25 mmol/mol) and semaglutide 0.5 mg (-12.00 mmol/mol),\" confirming that tirzepatide 10 mg and 15 mg both outperform semaglutide 1.0 mg in HbA1c reduction.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A systematic review and meta-analysis found dose-dependent superiority of tirzepatide in reducing HbA1c compared with GLP-1 receptor agonists (which include semaglutide), ranging from -0.61% with 5 mg to -0.95% with 15 mg.",
+   "cited_quote": "Our pooled analysis revealed the dose-dependent superiority of tirzepatide in reducing HbA1c, ranging from -1.50% with 5 mg to -1.80% with 15 mg when compared with placebo, -0.61% with 5 mg to -0.95% with 15 mg when compared with GLP-1 receptor agonist, and -0.70% with 5 mg to 1.09% with 15 mg when compared with basal insulin.",
+   "source": "36274410",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage confirms the HbA1c reduction figures (\"-0.61% with 5 mg to -0.95% with 15 mg when compared with GLP-1 receptor agonist\") and describes it as a pooled analysis from clinical trials, consistent with a meta-analysis. However, the passage does not explicitly state it is a \"systematic review and meta-analysis,\" nor does it specify that semaglutide is included among the GLP-1 receptor agonists compared.",
+   "confidence": 0.75
+  }
+ ]
+}

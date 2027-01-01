@@ -1,0 +1,61 @@
+{
+ "system": "B",
+ "question_id": "q14",
+ "pmids": [
+  "27916783",
+  "31721979",
+  "31610701",
+  "31725627"
+ ],
+ "answer": "Yes, liraglutide was associated with reduced cardiovascular mortality in adults with type 2 diabetes. Evidence from both a systematic review/meta-analysis and a post hoc analysis of the LEADER randomized clinical trial supports this conclusion. The meta-analysis found a significant reduction in cardiovascular death with liraglutide compared to comparator groups. The LEADER trial post hoc analysis also showed that liraglutide was associated with lower risk for most individual cardiovascular endpoints, including cardiovascular death, compared to placebo.",
+ "verdicts": [
+  {
+   "claim": "A systematic review and meta-analysis found that liraglutide treatment significantly reduced the risk of cardiovascular death in patients with type 2 diabetes.",
+   "cited_quote": "patients in the liraglutide group had a lower risk of major cardiovascular events (MACE) (RR = 0.89, 95% CI: 0.82-0.96, P = .002), acute myocardial infarction (AMI) (RR = 0.85, 95% CI: 0.74-0.99, P = .036), all-cause death (RR = 0.84, 95% CI: 0.74-0.96, P = .009), and cardiovascular death (RR = 0.77, 95% CI: 0.65-0.91, P = .002) than all comparator groups.",
+   "source": "31725627",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states that \"patients in the liraglutide group had a lower risk of... cardiovascular death (RR = 0.77, 95% CI: 0.65-0.91, P = .002)\" and the conclusions confirm \"liraglutide treatment decreases the risk of... cardiovascular death among patients with type 2 diabetes.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The LEADER trial post hoc analysis showed that liraglutide was associated with lower risk versus placebo for most individual cardiovascular endpoints, including cardiovascular death.",
+   "cited_quote": "For most individual cardiovascular end points, liraglutide was associated with lower risk vs placebo.",
+   "source": "31721979",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage states \"For most individual cardiovascular end points, liraglutide was associated with lower risk vs placebo,\" which supports the first part of the claim. However, the passage does not specifically confirm that cardiovascular death was among those endpoints showing lower risk; it only lists the endpoints assessed without breaking down results by individual endpoint.",
+   "confidence": 0.75
+  },
+  {
+   "claim": "The LEADER trial post hoc analysis assessed cardiovascular death as one of the primary MACE outcomes.",
+   "cited_quote": "Assessed outcomes were MACE (cardiovascular death, nonfatal myocardial infarction, and nonfatal stroke)",
+   "source": "31721979",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states: \"Assessed outcomes were MACE (cardiovascular death, nonfatal myocardial infarction, and nonfatal stroke),\" confirming that cardiovascular death was one of the primary MACE outcomes assessed.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The meta-analysis concluded that liraglutide treatment decreases the risk of cardiovascular death among patients with type 2 diabetes.",
+   "cited_quote": "our results suggest that liraglutide treatment decreases the risk of MACE, AMI, all-cause death and cardiovascular death among patients with type 2 diabetes.",
+   "source": "31725627",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states in the conclusions: \"our results suggest that liraglutide treatment decreases the risk of MACE, AMI, all-cause death and cardiovascular death among patients with type 2 diabetes,\" and further supports this with specific statistics (RR = 0.77, 95% CI: 0.65-0.91, P = .002) for cardiovascular death.",
+   "confidence": 1.0
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "system": "B",
+ "question_id": "q07",
+ "pmids": [
+  "39258838",
+  "30653847",
+  "27979579",
+  "41184626"
+ ],
+ "answer": "Based on the provided passages, liraglutide demonstrates meaningful efficacy for weight management in children under 12 years with obesity, though the evidence suggests it may be more effective in adolescents than in younger children.\n\n1. **Phase 3a Trial (SCALE Kids, ages 6–<12):** In a 56-week randomized trial, liraglutide plus lifestyle interventions produced a mean BMI reduction of 5.8% compared to a 1.6% increase with placebo — an estimated difference of −7.4 percentage points. Body weight increased by only 1.6% with liraglutide versus 10.0% with placebo (estimated difference of −8.4 percentage points). Additionally, 46% of children in the liraglutide group achieved a ≥5% BMI reduction compared to only 9% in the placebo group.\n\n2. **Short-term trial (ages 7–11):** A shorter randomized trial found a significant reduction in BMI Z-score from baseline to end of treatment (estimated treatment difference: −0.28; P = 0.0062) with liraglutide.\n\n3. **Meta-analysis findings:** A meta-analysis of 7 randomized controlled trials found that liraglutide significantly decreased BMI, BMI z-score, body weight, HbA1c, fasting plasma glucose, and systolic blood pressure in obese children and adolescents. However, subgroup analyses suggested that children aged 6–12 years did not show a significantly different BMI z-score or body weight reduction compared to adolescents, and liraglutide was considered more suitable for adolescents. Long-term treatment (56 weeks) was significantly more effective than short-term treatment in reducing BMI z-score.\n\nOverall, liraglutide is effective and safe for weight management in children under 12 with obesity, particularly when used long-term alongside lifestyle interventions.",
+ "verdicts": [
+  {
+   "claim": "In a 56-week phase 3a trial in children aged 6 to <12 years with obesity, the mean percentage change from baseline in BMI was -5.8% with liraglutide and 1.6% with placebo, representing an estimated difference of -7.4 percentage points.",
+   "cited_quote": "At week 56, the mean percentage change from baseline in BMI was -5.8% with liraglutide and 1.6% with placebo, representing an estimated difference of -7.4 percentage points (95% confidence interval [CI], -11.6 to -3.2; P<0.001).",
+   "source": "39258838",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"At week 56, the mean percentage change from baseline in BMI was -5.8% with liraglutide and 1.6% with placebo, representing an estimated difference of -7.4 percentage points (95% confidence interval [CI], -11.6 to -3.2; P<0.001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The mean percentage change in body weight was 1.6% with liraglutide and 10.0% with placebo, representing an estimated difference of -8.4 percentage points.",
+   "cited_quote": "The mean percentage change in body weight was 1.6% with liraglutide and 10.0% with placebo, representing an estimated difference of -8.4 percentage points (95% CI, -13.4 to -3.3; P = 0.001)",
+   "source": "39258838",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean percentage change in body weight was 1.6% with liraglutide and 10.0% with placebo, representing an estimated difference of -8.4 percentage points (95% CI, -13.4 to -3.3; P = 0.001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A reduction in BMI of at least 5% occurred in 46% of participants in the liraglutide group and in only 9% of participants in the placebo group.",
+   "cited_quote": "a reduction in BMI of at least 5% occurred in 46% of participants in the liraglutide group and in 9% of participants in the placebo group (adjusted odds ratio, 6.3 [95% CI, 1.4 to 28.8]; P = 0.02)",
+   "source": "39258838",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"a reduction in BMI of at least 5% occurred in 46% of participants in the liraglutide group and in 9% of participants in the placebo group.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Treatment with liraglutide for 56 weeks plus lifestyle interventions resulted in a greater reduction in BMI than placebo plus lifestyle interventions in children aged 6 to <12 years.",
+   "cited_quote": "Among children (6 to <12 years of age) with obesity, treatment with liraglutide for 56 weeks plus lifestyle interventions resulted in a greater reduction in BMI than placebo plus lifestyle interventions.",
+   "source": "39258838",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the conclusions: \"Among children (6 to <12 years of age) with obesity, treatment with liraglutide for 56 weeks plus lifestyle interventions resulted in a greater reduction in BMI than placebo plus lifestyle interventions.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In a short-term trial in children aged 7–11 years, liraglutide produced a significant reduction in BMI Z-score from baseline to end of treatment (estimated treatment difference: -0.28; P = 0.0062).",
+   "cited_quote": "A significant reduction in body mass index (BMI) Z score from baseline to end of treatment (estimated treatment difference: -0.28; P = 0.0062) was observed.",
+   "source": "30653847",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A significant reduction in body mass index (BMI) Z score from baseline to end of treatment (estimated treatment difference: -0.28; P = 0.0062) was observed\" in a trial of children aged 7–11 years receiving liraglutide.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A meta-analysis of 7 randomized controlled trials found that liraglutide significantly decreased BMI, BMI z-score, body weight, HbA1c, fasting plasma glucose, and systolic blood pressure in obese children and adolescents.",
+   "cited_quote": "Liraglutide significantly decreased body mass index (BMI) (WMD: -0.57; P = 0.007), BMI z-score (WMD: -0.45; P < 0.00001), body weight (WMD: -0.31; P = 0.0004), HbA1c (WMD: -0.43; P = 0.004), fasting plasma glucose (WMD: -1.23; P = 0.003) and systolic blood pressure (WMD: -0.20; P = 0.03) compared with placebos in obese children and adolescents.",
+   "source": "41184626",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Seven trials involving 575 patients were included in the analysis. Liraglutide significantly decreased body mass index (BMI) (WMD: -0.57; P = 0.007), BMI z-score (WMD: -0.45; P < 0.00001), body weight (WMD: -0.31; P = 0.0004), HbA1c (WMD: -0.43; P = 0.004), fasting plasma glucose (WMD: -1.23; P = 0.003) and systolic blood pressure (WMD: -0.20; P = 0.03) compared with placebos in obese children and adolescents.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Subgroup analyses found that children aged 6–12 years did not have a significantly different BMI z-score or body weight reduction compared to adolescents, suggesting liraglutide may be more suitable for adolescents.",
+   "cited_quote": "Subgroup analyses found that children 6-12 years of age did not have a significantly different BMI z-score (z = 1.76; P = 0.08) and body weight (z = 1.75; P = 0.08) versus adolescents.",
+   "source": "41184626",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Subgroup analyses found that children 6-12 years of age did not have a significantly different BMI z-score (z = 1.76; P = 0.08) and body weight (z = 1.75; P = 0.08) versus adolescents,\" and the conclusion explicitly states \"Liraglutide was more suitable for adolescents.\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "Fifty-six weeks of liraglutide treatment significantly reduced BMI z-score compared to short-term treatment of less than 13 weeks.",
+   "cited_quote": "Fifty-six weeks of liraglutide treatment (z = 4.60; P < 0.00001) significantly reduced the BMI z-score versus the short-term treatment group (<13 weeks) (z = 1.20; P = 0.23).",
+   "source": "41184626",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Fifty-six weeks of liraglutide treatment (z = 4.60; P < 0.00001) significantly reduced the BMI z-score versus the short-term treatment group (<13 weeks) (z = 1.20; P = 0.23).\"",
+   "confidence": 0.99
+  }
+ ]
+}

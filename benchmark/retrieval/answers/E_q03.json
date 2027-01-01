@@ -1,0 +1,133 @@
+{
+ "system": "E",
+ "question_id": "q03",
+ "pmids": [
+  "35015037",
+  "30122305",
+  "39930946",
+  "31539622"
+ ],
+ "answer": "Once-weekly semaglutide consistently demonstrates significantly greater weight loss compared to once-daily liraglutide in adults with overweight or obesity, as shown across multiple randomized controlled trials and a meta-analysis:\n\n1. **STEP 8 Trial (68 weeks, without diabetes):** Semaglutide 2.4 mg once-weekly produced a mean weight change of -15.8% vs. -6.4% with liraglutide 3.0 mg once-daily — a difference of -9.4 percentage points. Participants on semaglutide were also significantly more likely to achieve ≥10%, ≥15%, and ≥20% weight loss thresholds.\n\n2. **Phase 2 Dose-Ranging Trial (52 weeks, without diabetes):** Semaglutide at doses of 0.2 mg or more produced mean bodyweight reductions of -11.2% to -13.8%, all significantly greater than liraglutide's -7.8%.\n\n3. **Meta-Analysis of RCTs:** Pooling three RCTs (922 patients), once-weekly semaglutide significantly reduced body weight compared to once-daily liraglutide (WMD: -4.55; 95% CI: -6.43, -2.67), with comparable rates of severe and gastrointestinal adverse effects between the two drugs.\n\n4. **SUSTAIN 10 (Type 2 Diabetes, 30 weeks):** In patients with type 2 diabetes, semaglutide 1.0 mg once-weekly reduced body weight by 5.8 kg vs. 1.9 kg with liraglutide 1.2 mg once-daily, a statistically significant difference.\n\nIn summary, once-weekly semaglutide leads to substantially more weight loss than once-daily liraglutide across different populations and doses, with broadly similar but not identical safety profiles (gastrointestinal adverse events are common with both, though rates of discontinuation may differ).",
+ "verdicts": [
+  {
+   "claim": "In the STEP 8 trial, the mean weight change from baseline was -15.8% with semaglutide vs -6.4% with liraglutide, a difference of -9.4 percentage points.",
+   "cited_quote": "The mean weight change from baseline was -15.8% with semaglutide vs -6.4% with liraglutide (difference, -9.4 percentage points [95% CI, -12.0 to -6.8]; P < .001)",
+   "source": "35015037",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean weight change from baseline was -15.8% with semaglutide vs -6.4% with liraglutide (difference, -9.4 percentage points [95% CI, -12.0 to -6.8]; P < .001)\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the STEP 8 trial, participants had significantly greater odds of achieving ≥10%, ≥15%, and ≥20% weight loss with semaglutide vs liraglutide.",
+   "cited_quote": "Participants had significantly greater odds of achieving 10% or more, 15% or more, and 20% or more weight loss with semaglutide vs liraglutide (70.9% of participants vs 25.6% [odds ratio, 6.3 {95% CI, 3.5 to 11.2}], 55.6% vs 12.0% [odds ratio, 7.9 {95% CI, 4.1 to 15.4}], and 38.5% vs 6.0% [odds ratio, 8.2 {95% CI, 3.5 to 19.1}], respectively; all P < .001)",
+   "source": "35015037",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Participants had significantly greater odds of achieving 10% or more, 15% or more, and 20% or more weight loss with semaglutide vs liraglutide (70.9% of participants vs 25.6% [odds ratio, 6.3 {95% CI, 3.5 to 11.2}], 55.6% vs 12.0% [odds ratio, 7.9 {95% CI, 4.1 to 15.4}], and 38.5% vs 6.0% [odds ratio, 8.2 {95% CI, 3.5 to 19.1}], respectively; all P < .001).\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In the STEP 8 trial, proportions of participants discontinuing treatment were 13.5% with semaglutide and 27.6% with liraglutide.",
+   "cited_quote": "Proportions of participants discontinuing treatment for any reason were 13.5% with semaglutide and 27.6% with liraglutide.",
+   "source": "35015037",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Proportions of participants discontinuing treatment for any reason were 13.5% with semaglutide and 27.6% with liraglutide.\"",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In the STEP 8 trial, gastrointestinal adverse events were reported at similar rates: 84.1% with semaglutide and 82.7% with liraglutide.",
+   "cited_quote": "Gastrointestinal adverse events were reported by 84.1% with semaglutide and 82.7% with liraglutide.",
+   "source": "35015037",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Gastrointestinal adverse events were reported by 84.1% with semaglutide and 82.7% with liraglutide,\" which matches the claim's figures exactly.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In a phase 2 dose-ranging trial, mean bodyweight reductions for semaglutide 0.2 mg or more versus liraglutide were all significant (-13.8% to -11.2% vs -7.8%).",
+   "cited_quote": "Mean bodyweight reductions for 0·2 mg or more of semaglutide versus liraglutide were all significant (-13·8% to -11·2% vs -7·8%).",
+   "source": "30122305",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Mean bodyweight reductions for 0·2 mg or more of semaglutide versus liraglutide were all significant (-13·8% to -11·2% vs -7·8%),\" and confirms this was a \"dose-ranging, phase 2 trial.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the phase 2 trial, estimated weight loss of 10% or more occurred in 10% of placebo participants compared with 37-65% receiving semaglutide 0.1 mg or more.",
+   "cited_quote": "Estimated weight loss of 10% or more occurred in 10% of participants receiving placebo compared with 37-65% receiving 0·1 mg or more of semaglutide (p<0·0001 vs placebo).",
+   "source": "30122305",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Estimated weight loss of 10% or more occurred in 10% of participants receiving placebo compared with 37-65% receiving 0·1 mg or more of semaglutide (p<0·0001 vs placebo).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A meta-analysis of three RCTs found that once-weekly semaglutide significantly reduced body weight compared to once-daily liraglutide (WMD: -4.55; 95% CI: -6.43, -2.67).",
+   "cited_quote": "OW semaglutide significantly reduced body weight (WMD: -4.55; 95% CI: -6.43, -2.67, p < 0.01)",
+   "source": "39930946",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Three RCTs with a total of 922 patients were included in our meta-analysis. The results indicated that OW semaglutide significantly reduced body weight (WMD: -4.55; 95% CI: -6.43, -2.67, p < 0.01)...in comparison to OD liraglutide.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The meta-analysis found that the risk of severe and gastrointestinal adverse effects was comparable between once-weekly semaglutide and once-daily liraglutide.",
+   "cited_quote": "The risk of severe adverse effects (OR, 1.66; 95% CI, 0.53-5.16; p = 0.38) and gastrointestinal adverse effects (OR, 1.84; 95% CI, 0.82-4.14; p = 0.14) was comparable between both groups.",
+   "source": "39930946",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The risk of severe adverse effects (OR, 1.66; 95% CI, 0.53-5.16; p = 0.38) and gastrointestinal adverse effects (OR, 1.84; 95% CI, 0.82-4.14; p = 0.14) was comparable between both groups.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the SUSTAIN 10 trial in type 2 diabetes patients, mean body weight decreased by 5.8 kg with semaglutide and 1.9 kg with liraglutide.",
+   "cited_quote": "Mean body weight (baseline 96.9kg) decreased by 5.8kg with semaglutide and 1.9kg with liraglutide (ETD -3.83kg; 95% CI -4.57 to -3.09, P<0.0001).",
+   "source": "31539622",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Mean body weight (baseline 96.9kg) decreased by 5.8kg with semaglutide and 1.9kg with liraglutide.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In SUSTAIN 10, gastrointestinal disorders were more frequent with semaglutide vs liraglutide (43.9% vs 38.3%), as were adverse events leading to premature treatment discontinuation (11.4% vs 6.6%).",
+   "cited_quote": "more frequent gastrointestinal disorders (the most common adverse events [AEs]) and AEs leading to premature treatment discontinuation with semaglutide vs liraglutide (43.9% vs 38.3% and 11.4% vs 6.6%, respectively)",
+   "source": "31539622",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"more frequent gastrointestinal disorders (the most common adverse events [AEs]) and AEs leading to premature treatment discontinuation with semaglutide vs liraglutide (43.9% vs 38.3% and 11.4% vs 6.6%, respectively),\" which exactly matches the claim's figures and assertions.",
+   "confidence": 1.0
+  }
+ ]
+}

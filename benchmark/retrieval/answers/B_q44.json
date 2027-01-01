@@ -1,0 +1,133 @@
+{
+ "system": "B",
+ "question_id": "q44",
+ "pmids": [
+  "40810985",
+  "34894326",
+  "40239470",
+  "29756388"
+ ],
+ "answer": "The evidence across multiple systematic reviews, meta-analyses, and clinical trials is mixed but generally suggests that semaglutide does not significantly increase the overall risk of diabetic retinopathy (DR), though certain subgroups and specific outcomes warrant caution.\n\n1. **Overall DR risk – no significant increase:** The largest and most recent meta-analysis (78 trials, 73,640 participants) found no significant association between semaglutide and diabetic retinopathy. An earlier meta-analysis of 23 trials also found no overall increased risk, though a subgroup signal was noted.\n\n2. **Subgroup risks – caution warranted:** When compared specifically to placebo (rather than active comparators), semaglutide was associated with a modestly increased DR risk. Older patients (≥60 years) and those with longer diabetes duration (≥10 years) also showed elevated risk in subgroup analyses.\n\n3. **Central retinal thickness (CRT):** A small randomized trial post-hoc analysis found a slight increase in CRT with semaglutide, but this was largely explained by improved glycemic control (increased Time in Range), suggesting the mechanism may be rapid glycemic improvement rather than a direct drug effect.\n\n4. **NAION risk:** The most recent meta-analysis found a significant association between semaglutide and nonarteritic anterior ischemic optic neuropathy (NAION), though the evidence was insufficient for definitive conclusions.\n\n5. **Gastrointestinal and other safety signals:** Semaglutide is associated with increased gastrointestinal adverse events, and results for retinopathy require further post-approval pharmacovigilance.\n\nIn summary, semaglutide does not appear to significantly increase overall DR risk, but caution is advised in older patients, those with long-standing diabetes, and when used versus placebo. The potential link with NAION requires further study.",
+ "verdicts": [
+  {
+   "claim": "A large meta-analysis of 78 trials with 73,640 participants found that semaglutide did not increase or reduce the risk of diabetic retinopathy overall.",
+   "cited_quote": "Semaglutide did not increase or reduce the risk of eye disorders (OR, 1.01; 95% CI, 0.91-1.12) or diabetic retinopathy (OR, 1.04; 95% CI, 0.92-1.17).",
+   "source": "40810985",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A total of 78 trials with 73 640 participants were included\" and \"Semaglutide did not increase or reduce the risk of eye disorders (OR, 1.01; 95% CI, 0.91-1.12) or diabetic retinopathy (OR, 1.04; 95% CI, 0.92-1.17).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A meta-analysis of 23 randomized trials involving 22,096 patients with T2DM found that overall, semaglutide was not associated with increased diabetic retinopathy risk compared with controls.",
+   "cited_quote": "Overall, semaglutide was not associated with increased DR risk compared with controls when all trials were combined (RR 1.14, 95% CI 0.98-1.33).",
+   "source": "34894326",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A total of 23 randomized trials involving 22,096 patients with T2DM were included\" and \"Overall, semaglutide was not associated with increased DR risk compared with controls when all trials were combined (RR 1.14, 95% CI 0.98-1.33).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "However, subgroup analysis showed that semaglutide was associated with an increased risk of diabetic retinopathy specifically when compared to placebo.",
+   "cited_quote": "Subgroup analysis showed that semaglutide was associated with an increased risk of DR compared with placebo (RR 1.24, 95% CI 1.03-1.50).",
+   "source": "34894326",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Subgroup analysis showed that semaglutide was associated with an increased risk of DR compared with placebo (RR 1.24, 95% CI 1.03-1.50).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Older patients (≥60 years) and those with longer diabetes duration (≥10 years) showed an increased risk of diabetic retinopathy when using semaglutide.",
+   "cited_quote": "patient age ≥ 60 years and diabetes duration ≥ 10 years were also factors for increased risk of DR when using semaglutide (RR 1.27, 95% CI 1.02-1.59; RR 1.28, 95% CI 1.04-1.58, respectively).",
+   "source": "34894326",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"patient age ≥ 60 years and diabetes duration ≥ 10 years were also factors for increased risk of DR when using semaglutide (RR 1.27, 95% CI 1.02-1.59; RR 1.28, 95% CI 1.04-1.58, respectively).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The SUSTAIN 6 trial found a significantly higher rate of retinopathy complications in the semaglutide-treated group compared with placebo.",
+   "cited_quote": "The SUSTAIN 6 trial found a significantly higher rate of retinopathy complications in the semaglutide-treated group compared with the placebo group.",
+   "source": "34894326",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The SUSTAIN 6 trial found a significantly higher rate of retinopathy complications in the semaglutide-treated group compared with the placebo group.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A post-hoc analysis found that semaglutide treatment did not impact central retinal thickness beyond what could be explained by changes in glycemia.",
+   "cited_quote": "Semaglutide treatment did not impact CRT beyond what could be explained by changes in glycaemia.",
+   "source": "40239470",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the conclusion: \"Semaglutide treatment did not impact CRT beyond what could be explained by changes in glycaemia,\" which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Across all interventions, increased Time in Range (improved glycemic control) was associated with increases in central retinal thickness, supporting the link between rapid glycemic improvement and diabetic retinopathy.",
+   "cited_quote": "Across all interventions, increased TIR was associated with increases in CRT, thus supporting the link between rapid improved glycemia and DR.",
+   "source": "40239470",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Across all interventions, increased TIR was associated with increases in CRT (0.07 μm, 95%CI[0.03; 0.12]μm, p = 0.002)\" and concludes this \"support[s] the link between rapid improved glycemia and DR.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide was associated with a significant odds of nonarteritic anterior ischemic optic neuropathy (NAION), though current evidence remains insufficient for definitive conclusions.",
+   "cited_quote": "Treatment with semaglutide was associated with a significant odds of NAION (OR, 3.92; 95% CI, 1.02-15.02).",
+   "source": "40810985",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Treatment with semaglutide was associated with a significant odds of NAION (OR, 3.92; 95% CI, 1.02-15.02)\" and further clarifies that \"current evidence remains insufficient to establish definitive conclusions regarding its association with NAION.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Trial sequential analysis confirmed that the sample size was sufficient to avoid missing alternative results for diabetic retinopathy, but not for NAION.",
+   "cited_quote": "TSA provided evidence that the sample size was sufficient to avoid missing alternative results for diabetic retinopathy but not for NAION.",
+   "source": "40810985",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"TSA provided evidence that the sample size was sufficient to avoid missing alternative results for diabetic retinopathy but not for NAION.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "An earlier systematic review noted that the odds ratio for diabetic retinopathy with semaglutide compared to placebo was 1.32, and called for further post-approval pharmacovigilance.",
+   "cited_quote": "the odds ratio for diabetic retinopathy compared with placebo was 1.32 (95% CI, 0.98-1.77). CONCLUSIONS: ... Results for pancreatitis and retinopathy require further assessment in post-approval pharmacovigilance studies.",
+   "source": "29756388",
+   "label": "hallucinated_quote",
+   "faithful": false,
+   "located": false,
+   "locate_score": 73.2,
+   "support": "not_found",
+   "rationale": "Cited quote not found in the retrieved source.",
+   "confidence": 1.0
+  }
+ ]
+}

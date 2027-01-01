@@ -1,0 +1,121 @@
+{
+ "system": "C",
+ "question_id": "q34",
+ "pmids": [
+  "42189538",
+  "29480848",
+  "37991022",
+  "21584276"
+ ],
+ "answer": "The evidence from the provided passages suggests that GLP-1 receptor agonists (GLP-1RAs) show some promise for smoking cessation, but results remain mixed and inconclusive. Here is a summary of the key findings:\n\n1. **Semaglutide (once-weekly):** A phase 2a randomized clinical trial found that semaglutide monotherapy did not significantly increase laboratory smoking resistance or reduce weekly cigarettes per day. However, it did significantly reduce nicotine craving and body weight, and supplementary analyses showed greater reductions in laboratory smoking in the semaglutide group. The authors called for larger trials to evaluate GLP-1RA effects on cessation.\n\n2. **Exenatide (once-weekly):** A clinical trial protocol was designed to test whether extended-release exenatide reduces smoking, craving, and withdrawal symptoms in treatment-seeking smokers. The hypothesis was that exenatide would increase smoking abstinence above that achieved with standard nicotine replacement therapy, but results from this trial were not reported in the passage.\n\n3. **Dulaglutide:** While primarily studied for smoking cessation, a secondary analysis found that dulaglutide reduced alcohol consumption by 29% compared to placebo, contributing to evidence that GLP-1 agonists may broadly reduce substance use. However, direct effects on smoking cessation outcomes were not reported in this passage.\n\nOverall, preclinical and early clinical data are encouraging, but definitive evidence of GLP-1RA efficacy for smoking cessation in humans is still lacking, and larger, well-powered trials are needed.",
+ "verdicts": [
+  {
+   "claim": "Preclinical and early clinical data indicate that GLP-1 receptor agonists warrant consideration for smoking cessation.",
+   "cited_quote": "Preclinical and early clinical data indicate that glucagon-like peptide-1 receptor agonists (GLP-1RAs) warrant consideration for smoking cessation and prevention of associated cardiometabolic risks.",
+   "source": "42189538",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Preclinical and early clinical data indicate that glucagon-like peptide-1 receptor agonists (GLP-1RAs) warrant consideration for smoking cessation and prevention of associated cardiometabolic risks.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In a phase 2a randomized clinical trial, semaglutide did not significantly increase laboratory smoking resistance or reduce weekly cigarettes per day.",
+   "cited_quote": "In this phase 2a randomized clinical trial, semaglutide monotherapy did not significantly increase laboratory smoking resistance or reduce weekly cigarettes per day but reduced nicotine craving and body weight.",
+   "source": "42189538",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"semaglutide monotherapy did not significantly increase laboratory smoking resistance or reduce weekly cigarettes per day\" in the conclusions section, which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Semaglutide significantly reduced cigarette craving over the treatment period.",
+   "cited_quote": "Semaglutide reduced cigarette craving (treatment-by-time interaction: β = -0.11 [95% CI, -0.20 to -0.03]; P = .01) and body weight (β = -0.04 [95% CI, -0.05 to -0.03]; P < .001) over treatment weeks.",
+   "source": "42189538",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide reduced cigarette craving (treatment-by-time interaction: β = -0.11 [95% CI, -0.20 to -0.03]; P = .01)\" with a statistically significant p-value of .01, confirming the reduction was significant over the treatment period.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Supplementary analyses showed significantly greater reductions in laboratory smoking in the semaglutide group compared to placebo.",
+   "cited_quote": "Supplementary change score analyses indicated significantly greater reductions in laboratory smoking (β = -0.69 [95% CI, -1.26 to -0.13]; P = .02; d = 0.67) in the semaglutide group vs the placebo group after treatment.",
+   "source": "42189538",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Supplementary change score analyses indicated significantly greater reductions in laboratory smoking (β = -0.69 [95% CI, -1.26 to -0.13]; P = .02; d = 0.67) in the semaglutide group vs the placebo group after treatment.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Larger trials are needed to evaluate the effects of GLP-1RA therapies on smoking cessation and related outcomes.",
+   "cited_quote": "Larger trials should evaluate effects of GLP-1RA therapies on cessation, postcessation weight gain, and cardiometabolic outcomes in people who smoke.",
+   "source": "42189538",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Larger trials should evaluate effects of GLP-1RA therapies on cessation, postcessation weight gain, and cardiometabolic outcomes in people who smoke.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Approved pharmacological treatments for smoking cessation are only marginally effective, underscoring the need for improved pharmacotherapies such as GLP-1 agonists.",
+   "cited_quote": "Approved pharmacological treatments for smoking cessation are marginally effective, underscoring the need for improved pharmacotherapies. A novel approach might use glucagon-like peptide-1 (GLP-1) agonists, which reduce alcohol and drug use in preclinical studies.",
+   "source": "29480848",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Approved pharmacological treatments for smoking cessation are marginally effective, underscoring the need for improved pharmacotherapies. A novel approach might use glucagon-like peptide-1 (GLP-1) agonists,\" which directly establishes both parts of the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The exenatide trial hypothesized that the GLP-1 agonist would increase smoking abstinence above that achieved with standard nicotine replacement therapy.",
+   "cited_quote": "We hypothesize that exenatide will increase the number of participants able to achieve complete smoking abstinence above that achieved via standard NRT and that exenatide will reduce craving and withdrawal symptoms, as well as cue-induced craving for cigarettes.",
+   "source": "29480848",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"We hypothesize that exenatide will increase the number of participants able to achieve complete smoking abstinence above that achieved via standard NRT.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Dulaglutide, a GLP-1 agonist studied in the context of smoking cessation, reduced alcohol consumption by 29% compared to placebo at 12 weeks.",
+   "cited_quote": "At week 12, participants receiving dulaglutide drank 29% less (relative effect = 0.71, 95% CI 0.52-0.97, P = 0.04) than participants receiving placebo.",
+   "source": "37991022",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"At week 12, participants receiving dulaglutide drank 29% less (relative effect = 0.71, 95% CI 0.52-0.97, P = 0.04) than participants receiving placebo,\" and confirms the study was \"evaluating the GLP-1 agonist dulaglutide as a therapy for smoking cessation.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Clinical study results on GLP-1 agonism and reward processes in humans remain inconclusive.",
+   "cited_quote": "Some trials have shown an effect of GLP-1 agonism on reward processes in humans; however, results from clinical studies remain inconclusive.",
+   "source": "37991022",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Some trials have shown an effect of GLP-1 agonism on reward processes in humans; however, results from clinical studies remain inconclusive.\"",
+   "confidence": 1.0
+  }
+ ]
+}

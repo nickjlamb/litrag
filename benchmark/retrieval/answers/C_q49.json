@@ -1,0 +1,97 @@
+{
+ "system": "C",
+ "question_id": "q49",
+ "pmids": [
+  "34514682",
+  "29536338",
+  "39046272",
+  "42536519"
+ ],
+ "answer": "Based on the provided passages, nausea and vomiting are the most commonly reported adverse events with semaglutide. Here is a summary of their incidence and impact on treatment discontinuation:\n\n**Incidence of Nausea and Vomiting:**\n- In the pooled STEP 1–3 trials (semaglutide 2.4 mg for overweight/obesity), nausea occurred in 43.9% of semaglutide-treated participants vs. 16.1% on placebo, and vomiting occurred in 24.5% vs. 6.3% on placebo.\n- A broader meta-analysis of 23 randomized controlled trials (57,911 participants) confirmed that the primary adverse event associated with semaglutide is gastrointestinal in nature, specifically nausea and vomiting.\n- A systematic review and meta-analysis in nondiabetic patients confirmed that nausea, vomiting, diarrhea, and constipation were the most commonly reported gastrointestinal events with semaglutide.\n\n**Severity and Nature:**\n- The vast majority of gastrointestinal adverse events with semaglutide 2.4 mg were non-serious (99.5%) and mild-to-moderate (98.1%), and they were typically transient, occurring most frequently during or shortly after dose escalation.\n\n**Treatment Discontinuation:**\n- In the STEP 1–3 trials, only 4.3% of semaglutide-treated participants permanently discontinued treatment due to gastrointestinal adverse events.\n- In a meta-analysis of nondiabetic patients, treatment discontinuation due to adverse events was significantly higher in the semaglutide group compared to placebo (RR 2.62, 95% CI: 1.70–4.03; P = .001), though serious adverse events remained uncommon.",
+ "verdicts": [
+  {
+   "claim": "In the STEP 1–3 trials, nausea occurred in 43.9% of semaglutide 2.4 mg-treated participants compared to 16.1% on placebo.",
+   "cited_quote": "nausea (43.9% vs. 16.1% of participants)",
+   "source": "34514682",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"most frequently nausea (43.9% vs. 16.1% of participants)\" when comparing semaglutide 2.4 mg to placebo in the STEP 1-3 trials.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Vomiting occurred in 24.5% of semaglutide-treated participants versus 6.3% on placebo in the STEP 1–3 trials.",
+   "cited_quote": "vomiting (24.5% vs. 6.3%)",
+   "source": "34514682",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"vomiting (24.5% vs. 6.3%)\" when listing the most frequent GI AEs with semaglutide 2.4 mg compared to placebo in the STEP 1-3 trials.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A meta-analysis of 23 randomized controlled trials confirmed that the primary adverse event associated with semaglutide is gastrointestinal, specifically nausea and vomiting.",
+   "cited_quote": "The meta-analysis revealed that the adverse event associated with semaglutide is gastrointestinal in nature (nausea and vomiting).",
+   "source": "39046272",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"A total of 23 studies met the inclusion criteria\" and \"The meta-analysis revealed that the adverse event associated with semaglutide is gastrointestinal in nature (nausea and vomiting),\" directly confirming both the number of RCTs and the primary adverse event finding.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In a systematic review and meta-analysis of nondiabetic patients, nausea, vomiting, diarrhea, and constipation were the most commonly reported gastrointestinal events with semaglutide.",
+   "cited_quote": "nausea, vomiting, diarrhea, and constipation representing the most commonly reported events",
+   "source": "42536519",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"nausea, vomiting, diarrhea, and constipation representing the most commonly reported events\" among gastrointestinal adverse events in a meta-analysis of adults with overweight or obesity without type 2 diabetes mellitus.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Most gastrointestinal adverse events with semaglutide 2.4 mg were non-serious and mild-to-moderate in severity.",
+   "cited_quote": "Most GI AEs with semaglutide were non-serious (99.5% of AEs), mild-to-moderate (98.1%), transient and occurred most frequently during/shortly after dose escalation.",
+   "source": "34514682",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Most GI AEs with semaglutide were non-serious (99.5% of AEs), mild-to-moderate (98.1%), transient and occurred most frequently during/shortly after dose escalation.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Only 4.3% of semaglutide-treated participants in the STEP 1–3 trials permanently discontinued treatment due to gastrointestinal adverse events.",
+   "cited_quote": "Few semaglutide-treated participants (4.3%) permanently discontinued treatment for GI AEs.",
+   "source": "34514682",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Few semaglutide-treated participants (4.3%) permanently discontinued treatment for GI AEs,\" which matches the claim exactly.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In a meta-analysis of nondiabetic patients, treatment discontinuation due to adverse events was significantly higher in the semaglutide group compared to placebo.",
+   "cited_quote": "Treatment discontinuation due to adverse events was also significantly higher in the semaglutide group (RR 2.62, 95% CI: 1.70-4.03; P = .001).",
+   "source": "42536519",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Treatment discontinuation due to adverse events was also significantly higher in the semaglutide group (RR 2.62, 95% CI: 1.70-4.03; P = .001)\" in a meta-analysis of adults with overweight or obesity \"without type 2 diabetes mellitus.\"",
+   "confidence": 0.99
+  }
+ ]
+}

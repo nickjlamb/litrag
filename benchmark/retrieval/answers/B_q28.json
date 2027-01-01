@@ -1,0 +1,97 @@
+{
+ "system": "B",
+ "question_id": "q28",
+ "pmids": [
+  "41100405",
+  "40550133",
+  "39551891",
+  "39555826"
+ ],
+ "answer": "Tirzepatide significantly reduces the risk of worsening heart failure in people with obesity. Evidence from the SUMMIT trial and related analyses shows that tirzepatide lowered the rate of worsening heart-failure events, reduced circulatory volume-pressure overload, decreased systemic inflammation, and improved health status (quality of life) compared to placebo. A broader meta-analysis found a neutral overall effect on heart failure across diverse T2DM/obesity populations, but notable benefits were observed in specific subgroups (e.g., patients ≤58 years old and those on monotherapy).",
+ "verdicts": [
+  {
+   "claim": "In the SUMMIT trial, worsening heart-failure events occurred significantly less often in the tirzepatide group (8.0%) than in the placebo group (14.2%), with a hazard ratio of 0.54.",
+   "cited_quote": "Worsening heart-failure events occurred in 29 patients (8.0%) in the tirzepatide group and in 52 patients (14.2%) in the placebo group (hazard ratio, 0.54; 95% CI, 0.34 to 0.85)",
+   "source": "39555826",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Worsening heart-failure events occurred in 29 patients (8.0%) in the tirzepatide group and in 52 patients (14.2%) in the placebo group (hazard ratio, 0.54; 95% CI, 0.34 to 0.85).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Tirzepatide led to a lower risk of the composite of death from cardiovascular causes or worsening heart failure compared to placebo in patients with HFpEF and obesity.",
+   "cited_quote": "Treatment with tirzepatide led to a lower risk of a composite of death from cardiovascular causes or worsening heart failure than placebo and improved health status in patients with heart failure with preserved ejection fraction and obesity.",
+   "source": "39555826",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Treatment with tirzepatide led to a lower risk of a composite of death from cardiovascular causes or worsening heart failure than placebo\" and provides the supporting data (hazard ratio, 0.62; 95% CI, 0.41 to 0.95; P = 0.026) in patients with heart failure with preserved ejection fraction and obesity.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide significantly reduced systolic blood pressure and estimated blood volume in HFpEF patients with obesity, mechanisms that contribute to reduced circulatory overload.",
+   "cited_quote": "tirzepatide treatment at 52 weeks, as compared with placebo, reduced systolic blood pressure (estimated treatment difference (ETD) -5 mmHg, 95% confidence interval (CI) -7 to -3; P < 0.001), decreased estimated blood volume (ETD -0.58 l, 95% CI -0.63 to -0.52; P < 0.001) and reduced C-reactive protein levels (ETD -37.2%, 95% CI -45.7 to -27.3; P < 0.001).",
+   "source": "39551891",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states that \"tirzepatide treatment at 52 weeks, as compared with placebo, reduced systolic blood pressure (ETD -5 mmHg... P < 0.001), decreased estimated blood volume (ETD -0.58 l... P < 0.001)\" and concludes that \"tirzepatide reduced circulatory volume-pressure overload,\" directly establishing both the mechanisms and their contribution to reduced circulatory overload.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Tirzepatide mitigated cardiovascular-kidney end-organ injury in HFpEF patients with obesity by reducing circulatory volume-pressure overload and systemic inflammation.",
+   "cited_quote": "tirzepatide reduced circulatory volume-pressure overload and systemic inflammation and mitigated cardiovascular-kidney end-organ injury in patients with HFpEF and obesity",
+   "source": "39551891",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"tirzepatide reduced circulatory volume-pressure overload and systemic inflammation and mitigated cardiovascular-kidney end-organ injury in patients with HFpEF and obesity.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide improved health status (KCCQ-CSS) significantly more than placebo at 52 weeks in patients with HFpEF and obesity.",
+   "cited_quote": "At 52 weeks, the mean (±SD) change in the KCCQ-CSS was 19.5±1.2 in the tirzepatide group as compared with 12.7±1.3 in the placebo group (between-group difference, 6.9; 95% CI, 3.3 to 10.6; P<0.001).",
+   "source": "39555826",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the mean (±SD) change in the KCCQ-CSS was 19.5±1.2 in the tirzepatide group as compared with 12.7±1.3 in the placebo group (between-group difference, 6.9; 95% CI, 3.3 to 10.6; P<0.001),\" confirming a statistically significant improvement in health status with tirzepatide over placebo at 52 weeks.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A meta-analysis found that tirzepatide had a neutral overall effect on heart failure risk in patients with T2DM or obesity, with the effect not being statistically or clinically meaningful.",
+   "cited_quote": "tirzepatide had a neutral effect on the overall risk for heart failure (risk ratio [RR] 0.63 [95% confidence interval (CI) 0.35-1.13]), but the effect was neither statistically nor clinically meaningful (absolute risk reduction [ARR] 0.17%, number needed to treat [NNT] 588; Food and Drug Administration (FDA) minimal important difference [MID] 1.5%).",
+   "source": "41100405",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"tirzepatide had a neutral effect on the overall risk for heart failure (risk ratio [RR] 0.63 [95% confidence interval (CI) 0.35-1.13]), but the effect was neither statistically nor clinically meaningful,\" confirming both the neutral overall effect and the lack of statistical or clinical meaningfulness.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In patients aged ≤58 years, tirzepatide yielded a 60% relative risk reduction for heart failure (RR 0.40), while monotherapy with tirzepatide yielded a 57% relative risk reduction (RR 0.43).",
+   "cited_quote": "among patients ≤ 58 years of age, tirzepatide yielded a 60% relative risk reduction (i.e., RR = 0.40), while in patients undergoing monotherapy, it yielded a 57% relative risk reduction (i.e., RR = 0.43).",
+   "source": "41100405",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"among patients ≤ 58 years of age, tirzepatide yielded a 60% relative risk reduction (i.e., RR = 0.40), while in patients undergoing monotherapy, it yielded a 57% relative risk reduction (i.e., RR = 0.43).\"",
+   "confidence": 1.0
+  }
+ ]
+}

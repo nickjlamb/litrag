@@ -1,0 +1,133 @@
+{
+ "system": "B",
+ "question_id": "q33",
+ "pmids": [
+  "41326666",
+  "30099030",
+  "23158895",
+  "29235507"
+ ],
+ "answer": "The evidence from the provided passages is mixed but suggests some potential cognitive and neuroprotective benefits of liraglutide in Alzheimer's disease (AD), though results are not uniformly positive across all outcomes.\n\n1. **Cognitive outcomes in AD patients (Phase 2b trial):** The large ELAD trial found no significant difference in the primary outcome (cerebral glucose metabolism) between liraglutide and placebo. However, liraglutide-treated patients performed significantly better on the ADAS-Exec (executive function) secondary outcome. No significant differences were found in activities of daily living (ADCS-ADL) or overall dementia severity (CDR-SoB).\n\n2. **Neuroprotective effects on blood-brain glucose transport:** A smaller randomized trial found that liraglutide significantly raised blood-brain glucose transfer capacity (T_max) in AD patients back to levels seen in healthy volunteers, suggesting a potential neuroprotective mechanism.\n\n3. **Neural connectivity in at-risk individuals:** In cognitively normal individuals at risk for AD, liraglutide improved intrinsic connectivity within the default mode network (DMN) after 12 weeks, though no detectable cognitive differences were observed over that short duration.\n\n4. **Animal and preclinical rationale:** Multiple studies note that GLP-1 reduces amyloid-β and improves cognition in animal models, providing a biological basis for investigating liraglutide in AD.\n\nOverall, liraglutide shows some promising signals—particularly in executive function and blood-brain glucose transport—but has not demonstrated broad cognitive benefits across all measures in clinical trials.",
+ "verdicts": [
+  {
+   "claim": "The ELAD phase 2b trial found no significant difference in the primary outcome of cerebral glucose metabolism between liraglutide and placebo in mild to moderate AD.",
+   "cited_quote": "The primary outcome showed no significant differences in cerebral glucose metabolism (difference = -0.17; 95% confidence interval: -0.39 to 0.06; P = 0.14) between the two groups.",
+   "source": "41326666",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The primary outcome showed no significant differences in cerebral glucose metabolism (difference = -0.17; 95% confidence interval: -0.39 to 0.06; P = 0.14) between the two groups.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Liraglutide-treated patients performed significantly better on the ADAS-Exec (executive domain) secondary outcome compared to placebo.",
+   "cited_quote": "The secondary outcome-score on the Alzheimer's Disease Assessment Scale-Executive domain (ADAS-Exec)-performed better in liraglutide-treated patients compared to placebo (0.15; 95% confidence interval: 0.03-0.28; unadjusted P = 0.01).",
+   "source": "41326666",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states: \"The secondary outcome-score on the Alzheimer's Disease Assessment Scale-Executive domain (ADAS-Exec)-performed better in liraglutide-treated patients compared to placebo (0.15; 95% confidence interval: 0.03-0.28; unadjusted P = 0.01),\" directly establishing that liraglutide-treated patients performed significantly better on the ADAS-Exec compared to placebo.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "No significant differences were observed in activities of daily living or overall dementia severity scores in the ELAD trial.",
+   "cited_quote": "No significant differences were observed in Alzheimer's Disease Cooperative Study-Activities of Daily Living (ADCS-ADL) (-0.58; 95% confidence interval: -3.13 to 1.97; unadjusted P = 0.65) or Clinical Dementia Rating-Sum of Boxes (CDR-SoB) (-0.06; 95% confidence interval: -0.57 to 0.44; unadjusted P = 0.81) scores.",
+   "source": "41326666",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"No significant differences were observed in Alzheimer's Disease Cooperative Study-Activities of Daily Living (ADCS-ADL) (-0.58; 95% confidence interval: -3.13 to 1.97; unadjusted P = 0.65) or Clinical Dementia Rating-Sum of Boxes (CDR-SoB) (-0.06; 95% confidence interval: -0.57 to 0.44; unadjusted P = 0.81) scores,\" which correspond to activities of daily living and overall dementia severity, respectively.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Liraglutide was found to be generally safe and well tolerated in non-diabetic patients with Alzheimer's disease.",
+   "cited_quote": "Liraglutide was generally safe and well tolerated in non-diabetic patients with Alzheimer's disease.",
+   "source": "41326666",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Liraglutide was generally safe and well tolerated in non-diabetic patients with Alzheimer's disease.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In a randomized trial, liraglutide significantly raised blood-brain glucose transfer capacity in AD patients to levels comparable to healthy volunteers.",
+   "cited_quote": "The GLP-1 analog treatment, compared to placebo, highly significantly raised the T max estimates of cerebral cortex from 0.72 to 1.1 umol/g/min, equal to T max estimates in healthy volunteers.",
+   "source": "29235507",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states that \"The GLP-1 analog treatment, compared to placebo, highly significantly raised the T max estimates of cerebral cortex from 0.72 to 1.1 umol/g/min, equal to T max estimates in healthy volunteers,\" directly confirming the claim about liraglutide raising blood-brain glucose transfer capacity to levels comparable to healthy volunteers in a randomized trial.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Blood-brain glucose transfer capacity correlated inversely with duration of AD, and CMRglc correlated positively with cognition.",
+   "cited_quote": "In both AD groups at baseline, T max estimates correlated inversely with the duration of AD, as did the estimates of CMRglc that in turn were positively correlated with cognition.",
+   "source": "29235507",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In both AD groups at baseline, T max estimates correlated inversely with the duration of AD, as did the estimates of CMRglc that in turn were positively correlated with cognition.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In cognitively normal individuals at risk for AD, liraglutide improved intrinsic connectivity within the default mode network relative to placebo after 12 weeks.",
+   "cited_quote": "At time point 2, we observed significant improvement in intrinsic connectivity within the default mode network (DMN) in the active group relative to placebo.",
+   "source": "30099030",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"we observed significant improvement in intrinsic connectivity within the default mode network (DMN) in the active group relative to placebo\" after 12 weeks of liraglutide treatment in \"cognitively normal late middle-aged individuals with subjective cognitive complaints (half of subjects had family history of AD).\"",
+   "confidence": 0.95
+  },
+  {
+   "claim": "No detectable cognitive differences between liraglutide and placebo groups were observed in at-risk individuals after 12 weeks of treatment.",
+   "cited_quote": "There were no detectable cognitive differences between study groups after this duration of treatment.",
+   "source": "30099030",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"There were no detectable cognitive differences between study groups after this duration of treatment,\" referring to the 12-week liraglutide vs. placebo study in cognitively normal late middle-aged individuals with subjective cognitive complaints (at-risk individuals).",
+   "confidence": 0.98
+  },
+  {
+   "claim": "GLP-1 has been shown to reduce amyloid-β and improve cognition in animal studies, providing a rationale for its investigation in AD.",
+   "cited_quote": "Glucagon-like peptide-1 (GLP-1) reduces the amount of Aβ and improves cognition in animal studies.",
+   "source": "23158895",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Glucagon-like peptide-1 (GLP-1) reduces the amount of Aβ and improves cognition in animal studies,\" which directly establishes the claim and provides the rationale for investigating liraglutide (a GLP-1 receptor agonist) in AD patients.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Liraglutide has shown neuroprotective effects in animal models, motivating its clinical investigation in AD.",
+   "cited_quote": "Liraglutide, a glucagon-like peptide 1 (GLP-1) agonist and antidiabetic drug, has shown neuroprotective effects in animal models.",
+   "source": "41326666",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"Liraglutide, a glucagon-like peptide 1 (GLP-1) agonist and antidiabetic drug, has shown neuroprotective effects in animal models,\" and that the study \"aimed to evaluate the safety and efficacy of liraglutide in mild to moderate Alzheimer's disease syndrome,\" directly establishing that its neuroprotective effects in animal models motivated its clinical investigation in AD.",
+   "confidence": 0.97
+  }
+ ]
+}

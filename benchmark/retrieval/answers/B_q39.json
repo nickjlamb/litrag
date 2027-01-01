@@ -1,0 +1,73 @@
+{
+ "system": "B",
+ "question_id": "q39",
+ "pmids": [
+  "34922383",
+  "31539622",
+  "34463420",
+  "37646192"
+ ],
+ "answer": "Across multiple studies, semaglutide consistently demonstrates greater HbA1c reductions compared to dulaglutide.\n\n1. In an indirect treatment comparison (ITC), semaglutide 2.0 mg significantly reduced HbA1c more than dulaglutide 3.0 mg (ETD: -0.44% points) and dulaglutide 4.5 mg (ETD: -0.28% points).\n\n2. In the COMING study, a head-to-head randomized trial in Japanese patients, HbA1c was significantly lower in the semaglutide group compared to the dulaglutide group at 24 weeks, and the achievement rate of HbA1c <7% was also higher with semaglutide.\n\nIn summary, semaglutide lowers HbA1c more than dulaglutide, though it is also associated with higher rates of gastrointestinal side effects.",
+ "verdicts": [
+  {
+   "claim": "Semaglutide 2.0 mg significantly reduced HbA1c vs dulaglutide 3.0 mg with an estimated treatment difference of -0.44% points.",
+   "cited_quote": "Semaglutide 2.0 mg significantly reduced HbA1c vs dulaglutide 3.0 mg and 4.5 mg, with estimated treatment differences (ETDs) of -0.44% points (95% credible interval [CrI], -0.68 to -0.19) and -0.28% points (95% CrI, -0.52 to -0.03), respectively.",
+   "source": "34922383",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide 2.0 mg significantly reduced HbA1c vs dulaglutide 3.0 mg and 4.5 mg, with estimated treatment differences (ETDs) of -0.44% points (95% credible interval [CrI], -0.68 to -0.19)\" for dulaglutide 3.0 mg.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The ITC concluded that semaglutide 2.0 mg demonstrated significantly greater reductions from baseline in HbA1c compared to both dulaglutide 3.0 mg and 4.5 mg.",
+   "cited_quote": "This ITC demonstrated significantly greater reductions from baseline in HbA1c and body weight with semaglutide 2.0 mg vs dulaglutide 3.0 mg and 4.5 mg.",
+   "source": "34922383",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the conclusions: \"This ITC demonstrated significantly greater reductions from baseline in HbA1c and body weight with semaglutide 2.0 mg vs dulaglutide 3.0 mg and 4.5 mg,\" and the results section confirms \"Semaglutide 2.0 mg significantly reduced HbA1c vs dulaglutide 3.0 mg and 4.5 mg.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In a head-to-head randomized trial (COMING study) in Japanese patients, HbA1c at 24 weeks was significantly lower in the semaglutide group compared to the dulaglutide group.",
+   "cited_quote": "HbA1c level at 24 weeks was significantly lower in the semaglutide group (7.9 ± 0.5%-6.7 ± 0.5%) compared with the dulaglutide group (8.1 ± 0.6%-7.4 ± 0.8%) (p < .0001).",
+   "source": "37646192",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"HbA1c level at 24 weeks was significantly lower in the semaglutide group (7.9 ± 0.5%-6.7 ± 0.5%) compared with the dulaglutide group (8.1 ± 0.6%-7.4 ± 0.8%) (p < .0001)\" in a randomized trial of Japanese patients with type 2 diabetes.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "The achievement rate of HbA1c <7% was higher in the semaglutide group than the dulaglutide group in the COMING study.",
+   "cited_quote": "The achievement rate of HbA1c <7% was higher in the semaglutide group (p < .0001).",
+   "source": "37646192",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage states \"The achievement rate of HbA1c <7% was higher in the semaglutide group (p < .0001)\" and confirms the comparison between semaglutide and dulaglutide groups, but does not mention the study name \"COMING study,\" so the claim is supported in substance but cannot be fully verified as referring to the COMING study specifically.",
+   "confidence": 0.8
+  },
+  {
+   "claim": "However, gastrointestinal symptoms were more common with semaglutide than dulaglutide in the COMING study.",
+   "cited_quote": "gastrointestinal symptoms were observed in 13.2% of dulaglutide and 46.3% of semaglutide group (p < .01).",
+   "source": "37646192",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage confirms that gastrointestinal symptoms were more common with semaglutide (46.3%) than dulaglutide (13.2%) (p < .01), but the passage does not refer to this trial as the \"COMING study\" — that name is not mentioned anywhere in the passage.",
+   "confidence": 0.75
+  }
+ ]
+}

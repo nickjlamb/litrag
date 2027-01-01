@@ -1,0 +1,109 @@
+{
+ "system": "E",
+ "question_id": "q13",
+ "pmids": [
+  "40162642",
+  "31185157",
+  "40752805",
+  "40156843"
+ ],
+ "answer": "Yes, oral semaglutide reduces cardiovascular events in adults with type 2 diabetes. Evidence from multiple randomized controlled trials and a meta-analysis consistently supports this conclusion:\n\n1. **SOUL Trial (PMID 40162642):** In a large superiority trial of 9,650 participants with type 2 diabetes and atherosclerotic cardiovascular disease, chronic kidney disease, or both, oral semaglutide significantly reduced major adverse cardiovascular events (MACE) compared to placebo (HR 0.86; 95% CI, 0.77–0.96; P = 0.006), without an increase in serious adverse events.\n\n2. **PIONEER 6 Trial (PMID 31185157):** In an earlier cardiovascular safety trial of 3,183 high-risk patients with type 2 diabetes, oral semaglutide was non-inferior to placebo for MACE (HR 0.79; 95% CI, 0.57–1.11), and all-cause mortality was notably lower in the oral semaglutide group.\n\n3. **Meta-analysis (PMID 40752805):** A systematic review and meta-analysis of 5 RCTs including 13,875 patients confirmed a significant reduction in cardiovascular events with oral semaglutide (RR 0.86; 95% CI, 0.78–0.95; p = 0.0029), though individual components such as nonfatal stroke, nonfatal MI, cardiovascular death, and all-cause mortality did not reach statistical significance individually.\n\n4. **SOUL Subgroup Analysis (PMID 40156843):** The cardiovascular benefit of oral semaglutide was maintained regardless of concomitant SGLT2 inhibitor use, suggesting an independent cardioprotective effect.",
+ "verdicts": [
+  {
+   "claim": "In the SOUL trial, oral semaglutide significantly reduced the risk of major adverse cardiovascular events compared to placebo in adults with type 2 diabetes and atherosclerotic cardiovascular disease, chronic kidney disease, or both.",
+   "cited_quote": "A primary-outcome event occurred in 579 of the 4825 participants (12.0%; incidence, 3.1 events per 100 person-years) in the oral semaglutide group, as compared with 668 of the 4825 participants (13.8%; incidence, 3.7 events per 100 person-years) in the placebo group (hazard ratio, 0.86; 95% confidence interval, 0.77 to 0.96; P = 0.006).",
+   "source": "40162642",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the use of oral semaglutide was associated with a significantly lower risk of major adverse cardiovascular events than placebo\" in persons with type 2 diabetes and atherosclerotic cardiovascular disease, chronic kidney disease, or both, with a hazard ratio of 0.86 (P = 0.006).",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The SOUL trial concluded that oral semaglutide was associated with a significantly lower risk of major adverse cardiovascular events than placebo, without an increase in serious adverse events.",
+   "cited_quote": "Among persons with type 2 diabetes and atherosclerotic cardiovascular disease, chronic kidney disease, or both, the use of oral semaglutide was associated with a significantly lower risk of major adverse cardiovascular events than placebo, without an increase in the incidence of serious adverse events.",
+   "source": "40162642",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusions section directly states: \"the use of oral semaglutide was associated with a significantly lower risk of major adverse cardiovascular events than placebo, without an increase in the incidence of serious adverse events.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the PIONEER 6 trial, oral semaglutide was non-inferior to placebo for major adverse cardiovascular events in high-risk patients with type 2 diabetes.",
+   "cited_quote": "Major adverse cardiovascular events occurred in 61 of 1591 patients (3.8%) in the oral semaglutide group and 76 of 1592 (4.8%) in the placebo group (hazard ratio, 0.79; 95% confidence interval [CI], 0.57 to 1.11; P<0.001 for noninferiority).",
+   "source": "31185157",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the cardiovascular risk profile of oral semaglutide was not inferior to that of placebo\" and reports \"P<0.001 for noninferiority\" for the primary outcome of major adverse cardiovascular events in high-risk type 2 diabetes patients in the PIONEER 6 trial.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the PIONEER 6 trial, all-cause mortality was lower in the oral semaglutide group compared to placebo.",
+   "cited_quote": "Death from any cause occurred in 23 of 1591 patients (1.4%) in the oral semaglutide group and 45 of 1592 (2.8%) in the placebo group (hazard ratio, 0.51; 95% CI, 0.31 to 0.84).",
+   "source": "31185157",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Death from any cause occurred in 23 of 1591 patients (1.4%) in the oral semaglutide group and 45 of 1592 (2.8%) in the placebo group (hazard ratio, 0.51; 95% CI, 0.31 to 0.84),\" confirming that all-cause mortality was lower in the oral semaglutide group.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A meta-analysis of 5 RCTs found a significant reduction in cardiovascular events with oral semaglutide compared to placebo in type 2 diabetes patients.",
+   "cited_quote": "A significant difference was observed for cardiovascular events with a risk ratio (RR) of 0.86 (95 % CI: 0.78-0.95; p = 0.0029; I2 = 0 %) and hazard ratio (HR) of 0.85 (95 % CI: 0.77-0.95), respectively.",
+   "source": "40752805",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A total of 13,875 patients were included...from the 5 eligible studies\" and \"A significant difference was observed for cardiovascular events with a risk ratio (RR) of 0.86 (95% CI: 0.78-0.95; p = 0.0029)\" comparing oral semaglutide to placebo in T2DM patients.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The meta-analysis concluded that oral semaglutide is cardioprotective in type 2 diabetes patients, with consistent reductions in cardiovascular event risk.",
+   "cited_quote": "The meta-analysis revealed that oral semaglutide was cardioprotective in T2DM patients with consistent reductions in cardiovascular event risk.",
+   "source": "40752805",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion section of the passage states directly: \"The meta-analysis revealed that oral semaglutide was cardioprotective in T2DM patients with consistent reductions in cardiovascular event risk.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the SOUL trial, oral semaglutide reduced major adverse cardiovascular events independently of whether patients were also taking SGLT2 inhibitors.",
+   "cited_quote": "Oral semaglutide reduced major adverse cardiovascular event outcomes independently of concomitant SGLT2i treatment, and this combination appeared to be safe.",
+   "source": "40156843",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Oral semaglutide reduced major adverse cardiovascular event outcomes independently of concomitant SGLT2i treatment,\" and the interaction p-value of 0.66 confirms no significant heterogeneity between subgroups.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The overall cardiovascular risk reduction with oral semaglutide in the SOUL trial was 14% compared to placebo.",
+   "cited_quote": "the risk of the primary outcome in the overall trial population was 14% lower for oral semaglutide versus placebo (hazard ratio, 0.86; 95% CI, 0.77-0.96).",
+   "source": "40156843",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the risk of the primary outcome in the overall trial population was 14% lower for oral semaglutide versus placebo (hazard ratio, 0.86; 95% CI, 0.77-0.96).\"",
+   "confidence": 1.0
+  }
+ ]
+}

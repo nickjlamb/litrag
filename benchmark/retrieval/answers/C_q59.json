@@ -1,0 +1,12 @@
+{
+ "system": "C",
+ "question_id": "q59",
+ "pmids": [
+  "41161687",
+  "34647404",
+  "37700437",
+  "41032183"
+ ],
+ "answer": "The provided passages do not contain any information about tirzepatide and Parkinson's disease. The passages focus on tirzepatide's effects on obesity, weight loss, blood pressure, lipids, blood glucose, and inflammatory markers in populations with obesity and/or type 2 diabetes. Therefore, based solely on the available passages, it is not possible to determine whether tirzepatide slows the progression of Parkinson's disease.",
+ "verdicts": []
+}

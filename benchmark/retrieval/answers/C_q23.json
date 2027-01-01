@@ -1,0 +1,85 @@
+{
+ "system": "C",
+ "question_id": "q23",
+ "pmids": [
+  "31291786",
+  "28605608",
+  "34212533",
+  "36889425"
+ ],
+ "answer": "Yes, canagliflozin reduces the risk of kidney failure. Evidence from multiple trials and analyses consistently demonstrates this benefit across different patient populations, including those with type 2 diabetes and chronic kidney disease, East and South-East Asian patients, and across different age groups and sexes.",
+ "verdicts": [
+  {
+   "claim": "Canagliflozin reduces the risk of kidney failure in patients with type 2 diabetes mellitus and chronic kidney disease.",
+   "cited_quote": "Canagliflozin reduces the risk of kidney failure in patients with type 2 diabetes mellitus and chronic kidney disease",
+   "source": "31291786",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in both the background and conclusions: \"Canagliflozin reduces the risk of kidney failure in patients with type 2 diabetes mellitus and chronic kidney disease\" and \"Canagliflozin significantly reduced major cardiovascular events and kidney failure in patients with type 2 diabetes mellitus and chronic kidney disease.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the CREDENCE trial, canagliflozin significantly reduced major cardiovascular events and kidney failure, including in participants without previous cardiovascular disease.",
+   "cited_quote": "Canagliflozin significantly reduced major cardiovascular events and kidney failure in patients with type 2 diabetes mellitus and chronic kidney disease, including in participants who did not have previous cardiovascular disease.",
+   "source": "31291786",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion directly states: \"Canagliflozin significantly reduced major cardiovascular events and kidney failure in patients with type 2 diabetes mellitus and chronic kidney disease, including in participants who did not have previous cardiovascular disease.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the CANVAS Program, canagliflozin showed a possible benefit with respect to the composite renal outcome of a sustained 40% reduction in eGFR, need for renal-replacement therapy, or death from renal causes.",
+   "cited_quote": "the results showed a possible benefit of canagliflozin with respect to the progression of albuminuria (hazard ratio, 0.73; 95% CI, 0.67 to 0.79) and the composite outcome of a sustained 40% reduction in the estimated glomerular filtration rate, the need for renal-replacement therapy, or death from renal causes (hazard ratio, 0.60; 95% CI, 0.47 to 0.77)",
+   "source": "28605608",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"the results showed a possible benefit of canagliflozin with respect to...the composite outcome of a sustained 40% reduction in the estimated glomerular filtration rate, the need for renal-replacement therapy, or death from renal causes (hazard ratio, 0.60; 95% CI, 0.47 to 0.77).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In East and South-East Asian participants from the CREDENCE trial, canagliflozin lowered the risk of the primary renal/cardiovascular composite outcome.",
+   "cited_quote": "Canagliflozin lowered the risk of primary outcome (composite of end-stage kidney disease, doubling of serum creatinine level, or renal or cardiovascular death) in EA participants (hazard ratio 0.54, 95% confidence interval 0.35-0.84).",
+   "source": "34212533",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Canagliflozin lowered the risk of primary outcome (composite of end-stage kidney disease, doubling of serum creatinine level, or renal or cardiovascular death) in EA participants (hazard ratio 0.54, 95% confidence interval 0.35-0.84).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Canagliflozin consistently reduced the relative risk of kidney events in people with diabetic kidney disease across both sexes and all age subgroups studied.",
+   "cited_quote": "Canagliflozin consistently reduced the relative risk of kidney events in people with diabetic kidney disease in both sexes and across age subgroups.",
+   "source": "36889425",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Canagliflozin consistently reduced the relative risk of kidney events in people with diabetic kidney disease in both sexes and across age subgroups,\" with no statistically significant interaction by age (P=0.3) or sex (P=0.8).",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The absolute reduction in adverse kidney outcomes from canagliflozin was greater in younger participants due to their higher background risk.",
+   "cited_quote": "As a result of greater background risk, the absolute reduction in adverse kidney outcomes was greater in younger participants.",
+   "source": "36889425",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"As a result of greater background risk, the absolute reduction in adverse kidney outcomes was greater in younger participants.\"",
+   "confidence": 1.0
+  }
+ ]
+}

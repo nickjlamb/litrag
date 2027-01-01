@@ -1,0 +1,12 @@
+{
+ "system": "C",
+ "question_id": "q51",
+ "pmids": [
+  "38016699",
+  "39046272",
+  "29536338",
+  "38599612"
+ ],
+ "answer": "The provided PubMed passages do not contain any clinical data on the safety of semaglutide during lactation or breastfeeding. The passages focus on the general safety and efficacy of semaglutide for weight loss in overweight or obese adults, its pharmacokinetics in Japanese versus Caucasian subjects, and its overall safety profile in type 2 diabetes and obesity management. None of the studies address lactation, breastfeeding, or use in postpartum populations.",
+ "verdicts": []
+}

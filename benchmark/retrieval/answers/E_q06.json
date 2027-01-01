@@ -1,0 +1,109 @@
+{
+ "system": "E",
+ "question_id": "q06",
+ "pmids": [
+  "36322838",
+  "37196421",
+  "39044306",
+  "41296499"
+ ],
+ "answer": "Once-weekly subcutaneous semaglutide 2.4 mg has demonstrated robust efficacy for weight management in adolescents with obesity across multiple outcomes:\n\n1. **BMI Reduction**: In the STEP TEENS trial, semaglutide produced a mean BMI change of -16.1% from baseline to week 68, compared to +0.6% with placebo, an estimated difference of -16.7 percentage points.\n\n2. **Clinically Meaningful Weight Loss**: 73% of adolescents in the semaglutide group achieved weight loss of ≥5% at week 68, compared to only 18% in the placebo group.\n\n3. **BMI Category Improvement**: 44.9% of semaglutide-treated participants achieved reclassification to a normal-weight or overweight BMI category (vs. 12.1% with placebo), and 73.7% improved by at least one BMI category (vs. 19.0% with placebo). The proportion in obesity class III decreased from 37.3% to 13.6% with semaglutide.\n\n4. **Cardiometabolic Benefits**: Semaglutide also led to significant improvements in insulin sensitivity (HOMA-IR: -35.0% vs. -5.3%), glycemic measures, waist circumference, triglycerides, LDL cholesterol, total cholesterol, and alanine aminotransferase compared to placebo.\n\n5. **Comparative Efficacy Among GLP-1RAs**: In a network meta-analysis of GLP-1 receptor agonists in adolescents, semaglutide led to the greatest weight reduction among all agents studied.\n\n6. **Safety**: Gastrointestinal adverse events were more common with semaglutide (62% vs. 42%), and cholelithiasis occurred in 4% of the semaglutide group vs. 0% in the placebo group.",
+ "verdicts": [
+  {
+   "claim": "In the STEP TEENS trial, the mean change in BMI from baseline to week 68 was -16.1% with semaglutide and 0.6% with placebo, an estimated difference of -16.7 percentage points.",
+   "cited_quote": "The mean change in BMI from baseline to week 68 was -16.1% with semaglutide and 0.6% with placebo (estimated difference, -16.7 percentage points; 95% confidence interval [CI], -20.3 to -13.2; P<0.001).",
+   "source": "36322838",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean change in BMI from baseline to week 68 was -16.1% with semaglutide and 0.6% with placebo (estimated difference, -16.7 percentage points; 95% confidence interval [CI], -20.3 to -13.2; P<0.001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "73% of participants in the semaglutide group achieved weight loss of 5% or more at week 68, compared to 18% in the placebo group.",
+   "cited_quote": "At week 68, a total of 95 of 131 participants (73%) in the semaglutide group had weight loss of 5% or more, as compared with 11 of 62 participants (18%) in the placebo group (estimated odds ratio, 14.0; 95% CI, 6.3 to 31.0; P<0.001).",
+   "source": "36322838",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"a total of 95 of 131 participants (73%) in the semaglutide group had weight loss of 5% or more, as compared with 11 of 62 participants (18%) in the placebo group.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "44.9% of semaglutide-treated participants achieved reclassification to a normal-weight or overweight BMI category versus 12.1% receiving placebo at week 68.",
+   "cited_quote": "44.9% of participants receiving semaglutide achieved weight reduction resulting in reclassification to a normal-weight or overweight BMI category versus 12.1% receiving placebo at week 68 (odds ratio: 22.7; 95% CI: 7.6-67.9).",
+   "source": "37196421",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"44.9% of participants receiving semaglutide achieved weight reduction resulting in reclassification to a normal-weight or overweight BMI category versus 12.1% receiving placebo at week 68.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "73.7% of semaglutide-treated participants improved by at least one BMI category, compared to 19.0% with placebo.",
+   "cited_quote": "an improvement of at least one BMI category was seen in 73.7% of participants receiving semaglutide compared with 19.0% of participants receiving placebo.",
+   "source": "37196421",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"an improvement of at least one BMI category was seen in 73.7% of participants receiving semaglutide compared with 19.0% of participants receiving placebo.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The proportion of semaglutide-treated participants in obesity class III decreased from 37.3% to 13.6%, but increased with placebo.",
+   "cited_quote": "The proportion of semaglutide-treated participants in obesity class III decreased from 37.3% to 13.6% but increased with placebo.",
+   "source": "37196421",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The proportion of semaglutide-treated participants in obesity class III decreased from 37.3% to 13.6% but increased with placebo.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Semaglutide led to greater reductions in HOMA-IR (-35.0% vs. -5.3%), fasting serum insulin, glycemic measures, ALT, waist-to-height ratio, triglycerides, LDL cholesterol, and total cholesterol compared to placebo.",
+   "cited_quote": "Participants receiving semaglutide 2.4 mg (n = 129) compared with those receiving placebo (n = 64) had greater reductions from baseline in fasting serum insulin (-33.6% vs. -10.1%; P = 0.0012), homeostatic model assessment for insulin resistance (HOMA-IR) score (-35.0% vs. -5.3%; P = 0.0002), glycemic measures (glycated hemoglobin: P < 0.0001; fasting plasma glucose: P = 0.0181), alanine aminotransferase (ALT; -17.9% vs. -3.3%; P = 0.0232), waist-to-height ratio (P < 0.0001), triglycerides (P < 0.0001), LDL cholesterol (P = 0.0105), and total cholesterol (P < 0.0001).",
+   "source": "41296499",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Participants receiving semaglutide 2.4 mg (n = 129) compared with those receiving placebo (n = 64) had greater reductions from baseline in fasting serum insulin (-33.6% vs. -10.1%; P = 0.0012), homeostatic model assessment for insulin resistance (HOMA-IR) score (-35.0% vs. -5.3%; P = 0.0002), glycemic measures...alanine aminotransferase (ALT; -17.9% vs. -3.3%; P = 0.0232), waist-to-height ratio (P < 0.0001), triglycerides (P < 0.0001), LDL cholesterol (P = 0.0105), and total cholesterol (P < 0.0001),\" which directly establishes all elements of the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In a network meta-analysis of GLP-1 receptor agonists in adolescents, semaglutide led to the greatest weight reduction among all agents studied.",
+   "cited_quote": "In the NMA, semaglutide led to the greatest weight reduction, followed by exenatide, liraglutide and lixisenatide.",
+   "source": "39044306",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In the NMA, semaglutide led to the greatest weight reduction, followed by exenatide, liraglutide and lixisenatide.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Gastrointestinal adverse events were more common with semaglutide than with placebo (62% vs. 42%), and cholelithiasis occurred in 4% of the semaglutide group versus 0% in the placebo group.",
+   "cited_quote": "The incidence of gastrointestinal adverse events was greater with semaglutide than with placebo (62% vs. 42%). Five participants (4%) in the semaglutide group and no participants in the placebo group had cholelithiasis.",
+   "source": "36322838",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The incidence of gastrointestinal adverse events was greater with semaglutide than with placebo (62% vs. 42%). Five participants (4%) in the semaglutide group and no participants in the placebo group had cholelithiasis.\"",
+   "confidence": 1.0
+  }
+ ]
+}

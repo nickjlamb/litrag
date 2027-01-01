@@ -1,0 +1,97 @@
+{
+ "system": "E",
+ "question_id": "q49",
+ "pmids": [
+  "34514682",
+  "29766634",
+  "41757397",
+  "41286875"
+ ],
+ "answer": "Based on the provided passages, the incidence of nausea and vomiting with semaglutide varies by dose and indication, and treatment discontinuation due to gastrointestinal (GI) adverse events is relatively rare.\n\n**Incidence of Nausea and Vomiting:**\n\n1. In the STEP 1–3 trials (semaglutide 2.4 mg for obesity), nausea occurred in 43.9% of semaglutide-treated participants versus 16.1% on placebo, and vomiting occurred in 24.5% versus 6.3% on placebo.\n\n2. In the SUSTAIN 1–5 trials (semaglutide for type 2 diabetes), 15.2%–24.0% of subjects experienced nausea or vomiting with semaglutide 0.5 mg, and 21.5%–27.2% with semaglutide 1.0 mg, compared to 6.0%–14.1% with comparators.\n\n3. A systematic review and meta-analysis in patients at increased cardiovascular risk found that semaglutide increased the risk of nausea (RR 3.00) and vomiting (RR 4.12) compared to placebo.\n\n**Nature of GI Adverse Events:**\nMost GI adverse events with semaglutide are non-serious and mild-to-moderate in severity, and they tend to be transient, occurring most frequently during or shortly after dose escalation.\n\n**Treatment Discontinuation:**\nOnly a small proportion of semaglutide-treated participants permanently discontinued treatment due to GI adverse events — 4.3% in the STEP 1–3 trials.",
+ "verdicts": [
+  {
+   "claim": "In the STEP 1–3 trials, nausea occurred in 43.9% of semaglutide 2.4 mg-treated participants versus 16.1% on placebo.",
+   "cited_quote": "nausea (43.9% vs. 16.1% of participants)",
+   "source": "34514682",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"most frequently nausea (43.9% vs. 16.1% of participants)\" when comparing semaglutide 2.4 mg to placebo in the STEP 1-3 trials.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Vomiting occurred in 24.5% of semaglutide 2.4 mg-treated participants versus 6.3% on placebo in the STEP 1–3 trials.",
+   "cited_quote": "vomiting (24.5% vs. 6.3%)",
+   "source": "34514682",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"vomiting (24.5% vs. 6.3%)\" when listing the most frequent GI AEs with semaglutide 2.4 mg compared to placebo in the STEP 1-3 trials.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the SUSTAIN 1–5 trials for type 2 diabetes, 15.2%–24.0% of subjects experienced nausea or vomiting with semaglutide 0.5 mg, and 21.5%–27.2% with semaglutide 1.0 mg, compared to 6.0%–14.1% with comparators.",
+   "cited_quote": "Overall, 15.2% to 24.0% and 21.5% to 27.2% of subjects experienced nausea or vomiting with semaglutide 0.5 and 1.0 mg, respectively, versus 6.0% to 14.1% with comparators.",
+   "source": "29766634",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"15.2% to 24.0% and 21.5% to 27.2% of subjects experienced nausea or vomiting with semaglutide 0.5 and 1.0 mg, respectively, versus 6.0% to 14.1% with comparators,\" which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A meta-analysis found that semaglutide increased the risk of nausea with a relative risk of 3.00 compared to placebo.",
+   "cited_quote": "increased the risk of several non-serious gastrointestinal AEs including nausea (RR 3.00, 95% CI 2.63 to 3.42)",
+   "source": "41286875",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"semaglutide...increased the risk of several non-serious gastrointestinal AEs including nausea (RR 3.00, 95% CI 2.63 to 3.42),\" confirming the relative risk of 3.00 compared to placebo.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The same meta-analysis found that semaglutide increased the risk of vomiting with a relative risk of 4.12 compared to placebo.",
+   "cited_quote": "vomiting (RR 4.12, 95% CI 3.47 to 4.90)",
+   "source": "41286875",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"increased the risk of several non-serious gastrointestinal AEs including nausea (RR 3.00, 95% CI 2.63 to 3.42), vomiting (RR 4.12, 95% CI 3.47 to 4.90), and diarrhea (RR 1.88, 95% CI 1.68 to 2.11),\" confirming a relative risk of 4.12 for vomiting compared to placebo.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Most GI adverse events with semaglutide were non-serious, mild-to-moderate, and transient, occurring most frequently during or shortly after dose escalation.",
+   "cited_quote": "Most GI AEs with semaglutide were non-serious (99.5% of AEs), mild-to-moderate (98.1%), transient and occurred most frequently during/shortly after dose escalation.",
+   "source": "34514682",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Most GI AEs with semaglutide were non-serious (99.5% of AEs), mild-to-moderate (98.1%), transient and occurred most frequently during/shortly after dose escalation.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Only 4.3% of semaglutide-treated participants permanently discontinued treatment due to GI adverse events in the STEP 1–3 trials.",
+   "cited_quote": "Few semaglutide-treated participants (4.3%) permanently discontinued treatment for GI AEs.",
+   "source": "34514682",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Few semaglutide-treated participants (4.3%) permanently discontinued treatment for GI AEs,\" which exactly matches the claim.",
+   "confidence": 0.99
+  }
+ ]
+}

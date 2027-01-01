@@ -1,0 +1,12 @@
+{
+ "system": "E",
+ "question_id": "q57",
+ "pmids": [
+  "40937960",
+  "42060879",
+  "42201355",
+  "42166479"
+ ],
+ "answer": "The provided passages do not contain any information about GLP-1 receptor agonists and glaucoma risk. The passages focus on the use of GLP-1 RAs in idiopathic intracranial hypertension (IIH) and their association with nonarteritic anterior ischemic optic neuropathy (NAION), but glaucoma is not mentioned or discussed in any of them. Therefore, this question cannot be answered based on the available passages.",
+ "verdicts": []
+}

@@ -1,0 +1,109 @@
+{
+ "system": "C",
+ "question_id": "q42",
+ "pmids": [
+  "31189520",
+  "33318068",
+  "38985161",
+  "30903796"
+ ],
+ "answer": "Yes, across multiple clinical trials, oral semaglutide has consistently demonstrated superior HbA1c lowering compared to sitagliptin 100 mg in patients with type 2 diabetes, though the magnitude of benefit varies by dose and trial design.\n\n1. **PIONEER 7** (flexible dosing, 52 weeks): A significantly greater proportion of patients achieved HbA1c <7% with oral semaglutide than with sitagliptin (58% vs 25%), with an odds ratio of 4.40 in favor of oral semaglutide.\n\n2. **PIONEER 7 Extension** (104 weeks): Switching from sitagliptin to oral semaglutide helped more patients achieve HbA1c <7% (52.6% vs 28.6%), and long-term oral semaglutide maintained HbA1c reductions over 104 weeks.\n\n3. **PIONEER 12** (predominantly Chinese population, 26 weeks): All three doses of oral semaglutide (3 mg, 7 mg, and 14 mg) produced significantly greater HbA1c reductions than sitagliptin 100 mg.\n\n4. **PIONEER 3** (78 weeks): Oral semaglutide at 7 mg/d and 14 mg/d significantly reduced HbA1c compared to sitagliptin, though the 3 mg/d dose did not demonstrate noninferiority.\n\nOverall, oral semaglutide — particularly at the 7 mg and 14 mg doses — is superior to sitagliptin for HbA1c reduction.",
+ "verdicts": [
+  {
+   "claim": "In PIONEER 7, a greater proportion of participants achieved HbA1c <7% with oral semaglutide than with sitagliptin (58% vs 25%), with an odds ratio of 4.40.",
+   "cited_quote": "a greater proportion of participants achieved an HbA1c of less than 7% with oral semaglutide than did with sitagliptin (treatment policy estimand: 58% [134 of 230] vs 25% [60 of 238]... odds ratio [OR] 4·40, 95% CI 2·89-6·70, p<0·0001",
+   "source": "31189520",
+   "label": "hallucinated_quote",
+   "faithful": false,
+   "located": false,
+   "locate_score": 84.6,
+   "support": "not_found",
+   "rationale": "Cited quote not found in the retrieved source.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Oral semaglutide with flexible dose adjustment provided superior glycaemic control compared with sitagliptin in PIONEER 7.",
+   "cited_quote": "Oral semaglutide, with flexible dose adjustment, based on efficacy and tolerability, provided superior glycaemic control and weight loss compared with sitagliptin",
+   "source": "31189520",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Oral semaglutide, with flexible dose adjustment, based on efficacy and tolerability, provided superior glycaemic control and weight loss compared with sitagliptin,\" and the trial is registered as NCT02849080 (PIONEER 7).",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the PIONEER 7 extension, switching from sitagliptin to oral semaglutide helped more patients achieve HbA1c <7% (52.6% vs 28.6%).",
+   "cited_quote": "More patients achieved HbA1c <7.0% with oral semaglutide (52.6%) than sitagliptin (28.6%; p=0.0011)",
+   "source": "33318068",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"More patients achieved HbA1c <7.0% with oral semaglutide (52.6%) than sitagliptin (28.6%; p=0.0011)\" in the switch part of the extension.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Long-term oral semaglutide maintained HbA1c reductions over 104 weeks in the PIONEER 7 extension durability part.",
+   "cited_quote": "In the durability part, mean (SD) changes in HbA1c and body weight from week 0 were -1.5% (0.8) and -1.3% (1.0) and -2.8 kg (3.8) and -3.7 kg (5.2) at weeks 52 and 104, respectively.",
+   "source": "33318068",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states that in the durability part, \"mean (SD) changes in HbA1c and body weight from week 0 were -1.5% (0.8) and -1.3% (1.0)...at weeks 52 and 104, respectively,\" and the conclusion confirms \"Long-term oral semaglutide with flexible dose adjustment maintained HbA1c reductions.\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In PIONEER 12, all doses of oral semaglutide (3 mg, 7 mg, and 14 mg) produced significantly greater HbA1c reductions than sitagliptin 100 mg in a predominantly Chinese population.",
+   "cited_quote": "Significantly greater reductions in HbA1c from baseline to week 26 were reported for all doses of oral semaglutide vs sitagliptin 100 mg. For oral semaglutide 3 mg, 7 mg and 14 mg vs sitagliptin 100 mg, the estimated treatment differences (ETDs [95% CI]) were -2 (-4, -1) mmol/mol, -8 (-9, -6) mmol/mol and -11 (-12, -9) mmol/mol, respectively.",
+   "source": "38985161",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Significantly greater reductions in HbA1c from baseline to week 26 were reported for all doses of oral semaglutide vs sitagliptin 100 mg,\" with specific ETDs provided for 3 mg, 7 mg, and 14 mg doses in a trial where \"75.2% of participants were from the China region.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In PIONEER 3, oral semaglutide at 7 mg/d and 14 mg/d significantly reduced HbA1c compared to sitagliptin at week 26.",
+   "cited_quote": "Semaglutide, 7 and 14 mg/d, compared with sitagliptin, significantly reduced HbA1c (differences, -0.3% [95% CI, -0.4% to -0.1%] and -0.5% [95% CI, -0.6% to -0.4%], respectively; P < .001 for both)",
+   "source": "30903796",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide, 7 and 14 mg/d, compared with sitagliptin, significantly reduced HbA1c (differences, -0.3% [95% CI, -0.4% to -0.1%] and -0.5% [95% CI, -0.6% to -0.4%], respectively; P < .001 for both)...from baseline to week 26.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In PIONEER 3, the 3 mg/d dose of oral semaglutide did not demonstrate noninferiority to sitagliptin for HbA1c reduction.",
+   "cited_quote": "Noninferiority of semaglutide, 3 mg/d, with respect to HbA1c was not demonstrated.",
+   "source": "30903796",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states: \"Noninferiority of semaglutide, 3 mg/d, with respect to HbA1c was not demonstrated,\" directly confirming the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In PIONEER 3, week 78 reductions in HbA1c were statistically significantly greater with semaglutide 14 mg/d vs sitagliptin.",
+   "cited_quote": "Week 78 reductions in both end points were statistically significantly greater with semaglutide, 14 mg/d, vs sitagliptin.",
+   "source": "30903796",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states: \"Week 78 reductions in both end points were statistically significantly greater with semaglutide, 14 mg/d, vs sitagliptin,\" where \"both end points\" refers to HbA1c and body weight.",
+   "confidence": 0.97
+  }
+ ]
+}

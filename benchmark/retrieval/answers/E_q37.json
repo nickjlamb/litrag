@@ -1,0 +1,133 @@
+{
+ "system": "E",
+ "question_id": "q37",
+ "pmids": [
+  "43092889",
+  "41508932",
+  "37653215",
+  "26660657"
+ ],
+ "answer": "Yes, GLP-1 receptor agonists (GLP-1 RAs) appear to improve both menstrual regularity and androgen levels in women with polycystic ovary syndrome (PCOS), though the evidence is mixed and varies by outcome and comparator.\n\n**Menstrual Regularity:** A meta-analysis of seven RCTs found that liraglutide significantly increased menstrual frequency in overweight or obese women with PCOS. A separate RCT also showed that GLP-1 RA combined with metformin improved menstrual cycle outcomes.\n\n**Androgen Levels:** The evidence on androgens is more nuanced. One meta-analysis found that serum testosterone significantly decreased after liraglutide treatment. Another meta-analysis found that liraglutide lowered luteinizing hormone (LH) and free androgen index (FAI) and modestly increased sex hormone-binding globulin (SHBG). However, a head-to-head RCT found that GLP-1 RA + metformin was less effective than cyproterone acetate/ethinylestradiol (CPA/EE) + metformin for reducing hyperandrogenemia (testosterone, LH, LH/FSH, SHBG, FAI), with GLP-1 RA only improving LH.\n\n**Caveats:** Effects on androgen excess and menstrual function in adolescents have been shown only in adults and cannot be separated from weight loss. Larger and longer-term trials are needed to validate reproductive efficacy and safety.",
+ "verdicts": [
+  {
+   "claim": "Liraglutide significantly increased menstrual frequency in overweight or obese women with PCOS in a meta-analysis of seven RCTs.",
+   "cited_quote": "liraglutide significantly increased menstrual frequency (g = 1.76; 95% CI [0.28, 3.24])",
+   "source": "41508932",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Seven RCTs comprising 330 women with PCOS were included. Compared with control treatments, liraglutide significantly increased menstrual frequency (g = 1.76; 95% CI [0.28, 3.24]),\" confirming both the finding and the number of RCTs.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Liraglutide reduced BMI and improved insulin resistance in women with PCOS.",
+   "cited_quote": "liraglutide significantly increased menstrual frequency (g = 1.76; 95% CI [0.28, 3.24]), reduced body mass index (BMI; g = -0.52; [-0.94, -0.10]) and improved insulin resistance (homeostatic model assessment of insulin resistance; g = -0.52; [-0.83, -0.22])",
+   "source": "41508932",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states that \"liraglutide significantly... reduced body mass index (BMI; g = -0.52; [-0.94, -0.10]) and improved insulin resistance (homeostatic model assessment of insulin resistance; g = -0.52; [-0.83, -0.22])\" in overweight or obese women with PCOS.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Liraglutide lowered luteinizing hormone and free androgen index and modestly increased sex hormone-binding globulin levels in women with PCOS.",
+   "cited_quote": "lowered luteinizing hormone and free androgen index and modestly increased sex hormone-binding globulin levels",
+   "source": "41508932",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"liraglutide significantly increased menstrual frequency...reduced body mass index...improved insulin resistance...lowered luteinizing hormone and free androgen index and modestly increased sex hormone-binding globulin levels.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "An earlier meta-analysis found that serum testosterone significantly decreased after liraglutide treatment in women with PCOS.",
+   "cited_quote": "serum testosterone decreased by 0.29 nmol/L in 88 women (P = 0.0003)",
+   "source": "26660657",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"serum testosterone decreased by 0.29 nmol/L in 88 women (P = 0.0003)\" and concludes that \"serum testosterone are only variables that significantly decrease after 3 months of treatment with GLP-1 receptor agonists,\" confirming the claim that this meta-analysis found a significant decrease in serum testosterone after liraglutide treatment in women with PCOS.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In the same earlier meta-analysis, BMI and serum testosterone were the only variables that significantly decreased after 3 months of GLP-1 RA treatment in women with PCOS.",
+   "cited_quote": "BMI and serum testosterone are only variables that significantly decrease after 3 months of treatment with GLP-1 receptor agonists",
+   "source": "26660657",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"BMI and serum testosterone are only variables that significantly decrease after 3 months of treatment with GLP-1 receptor agonists,\" confirming the claim exactly.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A head-to-head RCT showed that GLP-1 RA + metformin improved menstrual cycle outcomes in overweight PCOS women.",
+   "cited_quote": "Both interventions improved menstrual cycle, polycystic ovaries, LH(luteinizing hormone) and HbA1c(hemoglobin A1c) levels after the 12-week treatment.",
+   "source": "37653215",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"Both interventions improved menstrual cycle, polycystic ovaries, LH(luteinizing hormone) and HbA1c(hemoglobin A1c) levels after the 12-week treatment,\" confirming that GLP-1RA + Met improved menstrual cycle outcomes in a prospective, open-label randomized controlled trial comparing it head-to-head against CPA/EE + Met in overweight PCOS women.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In the same RCT, GLP-1 RA + metformin was more effective than CPA/EE + metformin in improving ovulation in overweight PCOS women.",
+   "cited_quote": "GLP-1RA + Met was more effective than CPA/EE + Met in reducing body weight, BMI (Body Mass Index), and waist circumference, FBG(fasting blood glucose), AUCI(area under curve of insulin),TC (Total Cholesterol), IL-6(Interleukin-6) and improving insulin sensitivity, and ovulation in overweight women with PCOS",
+   "source": "37653215",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"GLP-1RA + Met was more effective than CPA/EE + Met in reducing body weight, BMI (Body Mass Index), and waist circumference, FBG(fasting blood glucose), AUCI(area under curve of insulin),TC (Total Cholesterol), IL-6(Interleukin-6) and improving insulin sensitivity, and ovulation in overweight women with PCOS.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "However, CPA/EE + metformin was more effective than GLP-1 RA + metformin in reducing hyperandrogenemia, with GLP-1 RA only improving LH.",
+   "cited_quote": "CPA/EE + Met was more effective in improving hyperandrogenemia, including T(total testosterone), LH, LH/FSH(Luteinizing hormone/follicle-stimulating hormone), SHBG(sex hormone-binding globulin) and FAI (free androgen index). By contract, GLP-1RA+Met group only improved LH.",
+   "source": "37653215",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"CPA/EE + Met was more effective in improving hyperandrogenemia, including T(total testosterone), LH, LH/FSH, SHBG and FAI. By contract, GLP-1RA+Met group only improved LH.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Effects on androgen excess and menstrual function from GLP-1 RAs have been shown only in adults and cannot be separated from weight loss.",
+   "cited_quote": "Effects on androgen excess and menstrual function have been shown only in adults and cannot be separated from weight loss",
+   "source": "43092889",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Effects on androgen excess and menstrual function have been shown only in adults and cannot be separated from weight loss,\" which matches the claim precisely.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Larger and longer-term trials are needed to validate the reproductive efficacy and safety profile of liraglutide in PCOS.",
+   "cited_quote": "larger and longer-term trials are warranted to validate its reproductive efficacy and safety profile",
+   "source": "41508932",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"larger and longer-term trials are warranted to validate its reproductive efficacy and safety profile,\" which exactly matches the claim.",
+   "confidence": 1.0
+  }
+ ]
+}

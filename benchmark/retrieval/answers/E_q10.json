@@ -1,0 +1,121 @@
+{
+ "system": "E",
+ "question_id": "q10",
+ "pmids": [
+  "37351564",
+  "37344954",
+  "40960239",
+  "42120723"
+ ],
+ "answer": "Based on the provided passages, once-daily oral non-peptide GLP-1 receptor agonist orforglipron achieves clinically meaningful weight loss in adults with obesity across multiple trials:\n\n1. **Phase 1 (healthy participants, 4 weeks):** Up to 5.4 kg of body weight reduction was observed after 4 weeks of treatment, compared to 2.4 kg with placebo.\n\n2. **Phase 2 (36 weeks, adults with obesity without diabetes):** Mean body weight reductions ranged from -8.6% to -12.6% at week 26, and from -9.4% to -14.7% at week 36 across orforglipron dose cohorts (vs. -2.0% and -2.3% with placebo, respectively). Between 46% and 75% of orforglipron-treated participants achieved at least 10% weight reduction by week 36.\n\n3. **Phase 3 (ATTAIN-1, 72 weeks, adults with obesity without diabetes):** Mean body weight changes were -7.5% (6 mg), -8.4% (12 mg), and -11.2% (36 mg) compared to -2.1% with placebo. In the 36 mg group, 54.6% of patients achieved ≥10% weight reduction, 36.0% achieved ≥15%, and 18.4% achieved ≥20%.\n\n4. **Phase 3b (ATTAIN-MAINTAIN, weight maintenance):** Orforglipron also demonstrated efficacy in maintaining weight loss previously achieved with injectable GLP-1 receptor agonists (tirzepatide or semaglutide).\n\nAcross all studies, the most common adverse events were gastrointestinal effects, which were mostly mild to moderate in severity.",
+ "verdicts": [
+  {
+   "claim": "In a Phase 1 study, orforglipron produced body weight reductions of up to 5.4 kg after 4 weeks, compared to 2.4 kg with placebo.",
+   "cited_quote": "Substantial reductions in body weight of up to 5.4 kg were observed after 4 weeks in orforglipron-treated participants, compared to a reduction of 2.4 kg with placebo (P < 0.05).",
+   "source": "37344954",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Substantial reductions in body weight of up to 5.4 kg were observed after 4 weeks in orforglipron-treated participants, compared to a reduction of 2.4 kg with placebo (P < 0.05).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the Phase 2 trial at week 26, mean body weight change ranged from -8.6% to -12.6% across orforglipron dose cohorts versus -2.0% with placebo.",
+   "cited_quote": "At week 26, the mean change from baseline in body weight ranged from -8.6% to -12.6% across the orforglipron dose cohorts and was -2.0% in the placebo group.",
+   "source": "37351564",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"At week 26, the mean change from baseline in body weight ranged from -8.6% to -12.6% across the orforglipron dose cohorts and was -2.0% in the placebo group.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the Phase 2 trial at week 36, mean body weight change ranged from -9.4% to -14.7% with orforglipron versus -2.3% with placebo.",
+   "cited_quote": "At week 36, the mean change ranged from -9.4% to -14.7% with orforglipron and was -2.3% with placebo.",
+   "source": "37351564",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"At week 36, the mean change ranged from -9.4% to -14.7% with orforglipron and was -2.3% with placebo.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the Phase 2 trial, 46% to 75% of orforglipron-treated participants achieved at least 10% weight reduction by week 36, compared to 9% with placebo.",
+   "cited_quote": "A weight reduction of at least 10% by week 36 occurred in 46 to 75% of the participants who received orforglipron, as compared with 9% who received placebo.",
+   "source": "37351564",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A weight reduction of at least 10% by week 36 occurred in 46 to 75% of the participants who received orforglipron, as compared with 9% who received placebo.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the Phase 3 ATTAIN-1 trial at 72 weeks, mean body weight changes were -7.5%, -8.4%, and -11.2% for the 6 mg, 12 mg, and 36 mg orforglipron doses, respectively, versus -2.1% with placebo.",
+   "cited_quote": "The mean change in body weight from baseline to week 72 was -7.5% (95% confidence interval [CI], -8.2 to -6.8) with 6 mg of orforglipron, -8.4% (95% CI, -9.1 to -7.7) with 12 mg of orforglipron, and -11.2% (95% CI, -12.0 to -10.4) with 36 mg of orforglipron, as compared with -2.1% (95% CI, -2.8 to -1.4) with placebo (P<0.001 for all comparisons with placebo).",
+   "source": "40960239",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean change in body weight from baseline to week 72 was -7.5% (95% CI, -8.2 to -6.8) with 6 mg of orforglipron, -8.4% (95% CI, -9.1 to -7.7) with 12 mg of orforglipron, and -11.2% (95% CI, -12.0 to -10.4) with 36 mg of orforglipron, as compared with -2.1% (95% CI, -2.8 to -1.4) with placebo,\" which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the Phase 3 ATTAIN-1 trial, 54.6% of patients in the 36 mg orforglipron group achieved ≥10% weight reduction, 36.0% achieved ≥15%, and 18.4% achieved ≥20%, compared to 12.9%, 5.9%, and 2.8% with placebo.",
+   "cited_quote": "Among the patients in the orforglipron 36-mg group, 54.6% had a reduction of 10% or more, 36.0% had a reduction of 15% or more, and 18.4% had a reduction of 20% or more, as compared with 12.9%, 5.9%, and 2.8% of the patients, respectively, in the placebo group.",
+   "source": "40960239",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Among the patients in the orforglipron 36-mg group, 54.6% had a reduction of 10% or more, 36.0% had a reduction of 15% or more, and 18.4% had a reduction of 20% or more, as compared with 12.9%, 5.9%, and 2.8% of the patients, respectively, in the placebo group.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the ATTAIN-MAINTAIN trial, orforglipron maintained weight loss previously achieved with tirzepatide, with an estimated treatment difference of 25.5% in body weight reduction maintenance versus placebo at week 52.",
+   "cited_quote": "Cohort 1 participants who achieved body weight plateau maintained a model-based estimate (MBE) of 74.7% (s.e.m. 4.05) of body weight reduction with orforglipron compared with an MBE of 49.2% (s.e.m. 3.92) with placebo, resulting in an estimated treatment difference of MBE 25.5% (95% confidence interval 14.5 to 36.5); P < 0.001; treatment-regimen estimand) at week 52.",
+   "source": "42120723",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage confirms the 25.5% estimated treatment difference in body weight reduction maintenance versus placebo at week 52 for cohort 1 (previously treated with tirzepatide), stating \"resulting in an estimated treatment difference of MBE 25.5% (95% confidence interval 14.5 to 36.5); P < 0.001.\" However, the passage does not mention the trial name \"ATTAIN-MAINTAIN,\" so that specific detail cannot be verified from the source.",
+   "confidence": 0.8
+  },
+  {
+   "claim": "In the ATTAIN-MAINTAIN trial, orforglipron maintained weight loss previously achieved with semaglutide, with an estimated treatment difference of 41.7% in body weight reduction maintenance versus placebo at week 52.",
+   "cited_quote": "Cohort 2 participants who achieved body weight plateau maintained an MBE of 79.3% (s.e.m. 4.42) of body weight reduction with orforglipron compared with an MBE of 37.6% (s.e.m. 7.46) with placebo, resulting in an estimated treatment difference of MBE 41.7 (95% confidence interval 24.4 to 59.0); P < 0.001; treatment-regimen estimand) at week 52.",
+   "source": "42120723",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage confirms that cohort 2 participants (previously treated with semaglutide) maintained an estimated treatment difference of \"MBE 41.7 (95% confidence interval 24.4 to 59.0); P < 0.001\" at week 52, consistent with the claim. However, the passage does not name the trial \"ATTAIN-MAINTAIN\" — it only references ClinicalTrials.gov registration NCT06584916 — so the specific trial name cannot be verified from the passage alone.",
+   "confidence": 0.75
+  },
+  {
+   "claim": "Across trials, the most common adverse events with orforglipron were gastrointestinal effects, which were mostly mild to moderate in severity.",
+   "cited_quote": "The most common adverse events with orforglipron were gastrointestinal effects, which were mostly mild to moderate.",
+   "source": "40960239",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage states \"The most common adverse events with orforglipron were gastrointestinal effects, which were mostly mild to moderate,\" but this refers only to the single ATTAIN-1 trial, not \"across trials\" as the claim states.",
+   "confidence": 0.9
+  }
+ ]
+}

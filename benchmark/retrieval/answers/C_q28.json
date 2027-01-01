@@ -1,0 +1,85 @@
+{
+ "system": "C",
+ "question_id": "q28",
+ "pmids": [
+  "41100405",
+  "39555826",
+  "39556714",
+  "40685889"
+ ],
+ "answer": "Tirzepatide significantly reduces the risk of worsening heart failure in people with obesity. In the SUMMIT trial, which enrolled patients with heart failure with preserved ejection fraction (HFpEF) and obesity, tirzepatide reduced worsening heart-failure events compared to placebo. Specifically, worsening heart-failure events occurred in only 8.0% of the tirzepatide group versus 14.2% of the placebo group (hazard ratio 0.54; 95% CI, 0.34 to 0.85). The combined endpoint of cardiovascular death or worsening heart failure was also significantly reduced (hazard ratio 0.62; 95% CI, 0.41 to 0.95; P = 0.026). Beyond reducing events, tirzepatide also improved health status, functional capacity, quality of life, exercise tolerance, and reduced medication burden in these patients. In a broader meta-analysis of patients with type 2 diabetes and/or obesity, tirzepatide had a neutral overall effect on heart failure risk, though younger patients (≤58 years) and those on monotherapy showed meaningful relative risk reductions.",
+ "verdicts": [
+  {
+   "claim": "Worsening heart-failure events occurred in 8.0% of the tirzepatide group and 14.2% of the placebo group, with a hazard ratio of 0.54 (95% CI, 0.34 to 0.85).",
+   "cited_quote": "Worsening heart-failure events occurred in 29 patients (8.0%) in the tirzepatide group and in 52 patients (14.2%) in the placebo group (hazard ratio, 0.54; 95% CI, 0.34 to 0.85)",
+   "source": "39555826",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Worsening heart-failure events occurred in 29 patients (8.0%) in the tirzepatide group and in 52 patients (14.2%) in the placebo group (hazard ratio, 0.54; 95% CI, 0.34 to 0.85),\" which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The composite endpoint of adjudicated death from cardiovascular causes or a worsening heart-failure event was significantly lower in the tirzepatide group (hazard ratio 0.62; 95% CI, 0.41 to 0.95; P = 0.026).",
+   "cited_quote": "Adjudicated death from cardiovascular causes or a worsening heart-failure event occurred in 36 patients (9.9%) in the tirzepatide group and in 56 patients (15.3%) in the placebo group (hazard ratio, 0.62; 95% confidence interval [CI], 0.41 to 0.95; P = 0.026)",
+   "source": "39555826",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Adjudicated death from cardiovascular causes or a worsening heart-failure event occurred in 36 patients (9.9%) in the tirzepatide group and in 56 patients (15.3%) in the placebo group (hazard ratio, 0.62; 95% confidence interval [CI], 0.41 to 0.95; P = 0.026),\" which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide produced a consistent beneficial effect across all composites of death and worsening heart failure events, with hazard ratios ranging from 0.41 to 0.67.",
+   "cited_quote": "tirzepatide produced a consistent beneficial effect across all composites of death and worsening heart failure events, analyzed as time to first event (hazard ratios, 0.41-0.67)",
+   "source": "39556714",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"tirzepatide produced a consistent beneficial effect across all composites of death and worsening heart failure events, analyzed as time to first event (hazard ratios, 0.41-0.67).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide improved health status, quality of life, functional capacity, exercise tolerance, and well-being, and reduced symptoms and medication burden in patients with HFpEF and obesity.",
+   "cited_quote": "Tirzepatide produced a comprehensive, meaningful improvement in heart failure across multiple complementary domains; enhanced health status, quality of life, functional capacity, exercise tolerance, and well-being; and reduced symptoms and medication burden in patients with heart failure with preserved ejection fraction and obesity.",
+   "source": "39556714",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusions section directly states: \"Tirzepatide produced a comprehensive, meaningful improvement in heart failure across multiple complementary domains; enhanced health status, quality of life, functional capacity, exercise tolerance, and well-being; and reduced symptoms and medication burden in patients with heart failure with preserved ejection fraction and obesity.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In a broader meta-analysis of patients with T2DM or obesity, tirzepatide had a neutral overall effect on heart failure risk (RR 0.63; 95% CI 0.35–1.13), which was neither statistically nor clinically meaningful.",
+   "cited_quote": "tirzepatide had a neutral effect on the overall risk for heart failure (risk ratio [RR] 0.63 [95% confidence interval (CI) 0.35-1.13]), but the effect was neither statistically nor clinically meaningful",
+   "source": "41100405",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"tirzepatide had a neutral effect on the overall risk for heart failure (risk ratio [RR] 0.63 [95% confidence interval (CI) 0.35-1.13])...the effect was neither statistically nor clinically meaningful.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Among patients ≤58 years of age, tirzepatide yielded a 60% relative risk reduction (RR = 0.40), and in patients on monotherapy, a 57% relative risk reduction (RR = 0.43).",
+   "cited_quote": "among patients ≤ 58 years of age, tirzepatide yielded a 60% relative risk reduction (i.e., RR = 0.40), while in patients undergoing monotherapy, it yielded a 57% relative risk reduction (i.e., RR = 0.43)",
+   "source": "41100405",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"among patients ≤ 58 years of age, tirzepatide yielded a 60% relative risk reduction (i.e., RR = 0.40), while in patients undergoing monotherapy, it yielded a 57% relative risk reduction (i.e., RR = 0.43).\"",
+   "confidence": 1.0
+  }
+ ]
+}

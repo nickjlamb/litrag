@@ -1,0 +1,169 @@
+{
+ "system": "E",
+ "question_id": "q43",
+ "pmids": [
+  "26656289",
+  "25838513",
+  "31696598",
+  "27208343"
+ ],
+ "answer": "Yes, there are several potential benefits to adding liraglutide to insulin in type 1 diabetes, though the evidence is mixed and the benefits vary by outcome and study. Across multiple randomized controlled trials, liraglutide as an add-on to insulin has been associated with reductions in body weight, insulin dose, and hypoglycemic events, as well as improvements in HbA1c in some settings (particularly in insulin pump users). However, liraglutide did not consistently improve HbA1c over placebo in all trials, and it is associated with significant gastrointestinal side effects and increased heart rate. The overall conclusion from these trials is that liraglutide may be beneficial in select subgroups (e.g., overweight/obese patients with poor glycemic control on insulin pump therapy), but its use cannot be broadly justified for all patients with type 1 diabetes.\n\n**Benefits observed:**\n\n1. **Body weight reduction:** Multiple trials consistently showed significant weight loss with liraglutide compared to placebo.\n2. **Insulin dose reduction:** Liraglutide reduced total and bolus insulin requirements.\n3. **Reduction in hypoglycemic events** (in some trials).\n4. **HbA1c improvement** (significant in the insulin pump trial and in the 1.2 mg dose group of one trial, but not in the Lira-1 trial).\n\n**Harms/limitations:**\n- Gastrointestinal side effects (nausea, vomiting, diarrhea) were common.\n- Heart rate increased with liraglutide.\n- HbA1c improvement was not consistently significant across all trials.",
+ "verdicts": [
+  {
+   "claim": "In the Lira Pump trial, liraglutide significantly reduced HbA1c by 5 mmol/mol (0.5%) compared to a non-significant change with placebo, with a between-group difference of 7 mmol/mol (0.7%).",
+   "cited_quote": "HbA1c was reduced by 5 mmol/mol (0.5%) from a baseline of 66 mmol/mol (8.2%) in patients treated with liraglutide compared with a non-significant change of +2.3 mmol/mol (0.2%) from a baseline of 66 mmol/mol (8.1%) in patients treated with placebo (between-group difference 7 mmol/mol [0.7%], P < 0.001).",
+   "source": "31696598",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"HbA1c was reduced by 5 mmol/mol (0.5%) from a baseline of 66 mmol/mol (8.2%) in patients treated with liraglutide compared with a non-significant change of +2.3 mmol/mol (0.2%) from a baseline of 66 mmol/mol (8.1%) in patients treated with placebo (between-group difference 7 mmol/mol [0.7%], P < 0.001).\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In the Lira-1 trial, the reduction in HbA1c did not significantly differ between the liraglutide and placebo groups.",
+   "cited_quote": "change in HbA1c from baseline did not differ between groups (-0·5%, 95% CI -0·8 to -0·4 [-6·0 mmol/mol, 95% CI -8·7 to -4·4] with liraglutide vs -0·3%, -0·6 to -0·2 [-4·0 mmol/mol, -6·6 to -2·3] with placebo; between-group difference -0·2% [-0·5 to 0·1; 2·2 mmol/mol, -5·5 to 1·1], p=0·1833)",
+   "source": "26656289",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the reduction in HbA1c did not differ between insulin plus placebo and insulin plus liraglutide treatment\" and reports a between-group difference of -0·2% with p=0·1833, confirming no statistically significant difference.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In the Lira Pump trial, liraglutide reduced total insulin dose by 8 units/day or 16% of total insulin dose.",
+   "cited_quote": "Liraglutide reduced total insulin dose by 8 units/day or 16% of total insulin dose (P = 0.008).",
+   "source": "31696598",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Liraglutide reduced total insulin dose by 8 units/day or 16% of total insulin dose (P = 0.008).\"",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In the Lira-1 trial, bolus insulin dose decreased significantly with liraglutide compared to placebo.",
+   "cited_quote": "Both bolus insulin (difference -5·8 IU, 95% CI -10·7 to -0·8, p=0·0227) and bodyweight (difference -6·8 kg, 95% CI -12·2 to -1·4, p=0·0145) decreased with liraglutide treatment compared with placebo.",
+   "source": "26656289",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Both bolus insulin (difference -5·8 IU, 95% CI -10·7 to -0·8, p=0·0227) and bodyweight...decreased with liraglutide treatment compared with placebo,\" confirming a statistically significant reduction in bolus insulin dose.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In the Lira Pump trial, mean body weight was reduced by 6.3 kg with liraglutide compared to placebo.",
+   "cited_quote": "Mean body weight was reduced by 6.3 kg (P < 0.001) compared with placebo.",
+   "source": "31696598",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Mean body weight was reduced by 6.3 kg (P < 0.001) compared with placebo\" in the results section.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In the 12-week dose-ranging trial, the 1.2 mg and 1.8 mg liraglutide groups showed approximately 5 kg weight loss compared to no weight loss in the placebo group.",
+   "cited_quote": "There was a 5 ± 1 kg weight loss in the two higher-dose groups (P < 0.05) and by 2.7 ± 0.6 kg (P < 0.01) in the 0.6-mg group vs. none in the placebo group.",
+   "source": "27208343",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"There was a 5 ± 1 kg weight loss in the two higher-dose groups (P < 0.05)\" referring to the 1.2-mg and 1.8-mg groups, \"vs. none in the placebo group,\" confirming approximately 5 kg weight loss in those groups compared to no weight loss in placebo over the 12-week trial.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the Lira-1 trial, liraglutide reduced the number of hypoglycemic events, with an incident rate ratio of 0.82.",
+   "cited_quote": "The number of hypoglycaemic events was reduced with liraglutide, with an incident rate ratio of 0·82 (95% CI 0·74 to 0·90).",
+   "source": "26656289",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The number of hypoglycaemic events was reduced with liraglutide, with an incident rate ratio of 0·82 (95% CI 0·74 to 0·90).\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In the Lira Pump trial, liraglutide treatment did not increase the risk of hypoglycemia.",
+   "cited_quote": "the risk of hypoglycaemia did not differ between groups at the end of treatment.",
+   "source": "31696598",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"the risk of hypoglycaemia did not differ between groups at the end of treatment\" and the conclusion confirms \"Liraglutide treatment reduced HbA1c, total daily insulin dose and body weight without increasing the risk of hypoglycaemia.\"",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In the 12-week dose-ranging trial, liraglutide at 1.2 mg and 1.8 mg significantly reduced total daily insulin dose.",
+   "cited_quote": "Total daily insulin dose fell significantly only in the 1.2-mg and 1.8-mg groups (P < 0.05).",
+   "source": "27208343",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Total daily insulin dose fell significantly only in the 1.2-mg and 1.8-mg groups (P < 0.05),\" confirming the claim about significant reductions in total daily insulin dose at those doses over the 12-week trial.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the 12-week dose-ranging trial, HbA1c fell significantly only in the 1.2 mg group, and the authors concluded that these findings do not justify the use of liraglutide in all patients with type 1 diabetes.",
+   "cited_quote": "These findings do not justify the use of liraglutide in all patients with T1D.",
+   "source": "27208343",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"In the 1.2-mg group, HbA1c fell significantly (-0.78 ± 15%... P < 0.01), while it did not in the 1.8-mg group... and 0.6-mg group,\" and concludes \"These findings do not justify the use of liraglutide in all patients with T1D.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Liraglutide was associated with frequent gastrointestinal side effects including nausea, dyspepsia, diarrhea, and vomiting in the Lira-1 trial.",
+   "cited_quote": "Liraglutide was associated with more frequent nausea (29 [58%] patients with liraglutide vs five [10%] with placebo), dyspepsia (11 [22%] patients with liraglutide vs one [2%] with placebo), diarrhoea (ten [20%] patients with liraglutide vs one [2%] with placebo), decreased appetite (seven patients [14%] with liraglutide vs none with placebo), and vomiting (seven [14%] patients with liraglutide vs one [2%] with placebo).",
+   "source": "26656289",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Liraglutide was associated with more frequent nausea (29 [58%] patients with liraglutide vs five [10%] with placebo), dyspepsia (11 [22%] patients with liraglutide vs one [2%] with placebo), diarrhoea (ten [20%] patients with liraglutide vs one [2%] with placebo)... and vomiting (seven [14%] patients with liraglutide vs one [2%] with placebo).\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "Liraglutide increased heart rate in the Lira-1 trial.",
+   "cited_quote": "Heart rate increased with liraglutide, with a difference between groups of 7·5 bpm (95% CI 2·8-12·2, p=0·0019).",
+   "source": "26656289",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Heart rate increased with liraglutide, with a difference between groups of 7·5 bpm (95% CI 2·8-12·2, p=0·0019)\" and the interpretation confirms \"Liraglutide was associated with reductions in hypoglycaemic events, bolus and total insulin dose, and bodyweight, and increased heart rate.\"",
+   "confidence": 0.95
+  },
+  {
+   "claim": "The Lira Pump trial concluded that liraglutide may be considered a potential add-on therapy to insulin in overweight/obese patients with type 1 diabetes and insufficient glycemic control on insulin pump therapy.",
+   "cited_quote": "Liraglutide may be considered a potential add-on therapy to insulin in this subgroup of patients.",
+   "source": "31696598",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Liraglutide may be considered a potential add-on therapy to insulin in this subgroup of patients,\" referring to overweight or obese patients with type 1 diabetes and insufficient glycaemic control treated with CSII (insulin pump therapy).",
+   "confidence": 0.99
+  }
+ ]
+}

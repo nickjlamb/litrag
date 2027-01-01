@@ -1,0 +1,85 @@
+{
+ "system": "B",
+ "question_id": "q42",
+ "pmids": [
+  "33318068",
+  "31189520",
+  "34472698",
+  "35623229"
+ ],
+ "answer": "Yes, oral semaglutide is better than sitagliptin at lowering HbA1c. Evidence from the PIONEER 7 trial and its long-term extension consistently shows that oral semaglutide achieves greater HbA1c reductions and helps more patients reach HbA1c targets compared to sitagliptin 100 mg.\n\nIn the main 52-week PIONEER 7 trial, a significantly greater proportion of patients achieved HbA1c <7% with oral semaglutide than with sitagliptin, with odds ratios strongly favoring oral semaglutide. In the 52-week open-label extension, patients who switched from sitagliptin to oral semaglutide also achieved better HbA1c target attainment and required less rescue medication. Long-term use of oral semaglutide maintained HbA1c reductions over 104 weeks.",
+ "verdicts": [
+  {
+   "claim": "In the PIONEER 7 trial, a greater proportion of participants achieved HbA1c <7% with oral semaglutide than with sitagliptin (58% vs 25% by treatment policy estimand).",
+   "cited_quote": "a greater proportion of participants achieved an HbA1c of less than 7% with oral semaglutide than did with sitagliptin (treatment policy estimand: 58% [134 of 230] vs 25% [60 of 238])",
+   "source": "31189520",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 99.5,
+   "support": "supports",
+   "rationale": "The passage directly states: \"a greater proportion of participants achieved an HbA1c of less than 7% with oral semaglutide than did with sitagliptin (treatment policy estimand: 58% [134 of 230] vs 25% [60 of 238])\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The odds of achieving HbA1c <7% were significantly better with oral semaglutide than sitagliptin in PIONEER 7 (OR 4.40, p<0.0001 by treatment policy estimand).",
+   "cited_quote": "The odds of achieving an HbA1c of less than 7% was significantly better with oral semaglutide than sitagliptin (treatment policy estimand: odds ratio [OR] 4·40, 95% CI 2·89-6·70, p<0·0001)",
+   "source": "31189520",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 99.5,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The odds of achieving an HbA1c of less than 7% was significantly better with oral semaglutide than sitagliptin (treatment policy estimand: odds ratio [OR] 4·40, 95% CI 2·89-6·70, p<0·0001)\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Oral semaglutide with flexible dose adjustment provided superior glycaemic control compared with sitagliptin.",
+   "cited_quote": "Oral semaglutide, with flexible dose adjustment, based on efficacy and tolerability, provided superior glycaemic control and weight loss compared with sitagliptin",
+   "source": "31189520",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the interpretation: \"Oral semaglutide, with flexible dose adjustment, based on efficacy and tolerability, provided superior glycaemic control and weight loss compared with sitagliptin,\" and the findings confirm significantly higher odds of achieving HbA1c <7% with oral semaglutide (OR 4·40, p<0·0001).",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the long-term extension, more patients achieved HbA1c <7% after switching from sitagliptin to oral semaglutide (52.6%) than those who continued sitagliptin (28.6%; p=0.0011).",
+   "cited_quote": "More patients achieved HbA1c <7.0% with oral semaglutide (52.6%) than sitagliptin (28.6%; p=0.0011) and fewer received rescue medication (9% vs 23.5%)",
+   "source": "33318068",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"More patients achieved HbA1c <7.0% with oral semaglutide (52.6%) than sitagliptin (28.6%; p=0.0011)\" in the switch part of the extension study.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Long-term oral semaglutide with flexible dose adjustment maintained HbA1c reductions over 104 weeks.",
+   "cited_quote": "Long-term oral semaglutide with flexible dose adjustment maintained HbA1c reductions, with additional body weight reductions, and was well tolerated.",
+   "source": "33318068",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Long-term oral semaglutide with flexible dose adjustment maintained HbA1c reductions\" in the conclusions, and the durability part results show mean HbA1c changes of -1.5% at week 52 and -1.3% at week 104, confirming maintenance over 104 weeks.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Switching from sitagliptin to oral semaglutide helped more patients achieve HbA1c targets with less use of additional glucose-lowering medication.",
+   "cited_quote": "Switching from sitagliptin to flexibly dosed oral semaglutide maintained HbA1c reductions, helped more patients achieve HbA1c targets with less use of additional glucose-lowering medication",
+   "source": "33318068",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Switching from sitagliptin to flexibly dosed oral semaglutide maintained HbA1c reductions, helped more patients achieve HbA1c targets with less use of additional glucose-lowering medication,\" and further supports this with specific data: \"More patients achieved HbA1c <7.0% with oral semaglutide (52.6%) than sitagliptin (28.6%; p=0.0011) and fewer received rescue medication (9% vs 23.5%).\"",
+   "confidence": 0.99
+  }
+ ]
+}

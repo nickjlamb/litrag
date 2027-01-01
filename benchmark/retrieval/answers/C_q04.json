@@ -1,0 +1,73 @@
+{
+ "system": "C",
+ "question_id": "q04",
+ "pmids": [
+  "40031941",
+  "40685889",
+  "43195834",
+  "40747302"
+ ],
+ "answer": "Based on the provided passages, the mean weight loss achieved with tirzepatide 15 mg in adults with obesity varies across studies and populations:\n\n1. **Non-diabetic adults**: A meta-analysis found that non-diabetic participants lost a mean of **-17.86 kg** at the 15 mg dose compared to placebo.\n2. **Adults with type 2 diabetes**: The same meta-analysis reported a mean weight loss of **-9.60 kg** at the 15 mg dose.\n3. **General obesity population (pooled)**: A systematic review and meta-analysis reported a total pooled mean difference of **-11.62 kg** across all tirzepatide doses versus placebo, with the 15 mg group showing that 88.1%, 63.3%, and 51.8% of participants achieved weight reductions exceeding 5%, 10%, and 15%, respectively.\n4. **Japanese adults with obesity**: In the SURMOUNT-J trial, tirzepatide 15 mg produced an estimated treatment difference of **-21.1%** in body weight change relative to placebo at week 72.\n\nOverall, tirzepatide 15 mg consistently produced clinically meaningful weight loss, with greater reductions observed in non-diabetic compared to diabetic populations.",
+ "verdicts": [
+  {
+   "claim": "In non-diabetic adults, tirzepatide 15 mg was associated with a mean weight loss of -17.86 kg compared to placebo.",
+   "cited_quote": "Non-diabetic participants experienced greater absolute losses of -12.10 kg (95% CI: -13.47 to -10.72; p < 0.00001), -15.94 kg (95% CI: -17.25 to -14.62; p < 0.00001), and -17.86 kg (95% CI: -19.19 to -16.54; p < 0.00001) at the respective doses.",
+   "source": "40747302",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Non-diabetic participants experienced greater absolute losses of...−17.86 kg (95% CI: −19.19 to −16.54; p < 0.00001) at the respective doses,\" with −17.86 kg corresponding to the 15 mg dose.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In adults with type 2 diabetes, tirzepatide 15 mg was associated with a mean weight loss of -9.60 kg compared to placebo.",
+   "cited_quote": "patients with type 2 diabetes lost -6.17 kg (95% CI: -7.16 to -5.17; p < 0.00001) at 5 mg, -8.57 kg (95% CI: -9.41 to -7.74; p < 0.00001) at 10 mg, and -9.60 kg (95% CI: -10.32 to -8.89; p < 0.00001) at 15 mg.",
+   "source": "40747302",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"patients with type 2 diabetes lost... -9.60 kg (95% CI: -10.32 to -8.89; p < 0.00001) at 15 mg.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "At the 15 mg dose, 88.1%, 63.3%, and 51.8% of participants achieved weight reductions exceeding 5%, 10%, and 15%, respectively.",
+   "cited_quote": "In the highest dosage group of 15 mg, 88.1%, 63.3%, and 51.8% of participants achieved weight reductions exceeding 5%, 10%, and 15% respectively.",
+   "source": "40685889",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In the highest dosage group of 15 mg, 88.1%, 63.3%, and 51.8% of participants achieved weight reductions exceeding 5%, 10%, and 15% respectively.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A pooled meta-analysis across all tirzepatide doses found a mean weight reduction of -11.62 kg versus placebo.",
+   "cited_quote": "Tirzepatide significantly reduced body weight compared to placebo, with a total pooled mean difference of -11.62 kg (95% confidence interval: -14.24 to -9.01, p < 0.001).",
+   "source": "40685889",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Tirzepatide significantly reduced body weight compared to placebo, with a total pooled mean difference of -11.62 kg (95% confidence interval: -14.24 to -9.01, p < 0.001).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In Japanese adults with obesity (SURMOUNT-J), tirzepatide 15 mg produced an estimated treatment difference of -21.1% in body weight change relative to placebo at week 72.",
+   "cited_quote": "Estimated treatment differences relative to placebo in change in bodyweight at week 72 were -16·1% (95% CI -18·7 to -13·5; p<0·0001) and -21·1% (95% CI -23·6 to -18·5; p<0·0001) following tirzepatide 10 mg and 15 mg, respectively.",
+   "source": "40031941",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Estimated treatment differences relative to placebo in change in bodyweight at week 72 were... -21·1% (95% CI -23·6 to -18·5; p<0·0001)... following tirzepatide... 15 mg, respectively.\"",
+   "confidence": 0.99
+  }
+ ]
+}

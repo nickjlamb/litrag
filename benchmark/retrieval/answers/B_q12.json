@@ -1,0 +1,97 @@
+{
+ "system": "B",
+ "question_id": "q12",
+ "pmids": [
+  "38740993",
+  "42536519",
+  "38907684",
+  "39396098"
+ ],
+ "answer": "Yes, semaglutide reduces major adverse cardiovascular events (MACE) in adults with overweight or obesity without diabetes. Evidence from the SELECT cardiovascular outcomes trial demonstrates a 20% reduction in MACE with semaglutide compared to placebo. This benefit was consistent regardless of baseline glycated hemoglobin (HbA1c) levels or changes in HbA1c during treatment, suggesting that the cardiovascular benefit is not dependent on glycemic improvements. Additionally, broader meta-analytic evidence confirms reductions in cardiovascular mortality, non-fatal myocardial infarction, coronary revascularization, and all-cause mortality with semaglutide use.",
+ "verdicts": [
+  {
+   "claim": "In the SELECT trial, semaglutide showed a 20% reduction in major adverse cardiovascular events in adults with preexisting cardiovascular disease and overweight or obesity without diabetes.",
+   "cited_quote": "semaglutide showed a 20% reduction in major adverse cardiovascular events in 17,604 adults with preexisting cardiovascular disease, overweight or obesity, without diabetes",
+   "source": "38740993",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"semaglutide showed a 20% reduction in major adverse cardiovascular events in 17,604 adults with preexisting cardiovascular disease, overweight or obesity, without diabetes.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The primary endpoint of first MACE (cardiovascular mortality, nonfatal myocardial infarction, or stroke) was reduced by 20% with semaglutide versus placebo in the SELECT trial.",
+   "cited_quote": "The primary end point of first major adverse cardiovascular event (MACE) (cardiovascular mortality, nonfatal myocardial infarction, or stroke) was reduced by 20% with semaglutide versus placebo.",
+   "source": "38907684",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The primary end point of first major adverse cardiovascular event (MACE) (cardiovascular mortality, nonfatal myocardial infarction, or stroke) was reduced by 20% with semaglutide versus placebo.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Semaglutide reduced cardiovascular events irrespective of baseline HbA1c or change in HbA1c, meaning the cardiovascular benefit is not dependent on glycemic status.",
+   "cited_quote": "semaglutide reduced cardiovascular events irrespective of baseline HbA1c or change in HbA1c. Thus, semaglutide is expected to confer cardiovascular benefits in people with established atherosclerotic cardiovascular disease who are normoglycemic at baseline and/or in those without HbA1c improvements.",
+   "source": "38907684",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"semaglutide reduced cardiovascular events irrespective of baseline HbA1c or change in HbA1c\" and further concludes that \"semaglutide is expected to confer cardiovascular benefits in people with established atherosclerotic cardiovascular disease who are normoglycemic at baseline and/or in those without HbA1c improvements,\" confirming the benefit is not dependent on glycemic status.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "Meta-analytic evidence shows semaglutide significantly reduced deaths due to cardiovascular causes.",
+   "cited_quote": "death due to cardiovascular causes 0.83 95% CI 0.71-0.98 (n = 3; 24 084 participants; I² = 0.21)",
+   "source": "39396098",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states a significant relative risk for \"death due to cardiovascular causes 0.83 95% CI 0.71-0.98\" and concludes that \"semaglutide reduced... 17% deaths due to cardiovascular causes,\" confirming a statistically significant reduction in a meta-analysis.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "Semaglutide was also associated with a significant reduction in non-fatal myocardial infarction.",
+   "cited_quote": "non-fatal myocardial infarction 0.76 95%CI 0.66-0.88 (n = 3; 24 084 participants; I² = 0.21)",
+   "source": "39396098",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"non-fatal myocardial infarction 0.76 95%CI 0.66-0.88\" as a significant RR value, and the conclusion confirms \"24% non-fatal myocardial infarction\" reduction with semaglutide use.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide reduced all-cause mortality by 21% according to meta-analytic data.",
+   "cited_quote": "death from any cause 0.79 95% CI 0.70-0.89 (n = 3; 24 084 participants; I² = 0.07)",
+   "source": "39396098",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the conclusion: \"21% deaths due to any cause,\" and in the results: \"death from any cause 0.79 95% CI 0.70-0.89 (n = 3; 24 084 participants; I² = 0.07),\" confirming a 21% reduction in all-cause mortality from meta-analytic data.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Semaglutide also significantly reduced coronary revascularization rates.",
+   "cited_quote": "coronary revascularization 0.76 95% CI 0.69-0.85 (n = 2;20 951 participants; I² = 0.41)",
+   "source": "39396098",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states \"coronary revascularization 0.76 95% CI 0.69-0.85 (n = 2; 20 951 participants; I² = 0.41)\" with significant RR values, and the conclusion confirms \"24% coronary revascularization\" reduction.",
+   "confidence": 0.99
+  }
+ ]
+}

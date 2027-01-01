@@ -1,0 +1,12 @@
+{
+ "system": "E",
+ "question_id": "q56",
+ "pmids": [
+  "40623630",
+  "33984333",
+  "35030451",
+  "31422062"
+ ],
+ "answer": "The provided passages do not contain any information about GLP-1 receptor agonists and asthma exacerbations. The passages focus on the effects of GLP-1 receptor agonists in the context of heart failure (preserved/mildly reduced ejection fraction), obesity in children and adolescents, and cardiovascular/mortality/kidney outcomes in type 2 diabetes. Therefore, based solely on the available passages, this question cannot be answered.",
+ "verdicts": []
+}

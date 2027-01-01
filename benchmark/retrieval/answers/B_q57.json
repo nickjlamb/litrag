@@ -1,0 +1,12 @@
+{
+ "system": "B",
+ "question_id": "q57",
+ "pmids": [
+  "42201355",
+  "42380920",
+  "42060879",
+  "28748377"
+ ],
+ "answer": "The provided passages do not contain any information about GLP-1 receptor agonists and glaucoma risk. The passages focus on other ocular conditions — specifically Nonarteritic Anterior Ischemic Optic Neuropathy (NAION) and diabetic retinopathy — as well as nephropathy. Therefore, based solely on the available passages, it is not possible to answer whether GLP-1 receptor agonists reduce, increase, or have no effect on the risk of glaucoma.",
+ "verdicts": []
+}

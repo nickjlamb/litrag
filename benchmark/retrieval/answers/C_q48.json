@@ -1,0 +1,37 @@
+{
+ "system": "C",
+ "question_id": "q48",
+ "pmids": [
+  "38770818",
+  "40813122",
+  "33300282",
+  "37024129"
+ ],
+ "answer": "Based on the provided passages, SGLT2 inhibitors are associated with an increased risk of diabetic ketoacidosis (DKA). This risk has been documented in both type 1 and type 2 diabetes populations:\n\n1. **In type 2 diabetes**: High-certainty evidence from a large living systematic review and network meta-analysis shows that SGLT-2 inhibitors more than double the odds of ketoacidosis due to diabetes (OR 2.08; 95% CI 1.45 to 2.99).\n\n2. **In type 1 diabetes**: A systematic review of adjunctive glucose-lowering therapies found that diabetic ketoacidosis was more frequent with SGLT inhibitors compared to placebo.\n\nThe risk of DKA is therefore a well-recognized, class-specific harm of SGLT2 inhibitors across both type 1 and type 2 diabetes.",
+ "verdicts": [
+  {
+   "claim": "In adults with type 2 diabetes, SGLT-2 inhibitors increase the risk of ketoacidosis due to diabetes with high certainty (OR 2.08, 95% CI 1.45 to 2.99).",
+   "cited_quote": "SGLT-2 inhibitors increase genital infections (odds ratio (OR) 3.29 (95% CI 2.88 to 3.77); high certainty) and ketoacidosis due to diabetes (OR 2.08 (1.45 to 2.99); high certainty)",
+   "source": "40813122",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"SGLT-2 inhibitors increase genital infections (odds ratio (OR) 3.29 (95% CI 2.88 to 3.77); high certainty) and ketoacidosis due to diabetes (OR 2.08 (1.45 to 2.99); high certainty),\" which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In adults with type 1 diabetes using SGLT inhibitors as adjunctive therapy, diabetic ketoacidosis was more frequent compared to placebo.",
+   "cited_quote": "Diabetic ketoacidosis and genital infections were more frequent with SGLT inhibitors",
+   "source": "33300282",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Diabetic ketoacidosis and genital infections were more frequent with SGLT inhibitors,\" which confirms the claim that diabetic ketoacidosis occurred more frequently with SGLT inhibitors compared to placebo in adults with type 1 diabetes.",
+   "confidence": 0.95
+  }
+ ]
+}

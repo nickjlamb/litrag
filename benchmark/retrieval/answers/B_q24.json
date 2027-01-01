@@ -1,0 +1,97 @@
+{
+ "system": "B",
+ "question_id": "q24",
+ "pmids": [
+  "36331190",
+  "30412655",
+  "38061372",
+  "36129693"
+ ],
+ "answer": "Yes, empagliflozin appears to benefit patients with chronic kidney disease (CKD) even those with low or no albuminuria. The EMPA-KIDNEY trial enrolled a broad range of CKD patients — including those with eGFR of at least 20 but less than 45 ml/min/1.73 m² regardless of albuminuria level — and demonstrated consistent reductions in kidney disease progression across subgroups. The secondary analysis of EMPA-KIDNEY further confirmed that the relative effect of empagliflozin on kidney disease progression and eGFR slope was broadly similar irrespective of the cause of primary kidney disease, with no significant heterogeneity across subgroups. Additionally, the EMPEROR-Pooled analysis in heart failure patients showed that empagliflozin's cardiovascular benefit was consistent across all UACR (albuminuria) categories, including normoalbuminuria.",
+ "verdicts": [
+  {
+   "claim": "The EMPA-KIDNEY trial enrolled patients with eGFR of at least 20 but less than 45 ml/min/1.73 m², regardless of albuminuria level, meaning low- or no-albuminuria CKD patients were included.",
+   "cited_quote": "We enrolled patients with chronic kidney disease who had an estimated glomerular filtration rate (eGFR) of at least 20 but less than 45 ml per minute per 1.73 m2 of body-surface area, or who had an eGFR of at least 45 but less than 90 ml per minute per 1.73 m2 with a urinary albumin-to-creatinine ratio (with albumin measured in milligrams and creatinine measured in grams) of at least 200.",
+   "source": "36331190",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states patients were enrolled if they \"had an estimated glomerular filtration rate (eGFR) of at least 20 but less than 45 ml per minute per 1.73 m2\" with no albuminuria requirement attached to this criterion, unlike the second enrollment criterion which explicitly required \"a urinary albumin-to-creatinine ratio...of at least 200.\" This means patients with eGFR 20–<45 could be enrolled regardless of albuminuria level.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In the EMPA-KIDNEY trial, empagliflozin significantly reduced the risk of kidney disease progression or cardiovascular death compared to placebo across a wide range of CKD patients.",
+   "cited_quote": "progression of kidney disease or death from cardiovascular causes occurred in 432 of 3304 patients (13.1%) in the empagliflozin group and in 558 of 3305 patients (16.9%) in the placebo group (hazard ratio, 0.72; 95% confidence interval [CI], 0.64 to 0.82; P<0.001). Results were consistent among patients with or without diabetes and across subgroups defined according to eGFR ranges.",
+   "source": "36331190",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"empagliflozin therapy led to a lower risk of progression of kidney disease or death from cardiovascular causes than placebo\" with a hazard ratio of 0.72 (95% CI, 0.64 to 0.82; P<0.001), and that \"Results were consistent among patients with or without diabetes and across subgroups defined according to eGFR ranges,\" confirming the effect across a wide range of CKD patients.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The secondary EMPA-KIDNEY analysis found that the relative effect of empagliflozin on kidney disease progression was similar regardless of the primary kidney disease, with no significant heterogeneity.",
+   "cited_quote": "Kidney disease progression occurred in 384 (11·6%) of 3304 patients in the empagliflozin group and 504 (15·2%) of 3305 patients in the placebo group (hazard ratio 0·71 [95% CI 0·62-0·81]), with no evidence that the relative effect size varied significantly by primary kidney disease (pheterogeneity=0·62).",
+   "source": "38061372",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"with no evidence that the relative effect size varied significantly by primary kidney disease (pheterogeneity=0·62)\" and further confirms \"This relative effect of empagliflozin on chronic eGFR slope was similar in analyses by different primary kidney diseases... (p values for heterogeneity all >0·1).\"",
+   "confidence": 0.98
+  },
+  {
+   "claim": "The relative effect of empagliflozin on chronic eGFR slope was similar across different primary kidney diseases, including non-diabetic causes.",
+   "cited_quote": "This relative effect of empagliflozin on chronic eGFR slope was similar in analyses by different primary kidney diseases, including in explorations by type of glomerular disease and diabetes (p values for heterogeneity all >0·1).",
+   "source": "38061372",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"This relative effect of empagliflozin on chronic eGFR slope was similar in analyses by different primary kidney diseases, including in explorations by type of glomerular disease and diabetes (p values for heterogeneity all >0·1),\" and the interpretation confirms benefits extended to \"a wide range of non-diabetic causes of chronic kidney disease.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The EMPA-KIDNEY secondary analysis concluded that SGLT2 inhibitors should be part of standard care for CKD regardless of the cause, including non-diabetic (and thus often lower-albuminuria) causes.",
+   "cited_quote": "In a broad range of patients with chronic kidney disease at risk of progression, including a wide range of non-diabetic causes of chronic kidney disease, empagliflozin reduced risk of kidney disease progression. Relative effect sizes were broadly similar irrespective of the cause of primary kidney disease, suggesting that SGLT2 inhibitors should be part of a standard of care to minimise risk of kidney failure in chronic kidney disease.",
+   "source": "38061372",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"empagliflozin reduced risk of kidney disease progression. Relative effect sizes were broadly similar irrespective of the cause of primary kidney disease, suggesting that SGLT2 inhibitors should be part of a standard of care to minimise risk of kidney failure in chronic kidney disease,\" and explicitly notes the population included \"a wide range of non-diabetic causes of chronic kidney disease.\"",
+   "confidence": 0.9
+  },
+  {
+   "claim": "In heart failure patients, empagliflozin's association with reduced cardiovascular mortality or HF hospitalization was consistent across all UACR categories, including normoalbuminuria.",
+   "cited_quote": "The association of empagliflozin with cardiovascular mortality or HF hospitalization was consistent across UACR categories (hazard ratio [HR], 0.80; 95% CI, 0.69-0.92 for normoalbuminuria; HR, 0.74; 95% CI, 0.63-0.86 for microalbuminuria; HR, 0.78; 95% CI, 0.63-0.98 for macroalbuminuria; interaction P trend = .71).",
+   "source": "36129693",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states: \"The association of empagliflozin with cardiovascular mortality or HF hospitalization was consistent across UACR categories (hazard ratio [HR], 0.80; 95% CI, 0.69-0.92 for normoalbuminuria; HR, 0.74; 95% CI, 0.63-0.86 for microalbuminuria; HR, 0.78; 95% CI, 0.63-0.98 for macroalbuminuria; interaction P trend = .71),\" directly confirming consistency across all UACR categories including normoalbuminuria.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Empagliflozin was associated with a lower incidence of new macroalbuminuria and increased remission to normoalbuminuria or microalbuminuria in heart failure patients.",
+   "cited_quote": "Treatment with empagliflozin was associated with lower incidence of new macroalbuminuria (HR, 0.81; 95% CI, 0.70-0.94; P = .005) and an increase in rate of remission to sustained normoalbuminuria or microalbuminuria (HR, 1.31; 95% CI, 1.07-1.59; P = .009)",
+   "source": "36129693",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Treatment with empagliflozin was associated with lower incidence of new macroalbuminuria (HR, 0.81; 95% CI, 0.70-0.94; P = .005) and an increase in rate of remission to sustained normoalbuminuria or microalbuminuria (HR, 1.31; 95% CI, 1.07-1.59; P = .009)\" in patients with heart failure.",
+   "confidence": 0.99
+  }
+ ]
+}

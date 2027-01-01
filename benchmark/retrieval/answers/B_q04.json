@@ -1,0 +1,61 @@
+{
+ "system": "B",
+ "question_id": "q04",
+ "pmids": [
+  "42119587",
+  "40510020",
+  "40031941",
+  "36857477"
+ ],
+ "answer": "Based on the provided passages, tirzepatide 15 mg achieved notable mean weight loss in adults with obesity across multiple studies:\n\n1. **SURMOUNT-J (Japanese adults with obesity):** Tirzepatide 15 mg resulted in an estimated treatment difference of -21.1% in bodyweight change relative to placebo at week 72.\n\n2. **SURMOUNT-MAINTAIN (US adults with obesity):** Participants continuing tirzepatide at the maximum tolerated dose (MTD, which was 10 mg or 15 mg) achieved a model-based estimated percent change in bodyweight of -21.9% from baseline to week 112.\n\n3. **Meta-analysis (non-diabetic adults with overweight/obesity):** Across six randomized trials, tirzepatide was associated with a mean difference of -16.32% change in percentage body weight and -13.95 kg in absolute body weight compared to placebo.\n\nThe passages do not isolate the 15 mg dose specifically in all studies, but the SURMOUNT-J trial provides the clearest data point for tirzepatide 15 mg alone.",
+ "verdicts": [
+  {
+   "claim": "In Japanese adults with obesity, tirzepatide 15 mg resulted in an estimated treatment difference of -21.1% in bodyweight change relative to placebo at week 72.",
+   "cited_quote": "Estimated treatment differences relative to placebo in change in bodyweight at week 72 were -16·1% (95% CI -18·7 to -13·5; p<0·0001) and -21·1% (95% CI -23·6 to -18·5; p<0·0001) following tirzepatide 10 mg and 15 mg, respectively.",
+   "source": "40031941",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Estimated treatment differences relative to placebo in change in bodyweight at week 72 were... -21·1% (95% CI -23·6 to -18·5; p<0·0001) following tirzepatide... 15 mg, respectively.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In SURMOUNT-J, 96% of participants treated with tirzepatide 15 mg achieved at least 5% bodyweight reduction at week 72.",
+   "cited_quote": "a higher proportion of participants achieved at least 5% bodyweight reduction with tirzepatide 10 mg (67 [94%] of 71) and 15 mg (73 [96%] of 76) compared with placebo (15 [20%] of 75; both p<0·0001).",
+   "source": "40031941",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"73 [96%] of 76\" participants achieved at least 5% bodyweight reduction with tirzepatide 15 mg at week 72, directly confirming the 96% figure in the claim.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In SURMOUNT-MAINTAIN, adults with obesity continuing tirzepatide at the maximum tolerated dose (10 mg or 15 mg) achieved a model-based estimated percent change in bodyweight of -21.9% from baseline to week 112.",
+   "cited_quote": "The model-based estimate percent change in bodyweight from baseline to week 112 was -21·9% (95% CI -23·5 to -20·3) with MTD",
+   "source": "42119587",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The model-based estimate percent change in bodyweight from baseline to week 112 was -21·9% (95% CI -23·5 to -20·3) with MTD,\" confirming the claim exactly.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A meta-analysis of six randomized trials in non-diabetic adults with overweight or obesity found that tirzepatide resulted in a mean difference of -16.32% change in percentage body weight compared with placebo.",
+   "cited_quote": "tirzepatide, when compared with placebo, resulted in a change in percentage body weight with a mean difference (MD) of -16.32% (95% CI: -18.35 to -14.29) and change in absolute body weight in kilograms (MD -13.95 kg; -18.83 to -9.07).",
+   "source": "40510020",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"we conducted a comprehensive meta-analysis of six randomized trials on individuals with overweight or obesity, without DM, which showed that tirzepatide, when compared with placebo, resulted in a change in percentage body weight with a mean difference (MD) of -16.32% (95% CI: -18.35 to -14.29)\"",
+   "confidence": 0.99
+  }
+ ]
+}

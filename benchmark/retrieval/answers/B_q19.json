@@ -1,0 +1,85 @@
+{
+ "system": "B",
+ "question_id": "q19",
+ "pmids": [
+  "31579904",
+  "30586757",
+  "38777127",
+  "33081531"
+ ],
+ "answer": "Yes, empagliflozin reduces both all-cause and cardiovascular (CV) mortality in adults with type 2 diabetes (T2D) and established cardiovascular disease. Evidence from the EMPA-REG OUTCOME trial demonstrates consistent reductions in CV death and all-cause mortality across different patient subgroups, including older patients and those across the full spectrum of cardiovascular risk.",
+ "verdicts": [
+  {
+   "claim": "In the EMPA-REG OUTCOME trial, empagliflozin reduced cardiovascular mortality by 38% in patients with type 2 diabetes and cardiovascular disease.",
+   "cited_quote": "empagliflozin reduced cardiovascular (CV) mortality by 38% in patients with type 2 diabetes (T2D) and CV disease",
+   "source": "31579904",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"empagliflozin reduced cardiovascular (CV) mortality by 38% in patients with type 2 diabetes (T2D) and CV disease.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Empagliflozin reduced the risks of cardiovascular and all-cause death compared with placebo in patients with type 2 diabetes and atherosclerotic cardiovascular disease.",
+   "cited_quote": "empagliflozin reduced the risks of 3-point major adverse cardiovascular events (3-point MACE), cardiovascular and all-cause death, and hospitalization for heart failure",
+   "source": "30586757",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states that \"empagliflozin reduced the risks of 3-point major adverse cardiovascular events (3-point MACE), cardiovascular and all-cause death, and hospitalization for heart failure\" in patients with type 2 diabetes mellitus and atherosclerotic cardiovascular disease.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The reductions in cardiovascular death and all-cause mortality with empagliflozin were consistent regardless of prior myocardial infarction or stroke and across all levels of baseline cardiovascular risk.",
+   "cited_quote": "Relative reductions in risk of cardiovascular death, all-cause mortality, 3-point MACE and hospitalization for heart failure with empagliflozin versus placebo were consistent in patients with and without prior myocardial infarction and/or stroke and across subgroups by TIMI Risk Score for Secondary Prevention at baseline",
+   "source": "30586757",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states: \"Relative reductions in risk of cardiovascular death, all-cause mortality, 3-point MACE and hospitalization for heart failure with empagliflozin versus placebo were consistent in patients with and without prior myocardial infarction and/or stroke and across subgroups by TIMI Risk Score for Secondary Prevention at baseline (P>0.05 for randomized group-by-subgroup interactions).\"",
+   "confidence": 0.98
+  },
+  {
+   "claim": "In older patients (aged ≥75 years), empagliflozin reduced the risk of CV death with a hazard ratio of 0.55 (95% CI 0.32, 0.94).",
+   "cited_quote": "Corresponding CV death HRs were 0.72 (95% CI 0.52, 1.01), 0.54 (0.37, 0.79) and 0.55 (0.32, 0.94), respectively (P = 0.484 for treatment-by-age group interaction)",
+   "source": "31579904",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Corresponding CV death HRs were 0.72 (95% CI 0.52, 1.01), 0.54 (0.37, 0.79) and 0.55 (0.32, 0.94), respectively\" for patients aged <65, 65 to <75, and ≥75 years, confirming the hazard ratio of 0.55 (95% CI 0.32, 0.94) for the ≥75 age group.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The effect of empagliflozin on CV mortality was consistent across age categories, with no significant interaction by age group.",
+   "cited_quote": "Effect of empagliflozin on all outcomes was consistent across age categories (P ≥ 0.05 for interactions) except 3P-MACE",
+   "source": "31579904",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states \"Corresponding CV death HRs were 0.72 (95% CI 0.52, 1.01), 0.54 (0.37, 0.79) and 0.55 (0.32, 0.94), respectively (P = 0.484 for treatment-by-age group interaction),\" confirming that the effect on CV mortality was consistent across age categories with no significant interaction (p=0.484, well above 0.05).",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Empagliflozin reduced the composite of total events leading to or prolonging hospitalisation for any cause and all-cause mortality by 24% versus placebo.",
+   "cited_quote": "empagliflozin reduced the composite of total events leading to/prolonging hospitalisation for any cause and all-cause mortality by 24 % versus placebo in patients with T2DM and ASCVD",
+   "source": "38777127",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"empagliflozin reduced the composite of total events leading to/prolonging hospitalisation for any cause and all-cause mortality by 24 % versus placebo,\" which exactly matches the claim.",
+   "confidence": 1.0
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "system": "E",
+ "question_id": "q40",
+ "pmids": [
+  "38252888",
+  "38613667",
+  "36514843",
+  "35623229"
+ ],
+ "answer": "Yes, tirzepatide lowers HbA1c more than semaglutide 1 mg. Multiple studies consistently show that tirzepatide at all doses (5, 10, and 15 mg) produces greater reductions in HbA1c compared to semaglutide 1 mg. In the SURPASS-2 trial, HbA1c reductions were greater with all tirzepatide doses than semaglutide across baseline subgroups. A network meta-analysis confirmed that all tirzepatide doses were superior to semaglutide 1.0 mg in reducing HbA1c. Additionally, more tirzepatide-treated patients achieved composite glycemic targets compared to those on semaglutide 1 mg.",
+ "verdicts": [
+  {
+   "claim": "In the SURPASS-2 trial, HbA1c and body weight reductions were greater with all tirzepatide doses than semaglutide within each baseline quartile of β-cell function and insulin resistance.",
+   "cited_quote": "HbA1c and body weight reductions were greater with all tirzepatide doses than semaglutide within each HOMA2-B and HOMA2-IR baseline quartile.",
+   "source": "38252888",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"HbA1c and body weight reductions were greater with all tirzepatide doses than semaglutide within each HOMA2-B and HOMA2-IR baseline quartile,\" which directly establishes the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Improvements in HbA1c were consistently and significantly higher with tirzepatide compared with semaglutide, regardless of baseline β-cell function and insulin resistance.",
+   "cited_quote": "improvements in HbA1c and weight loss were consistent and significantly higher with tirzepatide, regardless of baseline β-cell function and insulin resistance, compared with semaglutide.",
+   "source": "38252888",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion states directly: \"improvements in HbA1c and weight loss were consistent and significantly higher with tirzepatide, regardless of baseline β-cell function and insulin resistance, compared with semaglutide.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In a network meta-analysis, all tirzepatide doses were superior to semaglutide 1.0 mg in reducing HbA1c.",
+   "cited_quote": "In between-drug comparisons, all tirzepatide doses were comparable with semaglutide 2.0 mg and superior to semaglutide 1.0 mg and 0.5 mg.",
+   "source": "38613667",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"all tirzepatide doses were comparable with semaglutide 2.0 mg and superior to semaglutide 1.0 mg and 0.5 mg\" in between-drug comparisons for HbA1c reduction.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "Tirzepatide 15 mg had the greatest HbA1c reduction compared to placebo, followed by tirzepatide 10 mg, semaglutide 2.0 mg, tirzepatide 5 mg, semaglutide 1.0 mg, and semaglutide 0.5 mg.",
+   "cited_quote": "tirzepatide 15 mg was the most efficacious treatment in reducing HbA1c (mean difference -21.61 mmol/mol [-1.96%]) followed by tirzepatide 10 mg (-20.19 mmol/mol [-1.84%]), semaglutide 2.0 mg (-17.74 mmol/mol [-1.59%]), tirzepatide 5 mg (-17.60 mmol/mol [-1.60%]), semaglutide 1.0 mg (-15.25 mmol/mol [-1.39%]) and semaglutide 0.5 mg (-12.00 mmol/mol [-1.09%]).",
+   "source": "38613667",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"tirzepatide 15 mg was the most efficacious treatment in reducing HbA1c (mean difference -21.61 mmol/mol [-1.96%]) followed by tirzepatide 10 mg (-20.19 mmol/mol [-1.84%]), semaglutide 2.0 mg (-17.74 mmol/mol [-1.59%]), tirzepatide 5 mg (-17.60 mmol/mol [-1.60%]), semaglutide 1.0 mg (-15.25 mmol/mol [-1.39%]) and semaglutide 0.5 mg (-12.00 mmol/mol [-1.09%]),\" which exactly matches the claim's ordering.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "More tirzepatide-treated participants achieved the composite endpoint of HbA1c < 7.0% with ≥5% weight loss and without hypoglycaemia compared to those on semaglutide 1 mg.",
+   "cited_quote": "The proportions of participants achieving an HbA1c value of less than 7.0% with 5% or more weight loss and without hypoglycaemia ranged from 43% to 82% with tirzepatide across the SURPASS-1 to -5 trials versus 4%-5% with placebo, 51% with semaglutide 1 mg and 5% with basal insulin (P < .001 vs. all comparators).",
+   "source": "36514843",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states that 43%-82% of tirzepatide participants achieved HbA1c < 7.0% with ≥5% weight loss and without hypoglycaemia versus \"51% with semaglutide 1 mg,\" and confirms this was statistically significant (P < .001 vs. all comparators), directly establishing that more tirzepatide-treated participants achieved this composite endpoint compared to semaglutide 1 mg.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "A systematic review and network meta-analysis confirmed that tirzepatide had a more pronounced effect on HbA1c reduction compared with semaglutide in people with type 2 diabetes.",
+   "cited_quote": "s.c. tirzepatide had a more pronounced effect on HbA1c and weight reduction compared with s.c. semaglutide in people with type 2 diabetes.",
+   "source": "38613667",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Our data show that s.c. tirzepatide had a more pronounced effect on HbA1c and weight reduction compared with s.c. semaglutide in people with type 2 diabetes,\" and the study is explicitly described as \"a systematic review and network meta-analysis.\"",
+   "confidence": 0.99
+  }
+ ]
+}

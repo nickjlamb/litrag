@@ -1,0 +1,121 @@
+{
+ "system": "C",
+ "question_id": "q37",
+ "pmids": [
+  "28479118",
+  "26660657",
+  "41508932",
+  "29703793"
+ ],
+ "answer": "Yes, GLP-1 receptor agonists — particularly liraglutide — appear to improve both menstrual regularity and androgen levels in women with polycystic ovary syndrome (PCOS), based on evidence from randomized controlled trials and meta-analyses.\n\n**Menstrual Regularity:**\nLiraglutide has been shown to improve bleeding patterns and menstrual frequency in women with PCOS. A randomized trial found a significant improvement in bleeding ratio with liraglutide compared to placebo, and a meta-analysis confirmed a significant increase in menstrual frequency.\n\n**Androgen Levels:**\nLiraglutide reduces free testosterone and increases sex hormone-binding globulin (SHBG), both of which reflect improved androgen status. A meta-analysis found that serum testosterone significantly decreased after treatment with GLP-1 receptor agonists. A separate meta-analysis also noted reductions in free androgen index and modest increases in SHBG.\n\n**Weight Loss as a Contributing Factor:**\nMuch of the benefit may be mediated through weight loss, though some reproductive effects (such as improved pregnancy rates) appear to occur independently of weight reduction.\n\nOverall, the evidence supports that GLP-1 receptor agonists improve menstrual regularity and androgen profiles in overweight or obese women with PCOS, though larger and longer-term trials are still needed.",
+ "verdicts": [
+  {
+   "claim": "Liraglutide significantly improved the bleeding ratio in women with PCOS compared to placebo.",
+   "cited_quote": "Bleeding ratio improved with liraglutide: 0.28 (95% CI 0.20 to 0.36, P < 0.001); placebo: 0.14 (95% CI 0.02 to 0.26, P < 0.05); between-group difference: 0.14 (95% CI 0.03 to 0.24, P < 0.05).",
+   "source": "28479118",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states a statistically significant between-group difference in bleeding ratio: \"between-group difference: 0.14 (95% CI 0.03 to 0.24, P < 0.05)\" with liraglutide showing a bleeding ratio of 0.28 (P < 0.001) compared to placebo's 0.14 (P < 0.05).",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In a meta-analysis, liraglutide significantly increased menstrual frequency in overweight or obese women with PCOS.",
+   "cited_quote": "liraglutide significantly increased menstrual frequency (g = 1.76; 95% CI [0.28, 3.24])",
+   "source": "41508932",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states that \"liraglutide significantly increased menstrual frequency (g = 1.76; 95% CI [0.28, 3.24])\" in overweight or obese women with PCOS, within the context of a systematic review and meta-analysis.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Liraglutide increased SHBG and decreased free testosterone in women with PCOS.",
+   "cited_quote": "In the liraglutide group, SHBG increased by 7.4 nmol/L (95% CI 4.1 to 10.7) and free testosterone decreased by 0.005 nmol/L (95% CI -0.009 to -0.001).",
+   "source": "28479118",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In the liraglutide group, SHBG increased by 7.4 nmol/L (95% CI 4.1 to 10.7) and free testosterone decreased by 0.005 nmol/L (95% CI -0.009 to -0.001).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A meta-analysis found that serum testosterone significantly decreased after 3 months of treatment with GLP-1 receptor agonists in women with PCOS.",
+   "cited_quote": "serum testosterone decreased by 0.29 nmol/L in 88 women (P = 0.0003).",
+   "source": "26660657",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"serum testosterone decreased by 0.29 nmol/L in 88 women (P = 0.0003)\" and confirms in the conclusion that \"BMI and serum testosterone are only variables that significantly decrease after 3 months of treatment with GLP-1 receptor agonists.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A meta-analysis confirmed that liraglutide lowered luteinizing hormone and free androgen index and modestly increased SHBG levels in women with PCOS.",
+   "cited_quote": "liraglutide significantly increased menstrual frequency (g = 1.76; 95% CI [0.28, 3.24]), reduced body mass index (BMI; g = -0.52; [-0.94, -0.10]) and improved insulin resistance (homeostatic model assessment of insulin resistance; g = -0.52; [-0.83, -0.22]), lowered luteinizing hormone and free androgen index and modestly increased sex hormone-binding globulin levels.",
+   "source": "41508932",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states that \"liraglutide significantly...lowered luteinizing hormone and free androgen index and modestly increased sex hormone-binding globulin levels,\" which directly establishes the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In a meta-analysis of women with PCOS treated with liraglutide, BMI and serum testosterone were the only variables that significantly decreased after 3 months of treatment.",
+   "cited_quote": "BMI and serum testosterone are only variables that significantly decrease after 3 months of treatment with GLP-1 receptor agonists.",
+   "source": "26660657",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"BMI and serum testosterone are only variables that significantly decrease after 3 months of treatment with GLP-1 receptor agonists,\" with BMI dropping by -1.65 Kg/m² and serum testosterone decreasing by 0.29 nmol/L (P = 0.0003).",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Liraglutide improved markers of ovarian function in overweight women with PCOS.",
+   "cited_quote": "Liraglutide improved markers of ovarian function in overweight women with PCOS, and might be a possible intervention.",
+   "source": "28479118",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Liraglutide improved markers of ovarian function in overweight women with PCOS, and might be a possible intervention.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Liraglutide therapy improved BMI, insulin sensitivity, and menstrual regularity in overweight or obese women with PCOS, suggesting concurrent metabolic and reproductive benefits.",
+   "cited_quote": "Liraglutide therapy improved BMI, insulin sensitivity and menstrual regularity in overweight or obese women with PCOS, suggesting concurrent metabolic and reproductive benefits.",
+   "source": "41508932",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Liraglutide therapy improved BMI, insulin sensitivity and menstrual regularity in overweight or obese women with PCOS, suggesting concurrent metabolic and reproductive benefits.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Larger sample size studies with longer durations of treatment may be required to fully examine the potential benefits of GLP-1 receptor agonists in improving insulin sensitivity and other outcomes in PCOS.",
+   "cited_quote": "Larger sample size studies with longer durations of treatment may be required to examine potential benefits of these medications in improving insulin sensitivity.",
+   "source": "26660657",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Larger sample size studies with longer durations of treatment may be required to examine potential benefits of these medications in improving insulin sensitivity,\" which aligns with the claim, though the passage does not explicitly mention \"other outcomes\" beyond insulin sensitivity.",
+   "confidence": 0.92
+  }
+ ]
+}

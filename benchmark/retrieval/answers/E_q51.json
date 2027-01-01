@@ -1,0 +1,12 @@
+{
+ "system": "E",
+ "question_id": "q51",
+ "pmids": [
+  "37531876",
+  "33159658",
+  "30565096",
+  "39046272"
+ ],
+ "answer": "The provided passages do not contain any clinical data on the safety of semaglutide during lactation or breastfeeding. The passages focus on semaglutide's safety profile in the context of cancer risk, cardiovascular adverse events, gastrointestinal side effects, pharmacokinetics in healthy Chinese subjects, and pharmacokinetics in healthy males and males with type 2 diabetes. None of the passages address lactation or breastfeeding.",
+ "verdicts": []
+}

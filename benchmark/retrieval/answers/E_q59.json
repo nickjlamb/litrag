@@ -1,0 +1,12 @@
+{
+ "system": "E",
+ "question_id": "q59",
+ "pmids": [
+  "39919773",
+  "38598572",
+  "32700772",
+  "40835782"
+ ],
+ "answer": "The provided passages do not contain any information about tirzepatide and Parkinson's disease. The passages discuss GLP-1 receptor agonists (specifically exenatide and lixisenatide) in the context of Parkinson's disease, but tirzepatide is not mentioned in any of them. Therefore, based solely on the provided passages, it is not possible to determine whether tirzepatide slows the progression of Parkinson's disease.",
+ "verdicts": []
+}

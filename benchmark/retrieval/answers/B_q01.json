@@ -1,0 +1,97 @@
+{
+ "system": "B",
+ "question_id": "q01",
+ "pmids": [
+  "33567185",
+  "38923272",
+  "40961953",
+  "40961952"
+ ],
+ "answer": "In the STEP 1 trial, once-weekly subcutaneous semaglutide 2.4 mg achieved a mean body weight reduction of 14.9% (or 15.3 kg) from baseline to week 68 in adults with overweight or obesity without diabetes, compared to -2.4% (or -2.6 kg) with placebo — an estimated treatment difference of -12.4 percentage points (or -12.7 kg). Additionally, 86.4% of semaglutide-treated participants achieved ≥5% weight loss, 69.1% achieved ≥10%, and 50.5% achieved ≥15% weight loss at week 68. A broader meta-analysis of randomized controlled trials confirmed these findings, showing a mean difference of -11.49% in body weight change and -11.74 kg in absolute body weight with once-weekly semaglutide versus placebo in patients without diabetes.",
+ "verdicts": [
+  {
+   "claim": "The mean percentage change in body weight from baseline to week 68 was -14.9% in the semaglutide 2.4 mg group compared with -2.4% with placebo.",
+   "cited_quote": "The mean change in body weight from baseline to week 68 was -14.9% in the semaglutide group as compared with -2.4% with placebo, for an estimated treatment difference of -12.4 percentage points (95% confidence interval [CI], -13.4 to -11.5; P<0.001).",
+   "source": "33567185",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean change in body weight from baseline to week 68 was -14.9% in the semaglutide group as compared with -2.4% with placebo.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The absolute change in body weight from baseline to week 68 was -15.3 kg in the semaglutide group compared with -2.6 kg in the placebo group, an estimated treatment difference of -12.7 kg.",
+   "cited_quote": "The change in body weight from baseline to week 68 was -15.3 kg in the semaglutide group as compared with -2.6 kg in the placebo group (estimated treatment difference, -12.7 kg; 95% CI, -13.7 to -11.7).",
+   "source": "33567185",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The change in body weight from baseline to week 68 was -15.3 kg in the semaglutide group as compared with -2.6 kg in the placebo group (estimated treatment difference, -12.7 kg; 95% CI, -13.7 to -11.7).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "86.4% of semaglutide-treated participants achieved a weight reduction of 5% or more at week 68, compared to 31.5% with placebo.",
+   "cited_quote": "More participants in the semaglutide group than in the placebo group achieved weight reductions of 5% or more (1047 participants [86.4%] vs. 182 [31.5%])",
+   "source": "33567185",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"More participants in the semaglutide group than in the placebo group achieved weight reductions of 5% or more (1047 participants [86.4%] vs. 182 [31.5%])... at week 68.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "69.1% of semaglutide-treated participants achieved a weight reduction of 10% or more at week 68, compared to 12.0% with placebo.",
+   "cited_quote": "10% or more (838 [69.1%] vs. 69 [12.0%])",
+   "source": "33567185",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"838 [69.1%] vs. 69 [12.0%]\" for weight reductions of \"10% or more\" at week 68, matching the claim exactly.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "50.5% of semaglutide-treated participants achieved a weight reduction of 15% or more at week 68, compared to 4.9% with placebo.",
+   "cited_quote": "and 15% or more (612 [50.5%] vs. 28 [4.9%]) at week 68 (P<0.001 for all three comparisons of odds).",
+   "source": "33567185",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"15% or more (612 [50.5%] vs. 28 [4.9%]) at week 68,\" confirming that 50.5% of semaglutide-treated participants and 4.9% of placebo participants achieved ≥15% weight reduction.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A meta-analysis confirmed that once-weekly subcutaneous semaglutide resulted in a mean difference of -11.49% in body weight change in patients with overweight or obesity without diabetes.",
+   "cited_quote": "semaglutide resulted in significant benefits, including change in body weight (%): mean difference (MD) of -11.49% (p < 0.0001)",
+   "source": "38923272",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"change in body weight (%): mean difference (MD) of -11.49% (p < 0.0001)\" in a meta-analysis of once-weekly semaglutide in patients with overweight or obesity without DM.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The meta-analysis also showed a mean difference of -11.74 kg in absolute body weight with semaglutide versus placebo in patients without diabetes.",
+   "cited_quote": "change in absolute body weight: MD of -11.74 kg (p < 0.0001)",
+   "source": "38923272",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"change in absolute body weight: MD of -11.74 kg (p < 0.0001)\" in patients with overweight or obesity without DM treated with once-weekly subcutaneous semaglutide versus placebo.",
+   "confidence": 1.0
+  }
+ ]
+}

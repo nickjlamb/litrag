@@ -1,0 +1,109 @@
+{
+ "system": "B",
+ "question_id": "q32",
+ "pmids": [
+  "24662192",
+  "23728174",
+  "29843254",
+  "28781108"
+ ],
+ "answer": "The available evidence from clinical trials suggests that exenatide has positive effects on both motor and non-motor symptoms in Parkinson's disease (PD), and these effects persist even after the drug is stopped. However, it remains uncertain whether exenatide truly slows disease progression (i.e., is neuroprotective/disease-modifying) or simply produces long-lasting symptomatic effects.\n\n1. In a single-blind randomised trial, exenatide-treated patients showed mean improvement on the MDS-UPDRS motor scale at 12 months compared to decline in controls, suggesting a potential disease-modifying effect.\n2. A follow-up assessment 12 months after cessation of exenatide found that motor and cognitive advantages persisted in the exenatide group compared to controls, providing encouragement for further study as a disease-modifying agent.\n3. A double-blind, placebo-controlled trial confirmed positive effects on off-medication motor scores that were sustained beyond the period of exposure, but acknowledged uncertainty about whether this reflects effects on underlying disease pathophysiology or long-lasting symptomatic effects.\n4. A post hoc analysis found improvements in mood/depression-related non-motor symptoms with exenatide, though these were not sustained after withdrawal.\n\nIn summary, while the data are encouraging, none of the studies conclusively establish that exenatide slows PD progression, and further larger trials are needed.",
+ "verdicts": [
+  {
+   "claim": "Exenatide-treated patients showed a mean improvement of 2.7 points on the MDS-UPDRS at 12 months, compared with a mean decline of 2.2 points in control patients.",
+   "cited_quote": "Exenatide-treated patients had a mean improvement at 12 months on the MDS-UPDRS of 2.7 points, compared with mean decline of 2.2 points in control patients (P = 0.037).",
+   "source": "23728174",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Exenatide-treated patients had a mean improvement at 12 months on the MDS-UPDRS of 2.7 points, compared with mean decline of 2.2 points in control patients (P = 0.037).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Motor and cognitive advantages persisted 12 months after cessation of exenatide, with the exenatide group showing a 5.6-point advantage on the MDS-UPDRS part 3 motor subscale compared to controls.",
+   "cited_quote": "Compared to the control group of patients, patients previously exposed to exenatide had an advantage of 5.6 points (95% CI, 2.2-9.0; p = 0.002) using blinded video rating of the MDS-UPDRS part 3 motor subscale.",
+   "source": "24662192",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states that \"12 months after cessation of exenatide,\" patients previously exposed to exenatide had \"an advantage of 5.6 points (95% CI, 2.2-9.0; p = 0.002) using blinded video rating of the MDS-UPDRS part 3 motor subscale,\" and also showed a difference on the Mattis Dementia Rating scale, confirming both motor and cognitive advantages persisted.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Despite these persistent advantages, the authors cautioned that the data should not yet be interpreted as evidence of neuroprotection, but provide encouragement for further study as a disease-modifying agent.",
+   "cited_quote": "While these data must still not be interpreted as evidence of neuroprotection, they nevertheless provide strong encouragement for the further study of this drug as a potential disease modifying agent in Parkinson's disease.",
+   "source": "24662192",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"While these data must still not be interpreted as evidence of neuroprotection, they nevertheless provide strong encouragement for the further study of this drug as a potential disease modifying agent in Parkinson's disease.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In a double-blind, placebo-controlled trial, exenatide had positive effects on off-medication motor scores that were sustained beyond the period of exposure.",
+   "cited_quote": "Exenatide had positive effects on practically defined off-medication motor scores in Parkinson's disease, which were sustained beyond the period of exposure.",
+   "source": "28781108",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Exenatide had positive effects on practically defined off-medication motor scores in Parkinson's disease, which were sustained beyond the period of exposure,\" and confirms the study design was \"randomised, double-blind, placebo-controlled.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "It remains uncertain whether exenatide affects the underlying disease pathophysiology or simply induces long-lasting symptomatic effects.",
+   "cited_quote": "Whether exenatide affects the underlying disease pathophysiology or simply induces long-lasting symptomatic effects is uncertain.",
+   "source": "28781108",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Whether exenatide affects the underlying disease pathophysiology or simply induces long-lasting symptomatic effects is uncertain.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The double-blind trial found an adjusted mean difference of -3.5 points on the MDS-UPDRS part 3 at 60 weeks in favour of exenatide over placebo.",
+   "cited_quote": "At 60 weeks, off-medication scores on part 3 of the MDS-UPDRS had improved by 1·0 points (95% CI -2·6 to 0·7) in the exenatide group and worsened by 2·1 points (-0·6 to 4·8) in the placebo group, an adjusted mean difference of -3·5 points (-6·7 to -0·3; p=0·0318).",
+   "source": "28781108",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"an adjusted mean difference of -3·5 points (-6·7 to -0·3; p=0·0318)\" on \"part 3 of the MDS-UPDRS\" \"At 60 weeks,\" in a \"randomised, double-blind, placebo-controlled trial,\" confirming the claim exactly.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Exenatide showed improvements in mood/depression-related non-motor symptoms, but these were not sustained 12 weeks after withdrawal.",
+   "cited_quote": "Compared to placebo, patients treated with exenatide-once weekly had greater improvements in individual domains assessing mood/depression across all observer-rated outcome measures after 48 weeks... though these improvements were not sustained 12 weeks after exenatide withdrawal.",
+   "source": "29843254",
+   "label": "hallucinated_quote",
+   "faithful": false,
+   "located": false,
+   "locate_score": 79.3,
+   "support": "not_found",
+   "rationale": "Cited quote not found in the retrieved source.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Exenatide is a GLP-1 receptor agonist that has shown neuroprotective/neurorestorative properties in preclinical models of neurodegeneration.",
+   "cited_quote": "Exenatide is a type 2 diabetes treatment that has been shown to have neuroprotective/neurorestorative properties in preclinical models of neurodegeneration.",
+   "source": "23728174",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage confirms that \"Exenatide is a type 2 diabetes treatment that has been shown to have neuroprotective/neurorestorative properties in preclinical models of neurodegeneration,\" but does not mention that it is a GLP-1 receptor agonist.",
+   "confidence": 0.85
+  }
+ ]
+}

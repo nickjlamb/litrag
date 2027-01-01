@@ -1,0 +1,97 @@
+{
+ "system": "B",
+ "question_id": "q20",
+ "pmids": [
+  "40543068",
+  "40169145",
+  "40892617",
+  "43138266"
+ ],
+ "answer": "Yes, semaglutide significantly improves walking distance in patients with symptomatic peripheral artery disease (PAD) and type 2 diabetes (T2D). Evidence from the STRIDE trial and related analyses consistently demonstrates improvements in both maximum walking distance (MWD) and pain-free walking distance (PFWD) across diverse patient subgroups, including by sex, BMI, HbA1c level, and diabetes duration.",
+ "verdicts": [
+  {
+   "claim": "In the STRIDE trial, semaglutide significantly increased maximum walking distance at 52 weeks compared to placebo.",
+   "cited_quote": "The estimated median ratio to baseline in maximum walking distance at week 52 was significantly greater in the semaglutide group than the placebo group (1·21 [IQR 0·95-1·55] vs 1·08 [0·86-1·36]; estimated treatment ratio 1·13 [95% CI 1·06-1·21]; p=0·0004).",
+   "source": "40169145",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The estimated median ratio to baseline in maximum walking distance at week 52 was significantly greater in the semaglutide group than the placebo group (1·21 [IQR 0·95-1·55] vs 1·08 [0·86-1·36]; estimated treatment ratio 1·13 [95% CI 1·06-1·21]; p=0·0004).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide improved MWD by approximately 39.9 meters at 52 weeks and pain-free walking distance by 29.8 meters.",
+   "cited_quote": "In STRIDE, semaglutide improved MWD by 39.9 m at 52 weeks (95% confidence interval, 13.9 to 66.0). It improved PFWD by 29.8 m (11.6 to 48.0).",
+   "source": "43138266",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"semaglutide improved MWD by 39.9 m at 52 weeks (95% confidence interval, 13.9 to 66.0). It improved PFWD by 29.8 m (11.6 to 48.0).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The benefits of semaglutide on MWD were consistent regardless of diabetes duration, BMI, or HbA1c level.",
+   "cited_quote": "Semaglutide significantly improved MWD regardless of diabetes duration (ETR of 1.15 vs. 1.13 for <10 vs. ≥10 years, P = 0.80), BMI (1.12 vs. 1.16 for <30 vs. ≥30 kg/m2, P = 0.58), HbA1c (1.13 for <7% and ≥7%, P = 0.99), or medication use.",
+   "source": "40543068",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide significantly improved MWD regardless of diabetes duration (ETR of 1.15 vs. 1.13 for <10 vs. ≥10 years, P = 0.80), BMI (1.12 vs. 1.16 for <30 vs. ≥30 kg/m2, P = 0.58), HbA1c (1.13 for <7% and ≥7%, P = 0.99), or medication use.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide's benefits extended to individuals without obesity and those with well-controlled HbA1c, suggesting effectiveness beyond weight or glycemic changes.",
+   "cited_quote": "Semaglutide improved walking function in people with PAD and type 2 diabetes, including individuals without obesity and those with well-controlled HbA1c. Benefits were consistent across BMI and HbA1c categories, supporting effectiveness beyond weight or glycemic changes.",
+   "source": "40543068",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide improved walking function in people with PAD and type 2 diabetes, including individuals without obesity and those with well-controlled HbA1c. Benefits were consistent across BMI and HbA1c categories, supporting effectiveness beyond weight or glycemic changes.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Improvement in walking distance with semaglutide was consistent across both sexes.",
+   "cited_quote": "At week 52, there was a consistent improvement in MWD across sexes, which favored semaglutide treatment (P-interaction value = 0.65).",
+   "source": "40892617",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"At week 52, there was a consistent improvement in MWD across sexes, which favored semaglutide treatment\" and the conclusions confirm \"semaglutide 1.0 mg exhibited consistent improvements in functional outcomes in people with early symptomatic PAD and T2D regardless of sex.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Improvement in pain-free walking distance was also consistent across sexes.",
+   "cited_quote": "Improvement in pain-free walking distance was consistent across sexes at week 52 in favor of semaglutide (P interaction = 0.80).",
+   "source": "40892617",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Improvement in pain-free walking distance was consistent across sexes at week 52 in favor of semaglutide (P interaction = 0.80).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The STRIDE trial concluded that semaglutide increased walking distance in patients with symptomatic PAD and T2D.",
+   "cited_quote": "Semaglutide increased walking distance in patients with symptomatic peripheral artery disease and type 2 diabetes.",
+   "source": "40169145",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the interpretation section: \"Semaglutide increased walking distance in patients with symptomatic peripheral artery disease and type 2 diabetes.\"",
+   "confidence": 1.0
+  }
+ ]
+}

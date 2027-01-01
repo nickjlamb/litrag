@@ -1,0 +1,37 @@
+{
+ "system": "C",
+ "question_id": "q12",
+ "pmids": [
+  "41419187",
+  "38599612",
+  "38016699",
+  "38740993"
+ ],
+ "answer": "Yes, semaglutide reduces major adverse cardiovascular events (MACE) in adults with overweight or obesity without diabetes. Evidence from both the SELECT cardiovascular outcomes trial and a systematic review and meta-analysis support this finding. In the SELECT trial, semaglutide demonstrated a 20% reduction in MACE among adults with preexisting cardiovascular disease who were overweight or obese without diabetes. A broader systematic review and meta-analysis also confirmed a 16% reduction in MACE with semaglutide use.",
+ "verdicts": [
+  {
+   "claim": "In the SELECT cardiovascular outcomes trial, semaglutide showed a 20% reduction in major adverse cardiovascular events in adults with preexisting cardiovascular disease, overweight or obesity, without diabetes.",
+   "cited_quote": "In the SELECT cardiovascular outcomes trial, semaglutide showed a 20% reduction in major adverse cardiovascular events in 17,604 adults with preexisting cardiovascular disease, overweight or obesity, without diabetes.",
+   "source": "38740993",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"semaglutide showed a 20% reduction in major adverse cardiovascular events in 17,604 adults with preexisting cardiovascular disease, overweight or obesity, without diabetes.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A systematic review and meta-analysis found that semaglutide reduced major adverse cardiovascular events by 16% (RR: 0.84, 95% CI: 0.77–0.92).",
+   "cited_quote": "Non-glycemic benefits included major adverse cardiovascular events reduction (16%, risk ratio [RR]: 0.84, 95% CI: 0.77-0.92)",
+   "source": "41419187",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"major adverse cardiovascular events reduction (16%, risk ratio [RR]: 0.84, 95% CI: 0.77-0.92)\" in the results of a systematic review and meta-analysis following PRISMA 2020 guidelines.",
+   "confidence": 1.0
+  }
+ ]
+}

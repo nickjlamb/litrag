@@ -1,0 +1,121 @@
+{
+ "system": "C",
+ "question_id": "q33",
+ "pmids": [
+  "41326666",
+  "30099030",
+  "34250817",
+  "35263425"
+ ],
+ "answer": "The evidence from the provided passages is mixed. Liraglutide has shown some cognitive and neuroprotective signals in various populations, but its results in Alzheimer's disease (AD) specifically are limited.\n\n1. **In mild to moderate AD (ELAD trial):** The primary outcome — change in cerebral glucose metabolic rate — showed no significant difference between liraglutide and placebo. However, one secondary cognitive outcome (ADAS-Exec, measuring executive function) did show a statistically significant improvement in liraglutide-treated patients. Other cognitive/functional measures (ADCS-ADL, CDR-SoB) showed no significant differences. Liraglutide was generally safe and well tolerated.\n\n2. **In individuals at risk for AD (cognitively normal, middle-aged with subjective cognitive complaints):** Liraglutide improved intrinsic connectivity within the default mode network (DMN) on fMRI, though no detectable cognitive differences were found after 12 weeks of treatment.\n\n3. **In type 2 diabetes patients:** Liraglutide improved cognitive function and brain activation (dorsolateral prefrontal cortex and orbitofrontal cortex), independently of its metabolic effects. A separate head-to-head study also showed liraglutide enhanced hippocampal activation and improved delayed memory, attention, and executive function, while comparator drugs (dapagliflozin, acarbose) did not.\n\nIn summary, liraglutide shows promising neuroprotective and cognitive benefits in diabetic populations and some neural benefits in at-risk individuals, but its efficacy in established Alzheimer's disease remains unproven, with only a modest secondary cognitive benefit observed in the phase 2b ELAD trial.",
+ "verdicts": [
+  {
+   "claim": "In the ELAD phase 2b trial, liraglutide did not significantly improve the primary outcome of cerebral glucose metabolism in mild to moderate Alzheimer's disease.",
+   "cited_quote": "The primary outcome showed no significant differences in cerebral glucose metabolism (difference = -0.17; 95% confidence interval: -0.39 to 0.06; P = 0.14) between the two groups.",
+   "source": "41326666",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The primary outcome showed no significant differences in cerebral glucose metabolism (difference = -0.17; 95% confidence interval: -0.39 to 0.06; P = 0.14) between the two groups.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Liraglutide-treated AD patients performed significantly better on the ADAS-Exec (executive domain) secondary outcome compared to placebo.",
+   "cited_quote": "The secondary outcome-score on the Alzheimer's Disease Assessment Scale-Executive domain (ADAS-Exec)-performed better in liraglutide-treated patients compared to placebo (0.15; 95% confidence interval: 0.03-0.28; unadjusted P = 0.01).",
+   "source": "41326666",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states: \"The secondary outcome-score on the Alzheimer's Disease Assessment Scale-Executive domain (ADAS-Exec)-performed better in liraglutide-treated patients compared to placebo (0.15; 95% confidence interval: 0.03-0.28; unadjusted P = 0.01),\" directly establishing that liraglutide-treated patients performed significantly better on the ADAS-Exec compared to placebo.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "No significant differences were found in activities of daily living or clinical dementia rating scores in the ELAD trial.",
+   "cited_quote": "No significant differences were observed in Alzheimer's Disease Cooperative Study-Activities of Daily Living (ADCS-ADL) (-0.58; 95% confidence interval: -3.13 to 1.97; unadjusted P = 0.65) or Clinical Dementia Rating-Sum of Boxes (CDR-SoB) (-0.06; 95% confidence interval: -0.57 to 0.44; unadjusted P = 0.81) scores.",
+   "source": "41326666",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"No significant differences were observed in Alzheimer's Disease Cooperative Study-Activities of Daily Living (ADCS-ADL) (-0.58; 95% confidence interval: -3.13 to 1.97; unadjusted P = 0.65) or Clinical Dementia Rating-Sum of Boxes (CDR-SoB) (-0.06; 95% confidence interval: -0.57 to 0.44; unadjusted P = 0.81) scores,\" which directly supports the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Liraglutide was generally safe and well tolerated in non-diabetic Alzheimer's disease patients.",
+   "cited_quote": "Liraglutide was generally safe and well tolerated in non-diabetic patients with Alzheimer's disease.",
+   "source": "41326666",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Liraglutide was generally safe and well tolerated in non-diabetic patients with Alzheimer's disease.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In cognitively normal middle-aged individuals at risk for AD, liraglutide significantly improved intrinsic connectivity within the default mode network compared to placebo.",
+   "cited_quote": "At time point 2, we observed significant improvement in intrinsic connectivity within the default mode network (DMN) in the active group relative to placebo.",
+   "source": "30099030",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"we observed significant improvement in intrinsic connectivity within the default mode network (DMN) in the active group relative to placebo\" in cognitively normal late middle-aged individuals with subjective cognitive complaints (half with family history of AD).",
+   "confidence": 0.95
+  },
+  {
+   "claim": "No detectable cognitive differences were found between liraglutide and placebo groups in at-risk individuals after 12 weeks of treatment.",
+   "cited_quote": "There were no detectable cognitive differences between study groups after this duration of treatment.",
+   "source": "30099030",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"There were no detectable cognitive differences between study groups after this duration of treatment,\" referring to the 12-week liraglutide vs. placebo comparison in cognitively normal late middle-aged individuals with subjective cognitive complaints at risk for AD.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In type 2 diabetes patients, liraglutide improved cognitive function independently of its hypoglycemic and weight-loss effects.",
+   "cited_quote": "We concluded that liraglutide improves cognitive decline in patients with type 2 diabetes mellitus. This beneficial effect is independent of its hypoglycemic effect and weight loss.",
+   "source": "34250817",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"liraglutide improves cognitive decline in patients with type 2 diabetes mellitus. This beneficial effect is independent of its hypoglycemic effect and weight loss,\" and further confirms \"no correlation was observed between the changes in cognitive function and changes of body mass index, blood pressure, and glycemic levels.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Liraglutide significantly increased activation of the dorsolateral prefrontal cortex and orbitofrontal cortex in type 2 diabetes patients.",
+   "cited_quote": "Compared with the control group, liraglutide significantly increased activation of the dorsolateral prefrontal cortex and orbitofrontal cortex brain regions (P=0.0038).",
+   "source": "34250817",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"liraglutide significantly increased activation of the dorsolateral prefrontal cortex and orbitofrontal cortex brain regions (P=0.0038)\" in patients with type 2 diabetes mellitus.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In a head-to-head comparison, liraglutide enhanced impaired hippocampal activation and improved delayed memory, attention, and executive function in type 2 diabetes patients, while dapagliflozin and acarbose did not.",
+   "cited_quote": "The 16-week treatment with liraglutide significantly enhanced the impaired odor-induced left hippocampal activation with Gaussian random field correction and improved cognitive subdomains of delayed memory, attention, and executive function (all P < 0.05), whereas dapagliflozin or acarbose did not.",
+   "source": "35263425",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"liraglutide significantly enhanced the impaired odor-induced left hippocampal activation...and improved cognitive subdomains of delayed memory, attention, and executive function (all P < 0.05), whereas dapagliflozin or acarbose did not,\" and the conclusions confirm \"liraglutide enhanced impaired brain activation and restored impaired cognitive domains in patients with type 2 diabetes, whereas dapagliflozin and acarbose did not.\"",
+   "confidence": 0.99
+  }
+ ]
+}

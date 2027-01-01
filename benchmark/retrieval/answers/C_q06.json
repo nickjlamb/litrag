@@ -1,0 +1,109 @@
+{
+ "system": "C",
+ "question_id": "q06",
+ "pmids": [
+  "36216945",
+  "36322838",
+  "34981419",
+  "38599612"
+ ],
+ "answer": "Based on the STEP TEENS trial (PMID: 36322838), once-weekly subcutaneous semaglutide 2.4 mg demonstrated significant efficacy for weight management in adolescents with obesity. Key findings include:\n\n1. **BMI Reduction**: Semaglutide produced a mean BMI change of -16.1% from baseline to week 68, compared to +0.6% with placebo, an estimated difference of -16.7 percentage points.\n\n2. **Clinically Meaningful Weight Loss**: 73% of adolescents in the semaglutide group achieved weight loss of 5% or more at week 68, compared to only 18% in the placebo group.\n\n3. **Cardiometabolic Benefits**: Semaglutide also led to improvements in cardiometabolic risk factors, including reductions in waist circumference and improvements in glycated hemoglobin, lipids, and alanine aminotransferase levels.\n\n4. **Safety**: Gastrointestinal adverse events were more common with semaglutide (62%) than placebo (42%), and cholelithiasis was reported in 4% of the semaglutide group versus none in the placebo group.\n\nOverall, once-weekly semaglutide plus lifestyle intervention resulted in substantially greater BMI reduction than lifestyle intervention alone in adolescents with obesity.",
+ "verdicts": [
+  {
+   "claim": "Semaglutide 2.4 mg once-weekly is used to treat obesity in adults, but its assessment in adolescents had been lacking prior to the STEP TEENS trial.",
+   "cited_quote": "A once-weekly, 2.4-mg dose of subcutaneous semaglutide, a glucagon-like peptide-1 receptor agonist, is used to treat obesity in adults, but assessment of the drug in adolescents has been lacking.",
+   "source": "36322838",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A once-weekly, 2.4-mg dose of subcutaneous semaglutide, a glucagon-like peptide-1 receptor agonist, is used to treat obesity in adults, but assessment of the drug in adolescents has been lacking.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The trial enrolled adolescents aged 12 to under 18 years with obesity (BMI ≥95th percentile) or overweight (BMI ≥85th percentile) with at least one weight-related coexisting condition.",
+   "cited_quote": "we enrolled adolescents (12 to <18 years of age) with obesity (a body-mass index [BMI] in the 95th percentile or higher) or with overweight (a BMI in the 85th percentile or higher) and at least one weight-related coexisting condition.",
+   "source": "36322838",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"we enrolled adolescents (12 to <18 years of age) with obesity (a body-mass index [BMI] in the 95th percentile or higher) or with overweight (a BMI in the 85th percentile or higher) and at least one weight-related coexisting condition.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The mean change in BMI from baseline to week 68 was -16.1% with semaglutide compared to +0.6% with placebo, an estimated difference of -16.7 percentage points.",
+   "cited_quote": "The mean change in BMI from baseline to week 68 was -16.1% with semaglutide and 0.6% with placebo (estimated difference, -16.7 percentage points; 95% confidence interval [CI], -20.3 to -13.2; P<0.001).",
+   "source": "36322838",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean change in BMI from baseline to week 68 was -16.1% with semaglutide and 0.6% with placebo (estimated difference, -16.7 percentage points; 95% confidence interval [CI], -20.3 to -13.2; P<0.001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "73% of participants in the semaglutide group achieved weight loss of 5% or more at week 68, compared to 18% in the placebo group.",
+   "cited_quote": "At week 68, a total of 95 of 131 participants (73%) in the semaglutide group had weight loss of 5% or more, as compared with 11 of 62 participants (18%) in the placebo group (estimated odds ratio, 14.0; 95% CI, 6.3 to 31.0; P<0.001).",
+   "source": "36322838",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"a total of 95 of 131 participants (73%) in the semaglutide group had weight loss of 5% or more, as compared with 11 of 62 participants (18%) in the placebo group.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Semaglutide led to greater reductions in body weight and improvements in cardiometabolic risk factors including waist circumference, glycated hemoglobin, lipids, and alanine aminotransferase compared to placebo.",
+   "cited_quote": "Reductions in body weight and improvement with respect to cardiometabolic risk factors (waist circumference and levels of glycated hemoglobin, lipids [except high-density lipoprotein cholesterol], and alanine aminotransferase) were greater with semaglutide than with placebo.",
+   "source": "36322838",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage states \"Reductions in body weight and improvement with respect to cardiometabolic risk factors (waist circumference and levels of glycated hemoglobin, lipids [except high-density lipoprotein cholesterol], and alanine aminotransferase) were greater with semaglutide than with placebo,\" which supports the claim but with the important caveat that the lipid improvement excluded HDL cholesterol, which the claim omits.",
+   "confidence": 0.85
+  },
+  {
+   "claim": "Gastrointestinal adverse events were more common with semaglutide (62%) than with placebo (42%) in adolescents.",
+   "cited_quote": "The incidence of gastrointestinal adverse events was greater with semaglutide than with placebo (62% vs. 42%).",
+   "source": "36322838",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The incidence of gastrointestinal adverse events was greater with semaglutide than with placebo (62% vs. 42%).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Cholelithiasis was reported in 4% of participants in the semaglutide group and in none of the placebo group.",
+   "cited_quote": "Five participants (4%) in the semaglutide group and no participants in the placebo group had cholelithiasis.",
+   "source": "36322838",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Five participants (4%) in the semaglutide group and no participants in the placebo group had cholelithiasis.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The overall conclusion was that once-weekly semaglutide plus lifestyle intervention resulted in a greater reduction in BMI than lifestyle intervention alone in adolescents with obesity.",
+   "cited_quote": "Among adolescents with obesity, once-weekly treatment with a 2.4-mg dose of semaglutide plus lifestyle intervention resulted in a greater reduction in BMI than lifestyle intervention alone.",
+   "source": "36322838",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusions section states directly: \"Among adolescents with obesity, once-weekly treatment with a 2.4-mg dose of semaglutide plus lifestyle intervention resulted in a greater reduction in BMI than lifestyle intervention alone.\"",
+   "confidence": 1.0
+  }
+ ]
+}

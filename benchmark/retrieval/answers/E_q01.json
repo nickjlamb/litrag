@@ -1,0 +1,97 @@
+{
+ "system": "E",
+ "question_id": "q01",
+ "pmids": [
+  "33667417",
+  "33567185",
+  "33625476",
+  "38679221"
+ ],
+ "answer": "Once-weekly subcutaneous semaglutide 2.4 mg achieves substantial weight loss at 68 weeks in adults with overweight or obesity without diabetes. In the STEP 1 trial, participants experienced a mean body weight change of -14.9% compared with -2.4% with placebo (an estimated treatment difference of -12.4 percentage points), corresponding to an absolute weight loss of -15.3 kg versus -2.6 kg with placebo. In the STEP 3 trial, which combined semaglutide with intensive behavioral therapy and an initial low-calorie diet, the estimated mean body weight change was -16.0% for semaglutide versus -5.7% for placebo. A meta-analysis of randomized controlled trials confirmed these findings, showing a weighted mean difference of -12.1% in relative body weight and -12.3 kg in absolute body weight compared with placebo. Notably, 33.4% of participants on semaglutide achieved ≥20% weight loss compared with only 2.2% on placebo.",
+ "verdicts": [
+  {
+   "claim": "In the STEP 1 trial, the mean change in body weight from baseline to week 68 was -14.9% in the semaglutide group compared with -2.4% with placebo, for an estimated treatment difference of -12.4 percentage points.",
+   "cited_quote": "The mean change in body weight from baseline to week 68 was -14.9% in the semaglutide group as compared with -2.4% with placebo, for an estimated treatment difference of -12.4 percentage points (95% confidence interval [CI], -13.4 to -11.5; P<0.001).",
+   "source": "33567185",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean change in body weight from baseline to week 68 was -14.9% in the semaglutide group as compared with -2.4% with placebo, for an estimated treatment difference of -12.4 percentage points.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP 1 trial, the absolute change in body weight from baseline to week 68 was -15.3 kg in the semaglutide group compared with -2.6 kg in the placebo group.",
+   "cited_quote": "The change in body weight from baseline to week 68 was -15.3 kg in the semaglutide group as compared with -2.6 kg in the placebo group (estimated treatment difference, -12.7 kg; 95% CI, -13.7 to -11.7).",
+   "source": "33567185",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The change in body weight from baseline to week 68 was -15.3 kg in the semaglutide group as compared with -2.6 kg in the placebo group.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP 1 trial, 86.4% of semaglutide participants achieved weight reductions of 5% or more, 69.1% achieved 10% or more, and 50.5% achieved 15% or more at week 68.",
+   "cited_quote": "More participants in the semaglutide group than in the placebo group achieved weight reductions of 5% or more (1047 participants [86.4%] vs. 182 [31.5%]), 10% or more (838 [69.1%] vs. 69 [12.0%]), and 15% or more (612 [50.5%] vs. 28 [4.9%]) at week 68.",
+   "source": "33567185",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 99.6,
+   "support": "supports",
+   "rationale": "The passage directly states: \"More participants in the semaglutide group than in the placebo group achieved weight reductions of 5% or more (1047 participants [86.4%] vs. 182 [31.5%]), 10% or more (838 [69.1%] vs. 69 [12.0%]), and 15% or more (612 [50.5%] vs. 28 [4.9%]) at week 68.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP 3 trial, the estimated mean body weight change from baseline was -16.0% for semaglutide versus -5.7% for placebo at week 68.",
+   "cited_quote": "At week 68, the estimated mean body weight change from baseline was -16.0% for semaglutide vs -5.7% for placebo (difference, -10.3 percentage points [95% CI, -12.0 to -8.6]; P < .001).",
+   "source": "33625476",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"At week 68, the estimated mean body weight change from baseline was -16.0% for semaglutide vs -5.7% for placebo.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP 3 trial, 86.6% of semaglutide participants lost at least 5% of baseline body weight, and 55.8% achieved at least 15% weight loss.",
+   "cited_quote": "More participants treated with semaglutide vs placebo lost at least 5% of baseline body weight (86.6% vs 47.6%, respectively; P < .001). A higher proportion of participants in the semaglutide vs placebo group achieved weight losses of at least 10% or 15% (75.3% vs 27.0% and 55.8% vs 13.2%, respectively; P < .001).",
+   "source": "33625476",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"More participants treated with semaglutide vs placebo lost at least 5% of baseline body weight (86.6% vs 47.6%...)\" and \"A higher proportion of participants in the semaglutide vs placebo group achieved weight losses of at least 10% or 15% (75.3% vs 27.0% and 55.8% vs 13.2%, respectively)\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A meta-analysis of randomized controlled trials found that semaglutide was associated with a weighted mean difference of -12.1% in relative body weight and -12.3 kg in absolute body weight compared with placebo.",
+   "cited_quote": "Compared with placebo, the use of semaglutide was associated with substantial decreases in long-term relative (WMD -12.1%, 95% CI -13.5 to -10.7) and absolute body weight (WMD -12.3 kg, 95% CI -13.6 to -11.0).",
+   "source": "38679221",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the use of semaglutide was associated with substantial decreases in long-term relative (WMD -12.1%, 95% CI -13.5 to -10.7) and absolute body weight (WMD -12.3 kg, 95% CI -13.6 to -11.0)\" in a meta-analysis of randomized controlled trials using random-effects models.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the meta-analysis, 33.4% of participants randomized to semaglutide achieved ≥20% weight loss compared with 2.2% with placebo.",
+   "cited_quote": "At the longest follow-up, 33.4% of participants randomized to semaglutide achieved ≥20% weight loss compared with 2.2% with placebo (RR 15.08, 95% CI 9.31 to 24.43).",
+   "source": "38679221",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"33.4% of participants randomized to semaglutide achieved ≥20% weight loss compared with 2.2% with placebo (RR 15.08, 95% CI 9.31 to 24.43).\"",
+   "confidence": 1.0
+  }
+ ]
+}

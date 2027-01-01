@@ -1,0 +1,97 @@
+{
+ "system": "E",
+ "question_id": "q19",
+ "pmids": [
+  "26378978",
+  "29777264",
+  "38777127",
+  "28025462"
+ ],
+ "answer": "Yes, empagliflozin significantly reduces both all-cause mortality and cardiovascular mortality in adults with type 2 diabetes and established cardiovascular disease. Evidence from the EMPA-REG OUTCOME trial and its subanalyses consistently demonstrates these benefits across different patient populations, including Asian patients and those with a history of coronary artery bypass graft (CABG) surgery.",
+ "verdicts": [
+  {
+   "claim": "In the overall EMPA-REG OUTCOME trial, empagliflozin reduced death from cardiovascular causes by 38% relative risk reduction compared to placebo.",
+   "cited_quote": "in the empagliflozin group there were significantly lower rates of death from cardiovascular causes (3.7%, vs. 5.9% in the placebo group; 38% relative risk reduction)",
+   "source": "26378978",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"in the empagliflozin group there were significantly lower rates of death from cardiovascular causes (3.7%, vs. 5.9% in the placebo group; 38% relative risk reduction).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Empagliflozin also reduced death from any cause by 32% relative risk reduction compared to placebo in the overall trial population.",
+   "cited_quote": "death from any cause (5.7% and 8.3%, respectively; 32% relative risk reduction)",
+   "source": "26378978",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"death from any cause (5.7% and 8.3%, respectively; 32% relative risk reduction)\" in the empagliflozin group compared to placebo, confirming the claim exactly.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The primary composite cardiovascular outcome (CV death, nonfatal MI, or nonfatal stroke) occurred significantly less often in the empagliflozin group than in the placebo group (10.5% vs. 12.1%), with a hazard ratio of 0.86.",
+   "cited_quote": "The primary outcome occurred in 490 of 4687 patients (10.5%) in the pooled empagliflozin group and in 282 of 2333 patients (12.1%) in the placebo group (hazard ratio in the empagliflozin group, 0.86; 95.02% confidence interval, 0.74 to 0.99; P=0.04 for superiority)",
+   "source": "26378978",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The primary outcome occurred in 490 of 4687 patients (10.5%) in the pooled empagliflozin group and in 282 of 2333 patients (12.1%) in the placebo group (hazard ratio in the empagliflozin group, 0.86; 95.02% confidence interval, 0.74 to 0.99; P=0.04 for superiority),\" confirming all elements of the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the subgroup of patients with a history of CABG surgery, empagliflozin was associated with a 48% reduction in cardiovascular mortality (HR 0.52) and a 43% reduction in all-cause mortality (HR 0.57) compared to placebo.",
+   "cited_quote": "In participants with a history of CABG surgery, HRs (95% CI) with empagliflozin vs placebo were 0.52 (0.32, 0.84) for cardiovascular mortality, 0.57 (0.39, 0.83) for all-cause mortality",
+   "source": "29777264",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states: \"In participants with a history of CABG surgery, HRs (95% CI) with empagliflozin vs placebo were 0.52 (0.32, 0.84) for cardiovascular mortality, 0.57 (0.39, 0.83) for all-cause mortality,\" which directly corresponds to a 48% reduction (1 - 0.52) in cardiovascular mortality and a 43% reduction (1 - 0.57) in all-cause mortality.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The mortality benefits of empagliflozin were consistent between patients with and without a history of CABG surgery.",
+   "cited_quote": "Results were consistent between participants with and without a history of CABG surgery (p > 0.05 for treatment by subgroup interactions)",
+   "source": "29777264",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"Results were consistent between participants with and without a history of CABG surgery (p > 0.05 for treatment by subgroup interactions),\" directly establishing that the benefits, including mortality, were consistent across both subgroups.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In Asian patients with type 2 diabetes and established cardiovascular disease, the effects of empagliflozin on all-cause mortality and heart failure outcomes were consistent with the overall trial population.",
+   "cited_quote": "The effects of empagliflozin on the components of MACE, all-cause mortality, and heart failure outcomes in Asian patients were consistent with the overall population (P-values for interaction by race >0.05)",
+   "source": "28025462",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The effects of empagliflozin on the components of MACE, all-cause mortality, and heart failure outcomes in Asian patients were consistent with the overall population (P-values for interaction by race >0.05).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Empagliflozin reduced the composite of total events leading to or prolonging hospitalization for any cause and all-cause mortality by 24% versus placebo.",
+   "cited_quote": "empagliflozin reduced the composite of total events leading to/prolonging hospitalisation for any cause and all-cause mortality by 24 % versus placebo in patients with T2DM and ASCVD",
+   "source": "38777127",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"empagliflozin reduced the composite of total events leading to/prolonging hospitalisation for any cause and all-cause mortality by 24 % versus placebo,\" which exactly matches the claim.",
+   "confidence": 1.0
+  }
+ ]
+}

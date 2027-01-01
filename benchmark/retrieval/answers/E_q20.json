@@ -1,0 +1,97 @@
+{
+ "system": "E",
+ "question_id": "q20",
+ "pmids": [
+  "40169145",
+  "40543068",
+  "40892617",
+  "41508745"
+ ],
+ "answer": "Yes, semaglutide significantly improves walking distance in patients with symptomatic peripheral artery disease (PAD) and type 2 diabetes (T2D). Evidence from the STRIDE trial and a meta-analysis consistently supports this finding:\n\n1. **Primary trial results (STRIDE):** The phase 3b STRIDE trial showed that subcutaneous semaglutide 1.0 mg once weekly for 52 weeks significantly increased maximum walking distance compared to placebo, with an estimated treatment ratio of 1.13 (95% CI 1.06–1.21; p=0.0004).\n\n2. **Consistency across diabetes-related subgroups:** A subgroup analysis of STRIDE confirmed that semaglutide improved walking distance regardless of diabetes duration, BMI, HbA1c level, or medication use, suggesting the benefit extends beyond weight or glycemic changes alone.\n\n3. **Consistency across sexes:** A post hoc sex-based analysis of STRIDE found consistent improvements in maximum walking distance and pain-free walking distance in both females and males treated with semaglutide.\n\n4. **Meta-analytic confirmation:** A systematic review and meta-analysis of RCTs further confirmed that GLP-1RAs (including semaglutide) significantly improve walking distance in people with T2D and PAD.",
+ "verdicts": [
+  {
+   "claim": "Semaglutide significantly increased maximum walking distance compared to placebo in the STRIDE trial, with an estimated treatment ratio of 1.13 (95% CI 1.06–1.21; p=0.0004).",
+   "cited_quote": "The estimated median ratio to baseline in maximum walking distance at week 52 was significantly greater in the semaglutide group than the placebo group (1·21 [IQR 0·95-1·55] vs 1·08 [0·86-1·36]; estimated treatment ratio 1·13 [95% CI 1·06-1·21]; p=0·0004).",
+   "source": "40169145",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The estimated median ratio to baseline in maximum walking distance at week 52 was significantly greater in the semaglutide group than the placebo group (1·21 [IQR 0·95-1·55] vs 1·08 [0·86-1·36]; estimated treatment ratio 1·13 [95% CI 1·06-1·21]; p=0·0004).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Semaglutide increased walking distance in patients with symptomatic peripheral artery disease and type 2 diabetes.",
+   "cited_quote": "Semaglutide increased walking distance in patients with symptomatic peripheral artery disease and type 2 diabetes.",
+   "source": "40169145",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the INTERPRETATION section: \"Semaglutide increased walking distance in patients with symptomatic peripheral artery disease and type 2 diabetes.\" This is further supported by the findings showing a statistically significant treatment ratio of 1.13 (95% CI 1.06-1.21; p=0.0004) in maximum walking distance.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Semaglutide improved maximum walking distance regardless of diabetes duration, BMI, HbA1c, or medication use.",
+   "cited_quote": "Semaglutide significantly improved MWD regardless of diabetes duration (ETR of 1.15 vs. 1.13 for <10 vs. ≥10 years, P = 0.80), BMI (1.12 vs. 1.16 for <30 vs. ≥30 kg/m2, P = 0.58), HbA1c (1.13 for <7% and ≥7%, P = 0.99), or medication use.",
+   "source": "40543068",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide significantly improved MWD regardless of diabetes duration (ETR of 1.15 vs. 1.13 for <10 vs. ≥10 years, P = 0.80), BMI (1.12 vs. 1.16 for <30 vs. ≥30 kg/m2, P = 0.58), HbA1c (1.13 for <7% and ≥7%, P = 0.99), or medication use.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The benefits of semaglutide on walking function were consistent across BMI and HbA1c categories, supporting effectiveness beyond weight or glycemic changes.",
+   "cited_quote": "Benefits were consistent across BMI and HbA1c categories, supporting effectiveness beyond weight or glycemic changes.",
+   "source": "40543068",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Benefits were consistent across BMI and HbA1c categories, supporting effectiveness beyond weight or glycemic changes,\" which is verbatim identical to the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In a sex-based post hoc analysis of STRIDE, semaglutide showed consistent improvements in maximum walking distance in both females and males.",
+   "cited_quote": "At week 52, there was a consistent improvement in MWD across sexes, which favored semaglutide treatment (P-interaction value = 0.65).",
+   "source": "40892617",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"At week 52, there was a consistent improvement in MWD across sexes, which favored semaglutide treatment (P-interaction value = 0.65)\" and the conclusions confirm \"semaglutide 1.0 mg exhibited consistent improvements in functional outcomes in people with early symptomatic PAD and T2D regardless of sex.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Improvement in pain-free walking distance with semaglutide was also consistent across sexes.",
+   "cited_quote": "Improvement in pain-free walking distance was consistent across sexes at week 52 in favor of semaglutide (P interaction = 0.80).",
+   "source": "40892617",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Improvement in pain-free walking distance was consistent across sexes at week 52 in favor of semaglutide (P interaction = 0.80).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A meta-analysis of two RCTs demonstrated a significant improvement in walking distance with liraglutide or semaglutide (HR = 1.10, 95% CI 1.05–1.15, p < 0.001).",
+   "cited_quote": "The meta-analysis of two RCTs with 847 participants demonstrated a significant improvement in walking distance with liraglutide or semaglutide (HR = 1.10, 95% CI 1.05-1.15, p < 0.001), with no heterogeneity (I2 = 0.0%) and moderate certainty of evidence.",
+   "source": "41508745",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The meta-analysis of two RCTs with 847 participants demonstrated a significant improvement in walking distance with liraglutide or semaglutide (HR = 1.10, 95% CI 1.05-1.15, p < 0.001),\" which exactly matches the claim.",
+   "confidence": 1.0
+  }
+ ]
+}

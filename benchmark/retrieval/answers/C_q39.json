@@ -1,0 +1,97 @@
+{
+ "system": "C",
+ "question_id": "q39",
+ "pmids": [
+  "34922383",
+  "32333876",
+  "29397376",
+  "40854315"
+ ],
+ "answer": "Across multiple studies, semaglutide consistently lowers HbA1c more than dulaglutide in patients with type 2 diabetes.\n\n1. **SUSTAIN 7 (subcutaneous semaglutide vs. dulaglutide, head-to-head):** Semaglutide 0.5 mg reduced HbA1c by 1.5 percentage points vs. 1.1 percentage points with dulaglutide 0.75 mg (ETD −0.40%), and semaglutide 1.0 mg reduced HbA1c by 1.8 percentage points vs. 1.4 percentage points with dulaglutide 1.5 mg (ETD −0.41%), both statistically significant.\n\n2. **Indirect Treatment Comparison (semaglutide 2.0 mg vs. dulaglutide 3.0 mg and 4.5 mg):** Semaglutide 2.0 mg significantly reduced HbA1c vs. both dulaglutide doses, with ETDs of −0.44% vs. dulaglutide 3.0 mg and −0.28% vs. dulaglutide 4.5 mg.\n\n3. **PIONEER 10 (oral semaglutide vs. subcutaneous dulaglutide in Japanese patients):** Oral semaglutide 14 mg significantly reduced HbA1c more than dulaglutide 0.75 mg (ETD −0.3%, p=0.0170).\n\nIn summary, semaglutide (at various doses and formulations) demonstrates greater HbA1c reductions compared to dulaglutide.",
+ "verdicts": [
+  {
+   "claim": "In the SUSTAIN 7 trial, semaglutide 0.5 mg reduced HbA1c by 1.5 percentage points versus 1.1 percentage points with dulaglutide 0.75 mg, with a statistically significant estimated treatment difference of −0.40 percentage points.",
+   "cited_quote": "mean percentage HbA1c was reduced by 1·5 (SE 0·06) percentage points with semaglutide 0·5 mg versus 1·1 (0·05) percentage points with dulaglutide 0·75 mg (estimated treatment difference [ETD] -0·40 percentage points [95% CI -0·55 to -0·25]; p<0·0001)",
+   "source": "29397376",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"mean percentage HbA1c was reduced by 1·5 (SE 0·06) percentage points with semaglutide 0·5 mg versus 1·1 (0·05) percentage points with dulaglutide 0·75 mg (estimated treatment difference [ETD] -0·40 percentage points [95% CI -0·55 to -0·25]; p<0·0001)\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the SUSTAIN 7 trial, semaglutide 1.0 mg reduced HbA1c by 1.8 percentage points versus 1.4 percentage points with dulaglutide 1.5 mg, with a statistically significant estimated treatment difference of −0.41 percentage points.",
+   "cited_quote": "by 1·8 (0·06) percentage points with semaglutide 1·0 mg versus 1·4 (0·06) percentage points with dulaglutide 1·5 mg (ETD -0·41 percentage points [-0·57 to -0·25]; p<0·0001)",
+   "source": "29397376",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"mean percentage HbA1c was...reduced by 1·8 (0·06) percentage points with semaglutide 1·0 mg versus 1·4 (0·06) percentage points with dulaglutide 1·5 mg (ETD -0·41 percentage points [-0·57 to -0·25]; p<0·0001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The SUSTAIN 7 trial concluded that at both low and high doses, semaglutide was superior to dulaglutide in improving glycaemic control.",
+   "cited_quote": "At low and high doses, semaglutide was superior to dulaglutide in improving glycaemic control and reducing bodyweight",
+   "source": "29397376",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage's interpretation section directly states: \"At low and high doses, semaglutide was superior to dulaglutide in improving glycaemic control and reducing bodyweight,\" which directly establishes the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "An indirect treatment comparison showed that semaglutide 2.0 mg significantly reduced HbA1c versus dulaglutide 3.0 mg with an ETD of −0.44 percentage points.",
+   "cited_quote": "Semaglutide 2.0 mg significantly reduced HbA1c vs dulaglutide 3.0 mg and 4.5 mg, with estimated treatment differences (ETDs) of -0.44% points (95% credible interval [CrI], -0.68 to -0.19) and -0.28% points (95% CrI, -0.52 to -0.03), respectively.",
+   "source": "34922383",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide 2.0 mg significantly reduced HbA1c vs dulaglutide 3.0 mg and 4.5 mg, with estimated treatment differences (ETDs) of -0.44% points (95% credible interval [CrI], -0.68 to -0.19)\" for dulaglutide 3.0 mg, conducted via an indirect treatment comparison (ITC).",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The indirect treatment comparison concluded that semaglutide 2.0 mg demonstrated significantly greater reductions in HbA1c compared to both dulaglutide 3.0 mg and 4.5 mg.",
+   "cited_quote": "This ITC demonstrated significantly greater reductions from baseline in HbA1c and body weight with semaglutide 2.0 mg vs dulaglutide 3.0 mg and 4.5 mg.",
+   "source": "34922383",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"This ITC demonstrated significantly greater reductions from baseline in HbA1c and body weight with semaglutide 2.0 mg vs dulaglutide 3.0 mg and 4.5 mg,\" and further specifies ETDs of -0.44% points vs dulaglutide 3.0 mg and -0.28% points vs dulaglutide 4.5 mg, both with credible intervals excluding zero.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the PIONEER 10 trial in Japanese patients, oral semaglutide 14 mg significantly reduced HbA1c more than subcutaneous dulaglutide 0.75 mg, with an estimated treatment difference of −0.3% (p=0.0170).",
+   "cited_quote": "estimated treatment difference -0·3% [95% CI -0·6 to -0·1] for oral semaglutide 14 mg vs dulaglutide; p=0·0170",
+   "source": "32333876",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"estimated treatment difference -0·3% [95% CI -0·6 to -0·1] for oral semaglutide 14 mg vs dulaglutide; p=0·0170\" for HbA1c reduction, confirming the claim exactly.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The PIONEER 10 trial concluded that once-daily oral semaglutide 14 mg significantly reduced HbA1c versus weekly subcutaneous dulaglutide 0.75 mg by week 52.",
+   "cited_quote": "Once-daily oral semaglutide significantly reduced HbA1c (14 mg dose) and bodyweight (7 mg and 14 mg doses) versus weekly subcutaneous dulaglutide 0·75 mg by week 52.",
+   "source": "32333876",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states: \"Once-daily oral semaglutide significantly reduced HbA1c (14 mg dose) and bodyweight (7 mg and 14 mg doses) versus weekly subcutaneous dulaglutide 0·75 mg by week 52,\" and provides the supporting data: estimated treatment difference of -0·3% [95% CI -0·6 to -0·1] for oral semaglutide 14 mg vs dulaglutide; p=0·0170.",
+   "confidence": 0.99
+  }
+ ]
+}

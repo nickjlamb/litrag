@@ -1,0 +1,12 @@
+{
+ "system": "C",
+ "question_id": "q56",
+ "pmids": [
+  "42837024",
+  "21584276",
+  "31422062",
+  "21975753"
+ ],
+ "answer": "The provided passages do not contain any information about GLP-1 receptor agonists and asthma exacerbations. The passages focus on the effects of GLP-1 receptor agonists on obstructive sleep apnea, cardiovascular outcomes, mortality, kidney outcomes, and glycemic control in type 2 diabetes. Therefore, this question cannot be answered based on the available passages.",
+ "verdicts": []
+}

@@ -1,0 +1,121 @@
+{
+ "system": "B",
+ "question_id": "q35",
+ "pmids": [
+  "39937469",
+  "42070571",
+  "42522065",
+  "41066034"
+ ],
+ "answer": "Yes, evidence from multiple randomized clinical trials indicates that semaglutide reduces alcohol consumption in adults with alcohol use disorder (AUD), across different formulations (subcutaneous and oral), populations (treatment-seeking and non-treatment-seeking), and dosing regimens.\n\n1. **Subcutaneous semaglutide (once-weekly, low-dose) in non-treatment-seeking adults with AUD**: A phase 2 trial found that semaglutide reduced the amount of alcohol consumed in a laboratory self-administration task, reduced drinks per drinking day, reduced weekly alcohol craving, and predicted greater reductions in heavy drinking over time compared to placebo.\n\n2. **Subcutaneous semaglutide (once-weekly, 2.4 mg) in treatment-seeking patients with AUD and comorbid obesity**: A 26-week randomized trial found that semaglutide was associated with a significantly greater reduction in heavy drinking days compared to placebo, with substantial effects on multiple secondary alcohol-related outcomes.\n\n3. **Oral semaglutide in treatment-seeking adults with moderate-to-severe AUD**: A phase 2 trial found that oral semaglutide significantly reduced heavy drinking days, drinks per drinking day, naturalistic alcohol craving, and alcohol-related consequences, and led to greater reductions in risk drinking level compared to placebo.\n\nTaken together, these findings support semaglutide as a promising treatment for AUD, though larger trials are still needed.",
+ "verdicts": [
+  {
+   "claim": "Low-dose subcutaneous semaglutide reduced the amount of alcohol consumed during a posttreatment laboratory self-administration task, with medium to large effect sizes.",
+   "cited_quote": "Low-dose semaglutide reduced the amount of alcohol consumed during a posttreatment laboratory self-administration task, with evidence of medium to large effect sizes for grams of alcohol consumed (β, -0.48; 95% CI, -0.85 to -0.11; P = .01) and peak breath alcohol concentration (β, -0.46; 95% CI, -0.87 to -0.06; P = .03).",
+   "source": "39937469",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Low-dose semaglutide reduced the amount of alcohol consumed during a posttreatment laboratory self-administration task, with evidence of medium to large effect sizes for grams of alcohol consumed (β, -0.48; 95% CI, -0.85 to -0.11; P = .01) and peak breath alcohol concentration.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Subcutaneous semaglutide significantly reduced drinks per drinking day and weekly alcohol craving in non-treatment-seeking adults with AUD.",
+   "cited_quote": "Semaglutide treatment did not affect average drinks per calendar day or number of drinking days, but significantly reduced drinks per drinking day (β, -0.41; 95% CI, -0.73 to -0.09; P = .04) and weekly alcohol craving (β, -0.39; 95% CI, -0.73 to -0.06; P = .01), also predicting greater reductions in heavy drinking over time relative to placebo (β, 0.84; 95% CI, 0.71 to 0.99; P = .04).",
+   "source": "39937469",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states that \"Semaglutide treatment...significantly reduced drinks per drinking day (β, -0.41; 95% CI, -0.73 to -0.09; P = .04) and weekly alcohol craving (β, -0.39; 95% CI, -0.73 to -0.06; P = .01)\" in a trial of \"non-treatment-seeking participants with AUD.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The phase 2 subcutaneous semaglutide trial provides initial prospective evidence that low-dose semaglutide can reduce craving and some drinking outcomes, justifying larger clinical trials.",
+   "cited_quote": "These findings provide initial prospective evidence that low-dose semaglutide can reduce craving and some drinking outcomes, justifying larger clinical trials to evaluate GLP-1RAs for alcohol use disorder.",
+   "source": "39937469",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"These findings provide initial prospective evidence that low-dose semaglutide can reduce craving and some drinking outcomes, justifying larger clinical trials to evaluate GLP-1RAs for alcohol use disorder.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In treatment-seeking patients with AUD and comorbid obesity, once-weekly subcutaneous semaglutide (2.4 mg) significantly reduced heavy drinking days compared to placebo.",
+   "cited_quote": "Semaglutide was associated with a reduction in heavy drinking days (-41·1 percentage points from baseline, 95% CI -48·7 to -33·5) compared with placebo (-26·4, -34·1 to -18·6; estimated treatment difference -13·7 percentage points, -22·0 to -5·4; p=0·0015), and had substantial effects on multiple secondary alcohol-related and somatic outcomes.",
+   "source": "42070571",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide was associated with a reduction in heavy drinking days (-41·1 percentage points from baseline) compared with placebo (-26·4; estimated treatment difference -13·7 percentage points, -22·0 to -5·4; p=0·0015)\" in a trial of \"treatment-seeking participants with moderate to severe alcohol use disorder and comorbid obesity\" receiving \"once-weekly semaglutide (2·4 mg subcutaneously).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The 26-week semaglutide trial supports GLP-1 receptor agonists as a potential novel treatment target for alcohol use disorder.",
+   "cited_quote": "Semaglutide showed robust therapeutic effects in treatment-seeking participants with obesity and alcohol use disorder and this trial supports previous preclinical and clinical findings suggesting GLP-1 receptor agonists as a potential novel treatment target for alcohol use disorder.",
+   "source": "42070571",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states in the interpretation: \"this trial supports previous preclinical and clinical findings suggesting GLP-1 receptor agonists as a potential novel treatment target for alcohol use disorder.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Oral semaglutide significantly reduced heavy drinking days in treatment-seeking adults with moderate-to-severe AUD.",
+   "cited_quote": "Semaglutide did not significantly reduce laboratory-assessed craving or drinks per day compared with placebo, but significantly reduced heavy drinking days (b=-0.580, 95% CI=-1.012, -0.148).",
+   "source": "42522065",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Semaglutide...significantly reduced heavy drinking days (b=-0.580, 95% CI=-1.012, -0.148)\" in a trial of \"treatment-seeking adults with alcohol use disorder (AUD)\" with \"moderate to severe AUD.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Oral semaglutide also significantly reduced drinks per drinking day, naturalistic alcohol craving, and alcohol-related consequences.",
+   "cited_quote": "Semaglutide also significantly reduced drinks per drinking day (b=-1.177, 95% CI=-2.307, -0.047), naturalistic alcohol craving (b=-2.195, 95% CI=-4.174, -0.216), and cannabis use days (b=-1.434, 95% CI=-2.568, -0.301). Semaglutide reduced alcohol-related consequences at a significantly greater rate than placebo (b=-4.618, 95% CI=-8.651, -0.585).",
+   "source": "42522065",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide also significantly reduced drinks per drinking day (b=-1.177, 95% CI=-2.307, -0.047), naturalistic alcohol craving (b=-2.195, 95% CI=-4.174, -0.216)\" and \"Semaglutide reduced alcohol-related consequences at a significantly greater rate than placebo (b=-4.618, 95% CI=-8.651, -0.585).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Significantly more participants receiving oral semaglutide reduced their risk drinking level by one or more levels compared to placebo.",
+   "cited_quote": "Significantly more participants in the semaglutide group than the placebo group reduced their risk drinking level by one or more levels (Wald χ2=4.01).",
+   "source": "42522065",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Significantly more participants in the semaglutide group than the placebo group reduced their risk drinking level by one or more levels (Wald χ2=4.01).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The oral semaglutide trial confirms previous results and supports continued development of semaglutide for AUD.",
+   "cited_quote": "These findings confirm previous results among non-treatment seekers with less severe AUD and suggest that continued development of semaglutide for AUD is warranted.",
+   "source": "42522065",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"These findings confirm previous results among non-treatment seekers with less severe AUD and suggest that continued development of semaglutide for AUD is warranted.\"",
+   "confidence": 1.0
+  }
+ ]
+}

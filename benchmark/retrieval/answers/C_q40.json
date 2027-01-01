@@ -1,0 +1,61 @@
+{
+ "system": "C",
+ "question_id": "q40",
+ "pmids": [
+  "38613667",
+  "40321113",
+  "31984598",
+  "41419618"
+ ],
+ "answer": "Yes, tirzepatide lowers HbA1c more than semaglutide 1 mg. Evidence from multiple studies supports this conclusion:\n\n1. A network meta-analysis found that all tirzepatide doses were superior to semaglutide 1.0 mg in reducing HbA1c, with tirzepatide 15 mg producing the greatest reduction (-21.61 mmol/mol [-1.96%]) compared to semaglutide 1.0 mg (-15.25 mmol/mol [-1.39%]) versus placebo.\n\n2. A post hoc analysis of the SURPASS-2 trial (which directly compared tirzepatide to semaglutide 1 mg) confirmed that tirzepatide increased the odds of achieving both standard (HbA1c <53 mmol/mol [7%]) and intensive (HbA1c <48 mmol/mol [6.5%]) HbA1c targets compared with semaglutide 1 mg.",
+ "verdicts": [
+  {
+   "claim": "In a network meta-analysis, tirzepatide 15 mg was the most efficacious treatment in reducing HbA1c (mean difference -21.61 mmol/mol [-1.96%]) compared to placebo, while semaglutide 1.0 mg reduced HbA1c by -15.25 mmol/mol [-1.39%] compared to placebo.",
+   "cited_quote": "tirzepatide 15 mg was the most efficacious treatment in reducing HbA1c (mean difference -21.61 mmol/mol [-1.96%]) followed by tirzepatide 10 mg (-20.19 mmol/mol [-1.84%]), semaglutide 2.0 mg (-17.74 mmol/mol [-1.59%]), tirzepatide 5 mg (-17.60 mmol/mol [-1.60%]), semaglutide 1.0 mg (-15.25 mmol/mol [-1.39%]) and semaglutide 0.5 mg (-12.00 mmol/mol [-1.09%])",
+   "source": "38613667",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"tirzepatide 15 mg was the most efficacious treatment in reducing HbA1c (mean difference -21.61 mmol/mol [-1.96%]) followed by tirzepatide 10 mg (-20.19 mmol/mol [-1.84%]), semaglutide 2.0 mg (-17.74 mmol/mol [-1.59%]), tirzepatide 5 mg (-17.60 mmol/mol [-1.60%]), semaglutide 1.0 mg (-15.25 mmol/mol [-1.39%])\" — both specific figures cited in the claim are confirmed.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In between-drug comparisons, all tirzepatide doses were superior to semaglutide 1.0 mg in reducing HbA1c.",
+   "cited_quote": "In between-drug comparisons, all tirzepatide doses were comparable with semaglutide 2.0 mg and superior to semaglutide 1.0 mg and 0.5 mg.",
+   "source": "38613667",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"In between-drug comparisons, all tirzepatide doses were comparable with semaglutide 2.0 mg and superior to semaglutide 1.0 mg and 0.5 mg,\" directly establishing that all tirzepatide doses were superior to semaglutide 1.0 mg in reducing HbA1c.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In the SURPASS-2 trial post hoc analysis, tirzepatide increased the odds of achieving the standard HbA1c target (<53 mmol/mol [7%]) compared with semaglutide 1 mg (OR 1.50 [95% CI 1.12, 2.00]).",
+   "cited_quote": "tirzepatide increased the odds of achieving standard and intensive targets for HbA1c (HbA1c <53 mmol/mol [7%], OR 1.50 [95% CI 1.12, 2.00]; HbA1c <48 mmol/mol [6.5%], OR 1.88 [95%CI 1.49, 2.36])",
+   "source": "41419618",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"tirzepatide increased the odds of achieving standard and intensive targets for HbA1c (HbA1c <53 mmol/mol [7%], OR 1.50 [95% CI 1.12, 2.00])\" in the context of comparing tirzepatide vs semaglutide in the SURPASS-2 post hoc analysis.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "All doses of tirzepatide increased the number of achieved standard and intensive HbA1c targets compared with semaglutide 1 mg in the SURPASS-2 trial.",
+   "cited_quote": "All doses of tirzepatide increased the number of achieved standard and intensive targets compared with semaglutide.",
+   "source": "41419618",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage states \"All doses of tirzepatide increased the number of achieved standard and intensive targets compared with semaglutide,\" but this refers to overall therapeutic targets (HbA1c, BP, LDL-cholesterol, weight loss combined), not specifically HbA1c targets alone. The HbA1c-specific data shows tirzepatide increased odds of achieving HbA1c targets, but the \"all doses\" statement is about aggregate targets, not exclusively HbA1c.",
+   "confidence": 0.72
+  }
+ ]
+}

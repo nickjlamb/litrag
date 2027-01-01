@@ -1,0 +1,133 @@
+{
+ "system": "B",
+ "question_id": "q43",
+ "pmids": [
+  "27282158",
+  "35101325",
+  "27506222",
+  "27493132"
+ ],
+ "answer": "Yes, there are several benefits to adding liraglutide to insulin therapy in type 1 diabetes (T1D), though these must be weighed against notable risks.\n\n**Glycemic Control (HbA1c Reduction):** Both the ADJUNCT ONE and ADJUNCT TWO trials demonstrated that liraglutide significantly reduced HbA1c levels compared to placebo when added to insulin in T1D patients.\n\n**Reduced Insulin Dose:** Liraglutide addition allowed for reductions in total daily insulin requirements across both trials.\n\n**Body Weight Reduction:** All doses of liraglutide significantly reduced mean body weight compared to placebo in both trials.\n\n**Comparable Pharmacokinetics:** The pharmacokinetic profile of liraglutide when used as an adjunct to insulin in T1D is comparable to that seen in type 2 diabetes (T2D), supporting its feasibility in this population.\n\n**Risks/Limitations:** These benefits were accompanied by increased rates of symptomatic hypoglycemia and, at the highest dose (1.8 mg), increased hyperglycemia with ketosis — factors that limit its clinical use in T1D.",
+ "verdicts": [
+  {
+   "claim": "In the ADJUNCT ONE trial, liraglutide added to insulin reduced HbA1c levels significantly more than placebo for the 1.8 mg and 1.2 mg doses in type 1 diabetes.",
+   "cited_quote": "HbA1c level was reduced 0.34-0.54% (3.7-5.9 mmol/mol) from a mean baseline of 8.2% (66 mmol/mol), and significantly more for liraglutide 1.8 and 1.2 mg compared with placebo",
+   "source": "27506222",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"significantly more for liraglutide 1.8 and 1.2 mg compared with placebo (estimated treatment differences [ETDs]: 1.8 mg liraglutide -0.20% [95% CI -0.32; -0.07]; 1.2 mg liraglutide -0.15% [95% CI -0.27; -0.03])\" in a type 1 diabetes population.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In the ADJUNCT TWO trial, liraglutide significantly decreased HbA1c versus placebo at week 26 across all doses.",
+   "cited_quote": "Mean baseline glycated hemoglobin (HbA1c) (8.1% [65.0 mmol/mol]) was significantly decreased with liraglutide versus placebo at week 26 (1.8 mg: -0.33% [3.6 mmol/mol]; 1.2 mg: -0.22% [2.4 mmol/mol]; 0.6 mg: -0.23% [2.5 mmol/mol]; placebo: 0.01% [0.1 mmol/mol])",
+   "source": "27493132",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage confirms that HbA1c was \"significantly decreased with liraglutide versus placebo at week 26\" across all three doses (1.8, 1.2, and 0.6 mg), but the trial is not identified by name as \"ADJUNCT TWO\" anywhere in the passage.",
+   "confidence": 0.75
+  },
+  {
+   "claim": "In the ADJUNCT ONE trial, insulin doses were reduced by the addition of liraglutide 1.8 mg and 1.2 mg versus placebo.",
+   "cited_quote": "Insulin doses were reduced by the addition of liraglutide 1.8 and 1.2 mg versus placebo (estimated treatment ratios: 1.8 mg liraglutide 0.92 [95% CI 0.88; 0.96]; 1.2 mg liraglutide 0.95 [95% CI 0.91; 0.99])",
+   "source": "27506222",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 99.5,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Insulin doses were reduced by the addition of liraglutide 1.8 and 1.2 mg versus placebo (estimated treatment ratios: 1.8 mg liraglutide 0.92 [95% CI 0.88; 0.96]; 1.2 mg liraglutide 0.95 [95% CI 0.91; 0.99]).\"",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In the ADJUNCT TWO trial, significant reductions in daily insulin dose were seen with liraglutide versus placebo.",
+   "cited_quote": "Significant reductions in daily insulin dose and increases in quality of life were seen with liraglutide versus placebo.",
+   "source": "27493132",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Significant reductions in daily insulin dose and increases in quality of life were seen with liraglutide versus placebo,\" which directly establishes the claim.",
+   "confidence": 0.9
+  },
+  {
+   "claim": "In the ADJUNCT ONE trial, mean body weight was significantly reduced in all liraglutide groups compared with placebo.",
+   "cited_quote": "Mean body weight was significantly reduced in all liraglutide groups compared with placebo ETDs (1.8 mg liraglutide -4.9 kg [95% CI -5.7; -4.2]; 1.2 mg liraglutide -3.6 kg [95% CI -4.3; -2.8]; 0.6 mg liraglutide -2.2 kg [95% CI -2.9; -1.5])",
+   "source": "27506222",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Mean body weight was significantly reduced in all liraglutide groups compared with placebo ETDs (1.8 mg liraglutide -4.9 kg [95% CI -5.7; -4.2]; 1.2 mg liraglutide -3.6 kg [95% CI -4.3; -2.8]; 0.6 mg liraglutide -2.2 kg [95% CI -2.9; -1.5]).\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In the ADJUNCT TWO trial, liraglutide significantly reduced mean body weight versus placebo.",
+   "cited_quote": "Liraglutide significantly reduced mean body weight (-5.1, -4.0, and -2.5 kg for 1.8, 1.2, and 0.6 mg, respectively) versus placebo (-0.2 kg)",
+   "source": "27493132",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Liraglutide significantly reduced mean body weight (-5.1, -4.0, and -2.5 kg for 1.8, 1.2, and 0.6 mg, respectively) versus placebo (-0.2 kg).\"",
+   "confidence": 0.9
+  },
+  {
+   "claim": "The pharmacokinetic properties of liraglutide in T1D when administered with insulin are comparable to those observed in T2D, supporting its use in this population.",
+   "cited_quote": "Liraglutide, administered as adjunct to insulin in subjects with T1D, shows comparable pharmacokinetics to those in subjects with T2D.",
+   "source": "27282158",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage directly states \"Liraglutide, administered as adjunct to insulin in subjects with T1D, shows comparable pharmacokinetics to those in subjects with T2D,\" supporting the first part of the claim. However, the passage does not explicitly conclude that this comparability \"supports its use in this population\" — it only establishes pharmacokinetic equivalence, not clinical endorsement or approval for T1D use.",
+   "confidence": 0.82
+  },
+  {
+   "claim": "However, liraglutide added to insulin increased rates of symptomatic hypoglycemia in all dose groups in the ADJUNCT ONE trial.",
+   "cited_quote": "The rate of symptomatic hypoglycemia increased in all liraglutide groups (estimated rate ratios: 1.8 mg liraglutide 1.31 [95% CI 1.07; 1.59]; 1.2 mg liraglutide 1.27 [95% CI 1.03; 1.55]; 0.6 mg liraglutide 1.17 [95% CI 0.97; 1.43])",
+   "source": "27506222",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"The rate of symptomatic hypoglycemia increased in all liraglutide groups (estimated rate ratios: 1.8 mg liraglutide 1.31 [95% CI 1.07; 1.59]; 1.2 mg liraglutide 1.27 [95% CI 1.03; 1.55]; 0.6 mg liraglutide 1.17 [95% CI 0.97; 1.43]),\" confirming increased rates across all dose groups.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "Hyperglycemia with ketosis increased significantly for the 1.8 mg liraglutide dose in the ADJUNCT ONE trial, limiting clinical use.",
+   "cited_quote": "hyperglycemia with ketosis increased significantly for liraglutide 1.8 mg only (event rate ratio 2.22 [95% CI 1.13; 4.34])",
+   "source": "27506222",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"hyperglycemia with ketosis increased significantly for liraglutide 1.8 mg only (event rate ratio 2.22 [95% CI 1.13; 4.34])\" and concludes this accompanied \"increased rates of symptomatic hypoglycemia and hyperglycemia with ketosis, thereby limiting clinical use in this group.\"",
+   "confidence": 0.92
+  },
+  {
+   "claim": "Overall, the ADJUNCT ONE trial concluded that the benefits of liraglutide in T1D are accompanied by increased risks that limit its clinical use.",
+   "cited_quote": "Liraglutide added to insulin therapy reduced HbA1c levels, total insulin dose, and body weight in a population that was generally representative of subjects with type 1 diabetes, accompanied by increased rates of symptomatic hypoglycemia and hyperglycemia with ketosis, thereby limiting clinical use in this group.",
+   "source": "27506222",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage's conclusion directly states: \"Liraglutide added to insulin therapy reduced HbA1c levels, total insulin dose, and body weight...accompanied by increased rates of symptomatic hypoglycemia and hyperglycemia with ketosis, thereby limiting clinical use in this group.\"",
+   "confidence": 0.98
+  }
+ ]
+}

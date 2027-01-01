@@ -1,0 +1,145 @@
+{
+ "system": "E",
+ "question_id": "q25",
+ "pmids": [
+  "31535829",
+  "31736335",
+  "33082245",
+  "35902157"
+ ],
+ "answer": "Yes, dapagliflozin significantly improves clinical outcomes in patients with heart failure and reduced ejection fraction (HFrEF). Evidence from the DAPA-HF trial and related analyses demonstrates that dapagliflozin reduces the risk of worsening heart failure, cardiovascular death, and all-cause mortality, while also improving symptoms, physical function, and quality of life — regardless of the presence or absence of type 2 diabetes, background glucose-lowering therapy, baseline symptom severity, or the intensity of existing guideline-directed medical therapy.",
+ "verdicts": [
+  {
+   "claim": "Dapagliflozin significantly reduced the primary composite outcome of worsening heart failure or cardiovascular death compared to placebo.",
+   "cited_quote": "the primary outcome occurred in 386 of 2373 patients (16.3%) in the dapagliflozin group and in 502 of 2371 patients (21.2%) in the placebo group (hazard ratio, 0.74; 95% confidence interval [CI], 0.65 to 0.85; P<0.001)",
+   "source": "31535829",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the primary outcome occurred in 386 of 2373 patients (16.3%) in the dapagliflozin group and in 502 of 2371 patients (21.2%) in the placebo group (hazard ratio, 0.74; 95% confidence interval [CI], 0.65 to 0.85; P<0.001),\" confirming a statistically significant reduction in the primary composite outcome.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Dapagliflozin reduced the risk of a first worsening heart failure event.",
+   "cited_quote": "A first worsening heart failure event occurred in 237 patients (10.0%) in the dapagliflozin group and in 326 patients (13.7%) in the placebo group (hazard ratio, 0.70; 95% CI, 0.59 to 0.83)",
+   "source": "31535829",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A first worsening heart failure event occurred in 237 patients (10.0%) in the dapagliflozin group and in 326 patients (13.7%) in the placebo group (hazard ratio, 0.70; 95% CI, 0.59 to 0.83),\" demonstrating a statistically significant reduction in first worsening heart failure events with dapagliflozin.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Dapagliflozin reduced cardiovascular mortality compared to placebo.",
+   "cited_quote": "Death from cardiovascular causes occurred in 227 patients (9.6%) in the dapagliflozin group and in 273 patients (11.5%) in the placebo group (hazard ratio, 0.82; 95% CI, 0.69 to 0.98)",
+   "source": "31535829",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"Death from cardiovascular causes occurred in 227 patients (9.6%) in the dapagliflozin group and in 273 patients (11.5%) in the placebo group (hazard ratio, 0.82; 95% CI, 0.69 to 0.98),\" directly establishing that dapagliflozin reduced cardiovascular mortality compared to placebo.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "Dapagliflozin also reduced all-cause mortality.",
+   "cited_quote": "276 patients (11.6%) and 329 patients (13.9%), respectively, died from any cause (hazard ratio, 0.83; 95% CI, 0.71 to 0.97)",
+   "source": "31535829",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"276 patients (11.6%) and 329 patients (13.9%), respectively, died from any cause (hazard ratio, 0.83; 95% CI, 0.71 to 0.97),\" directly showing that dapagliflozin reduced all-cause mortality compared to placebo.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "The benefits of dapagliflozin were consistent regardless of whether patients had type 2 diabetes.",
+   "cited_quote": "Findings in patients with diabetes were similar to those in patients without diabetes.",
+   "source": "31535829",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states \"Findings in patients with diabetes were similar to those in patients without diabetes,\" and the conclusion confirms the benefit was seen \"regardless of the presence or absence of diabetes.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Dapagliflozin improved symptoms, physical function, and quality of life as measured by the Kansas City Cardiomyopathy Questionnaire (KCCQ).",
+   "cited_quote": "Dapagliflozin reduced cardiovascular death and worsening heart failure across the range of baseline KCCQ, and improved symptoms, physical function, and quality of life in patients with heart failure and reduced ejection fraction.",
+   "source": "31736335",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusions section directly states: \"dapagliflozin...improved symptoms, physical function, and quality of life in patients with heart failure and reduced ejection fraction,\" and the methods confirm this was measured using the Kansas City Cardiomyopathy Questionnaire (KCCQ).",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Patients treated with dapagliflozin had greater improvement in KCCQ scores at 8 months compared to placebo.",
+   "cited_quote": "Patients treated with dapagliflozin had greater improvement in mean KCCQ-TSS, clinical summary score, and overall summary score at 8 months (2.8, 2.5 and 2.3 points higher versus placebo; P<0.0001 for all)",
+   "source": "31736335",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Patients treated with dapagliflozin had greater improvement in mean KCCQ-TSS, clinical summary score, and overall summary score at 8 months (2.8, 2.5 and 2.3 points higher versus placebo; P<0.0001 for all).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Fewer dapagliflozin-treated patients experienced a deterioration in KCCQ total symptom score.",
+   "cited_quote": "Fewer patients treated with dapagliflozin had a deterioration in KCCQ-TSS (odds ratio, 0.84 [95% CI, 0.78-0.90]; P<0.0001)",
+   "source": "31736335",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Fewer patients treated with dapagliflozin had a deterioration in KCCQ-TSS (odds ratio, 0.84 [95% CI, 0.78-0.90]; P<0.0001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The benefits of dapagliflozin in patients with type 2 diabetes were consistent regardless of background glucose-lowering therapy.",
+   "cited_quote": "dapagliflozin improved outcomes irrespective of use or no use of GLT or by GLT type used in patients with type 2 diabetes and HFrEF",
+   "source": "33082245",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"dapagliflozin improved outcomes irrespective of use or no use of GLT or by GLT type used in patients with type 2 diabetes and HFrEF,\" and the interaction P-value of 0.39 confirms consistency across background glucose-lowering therapy groups.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Dapagliflozin improved outcomes regardless of the intensity of existing guideline-directed medical therapy, as measured by the Heart Failure Collaboratory score.",
+   "cited_quote": "Dapagliflozin, compared with placebo, improved all outcomes examined, regardless of the modified HFC score.",
+   "source": "35902157",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Dapagliflozin, compared with placebo, improved all outcomes examined, regardless of the modified HFC score,\" and shows consistent hazard ratios across all tertiles of the treatment score (Pinteraction = 0.89), confirming benefit irrespective of guideline-directed medical therapy intensity.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The frequency of adverse events related to volume depletion, renal dysfunction, and hypoglycemia did not differ between treatment groups.",
+   "cited_quote": "The frequency of adverse events related to volume depletion, renal dysfunction, and hypoglycemia did not differ between treatment groups.",
+   "source": "31535829",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The frequency of adverse events related to volume depletion, renal dysfunction, and hypoglycemia did not differ between treatment groups.\"",
+   "confidence": 1.0
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "system": "E",
+ "question_id": "q48",
+ "pmids": [
+  "26989182",
+  "32239659",
+  "40083075",
+  "26486192"
+ ],
+ "answer": "SGLT2 inhibitors are associated with an increased risk of diabetic ketoacidosis (DKA), particularly in patients with type 1 diabetes, though the risk also exists in type 2 diabetes. Here is a summary of the evidence:\n\n1. **Canagliflozin in Type 1 Diabetes**: In an 18-week phase 2 trial, canagliflozin (100 mg and 300 mg) was associated with increased rates of ketone-related adverse events (5.1% and 9.4%, respectively) and serious DKA events (4.3% and 6.0%, respectively), compared to 0% in the placebo group. All serious DKA events occurred in the presence of known precipitating circumstances (e.g., infection, insulin pump failure). Blood glucose levels in DKA patients ranged widely, from 9.4 to >44.4 mmol/L.\n\n2. **Dapagliflozin in Type 1 Diabetes**: A crossover trial demonstrated that dapagliflozin treatment during supervised insulin withdrawal was associated with significantly greater blood and breath ketone concentrations compared to usual care, even in the absence of significant hyperglycemia — highlighting the risk of euglycemic DKA.\n\n3. **Dapagliflozin in Type 2 Diabetes**: In the large DECLARE-TIMI 58 trial (over 17,000 patients with type 2 diabetes followed for a median of 4.2 years), DKA was very rare but occurred more frequently with dapagliflozin than placebo (27 vs. 12 patients).\n\nOverall, SGLT2 inhibitors increase DKA risk across diabetes types, with the risk being particularly pronounced in type 1 diabetes. Mitigation strategies are needed when using these agents in type 1 diabetes.",
+ "verdicts": [
+  {
+   "claim": "Canagliflozin 100 mg and 300 mg were associated with ketone-related adverse events in 5.1% and 9.4% of type 1 diabetes patients, respectively, while no patients in the placebo group experienced a ketone-related adverse event.",
+   "cited_quote": "the incidence of any ketone-related AE with canagliflozin 100 and 300 mg was 5.1% (n = 6 of 117) and 9.4% (n = 11 of 117), respectively; no patients in the placebo group experienced a ketone-related AE",
+   "source": "26989182",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the incidence of any ketone-related AE with canagliflozin 100 and 300 mg was 5.1% (n = 6 of 117) and 9.4% (n = 11 of 117), respectively; no patients in the placebo group experienced a ketone-related AE.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The incidence of serious DKA adverse events with canagliflozin 100 mg and 300 mg in type 1 diabetes patients was 4.3% and 6.0%, respectively.",
+   "cited_quote": "The incidence of serious AEs of DKA was 4.3% (n = 5 of 117) with canagliflozin 100 mg and 6.0% (n = 7 of 117) with canagliflozin 300 mg",
+   "source": "26989182",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The incidence of serious AEs of DKA was 4.3% (n = 5 of 117) with canagliflozin 100 mg and 6.0% (n = 7 of 117) with canagliflozin 300 mg.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "All serious DKA events with canagliflozin occurred in the presence of circumstances known to potentially precipitate DKA, such as infection or insulin pump failure.",
+   "cited_quote": "all serious events occurred in the presence of circumstances that are known to potentially precipitate DKA (e.g., infection, insulin pump failure)",
+   "source": "26989182",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"all serious events occurred in the presence of circumstances that are known to potentially precipitate DKA (e.g., infection, insulin pump failure),\" which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Blood glucose levels in patients with serious DKA events ranged from 9.4 to >44.4 mmol/L (170 to >800 mg/dL).",
+   "cited_quote": "Among the 12 patients with a serious AE of DKA, blood glucose levels ranged from 9.4 to >44.4 mmol/L (170 to >800 mg/dL)",
+   "source": "26989182",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Among the 12 patients with a serious AE of DKA, blood glucose levels ranged from 9.4 to >44.4 mmol/L (170 to >800 mg/dL).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Canagliflozin was associated with an increased incidence of serious DKA adverse events in type 1 diabetes patients inadequately controlled with insulin, and mitigation strategies are needed.",
+   "cited_quote": "Canagliflozin was associated with an increased incidence of serious AEs of DKA in patients with type 1 diabetes inadequately controlled with insulin. Mitigation strategies are needed for use in future clinical trials to reduce the risk of DKA with canagliflozin treatment in patients with type 1 diabetes.",
+   "source": "26989182",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Canagliflozin was associated with an increased incidence of serious AEs of DKA in patients with type 1 diabetes inadequately controlled with insulin. Mitigation strategies are needed for use in future clinical trials to reduce the risk of DKA with canagliflozin treatment in patients with type 1 diabetes.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Canagliflozin increased rates of ketone-related adverse events, including DKA, in adults with type 1 diabetes, with rates of 5.1%, 9.4%, and 0% for 100 mg, 300 mg, and placebo, respectively.",
+   "cited_quote": "Increased incidence of ketone-related AEs (5.1%, 9.4%, 0%), including the specific AE of diabetic ketoacidosis (DKA) (4.3%, 6.0%, 0%), was seen with canagliflozin 100 and 300 mg versus placebo",
+   "source": "26486192",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Increased incidence of ketone-related AEs (5.1%, 9.4%, 0%), including the specific AE of diabetic ketoacidosis (DKA) (4.3%, 6.0%, 0%), was seen with canagliflozin 100 and 300 mg versus placebo,\" which confirms the claim's figures for ketone-related AEs and the increased rates with canagliflozin.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the DECLARE-TIMI 58 trial of over 17,000 type 2 diabetes patients, DKA was very rare but occurred more frequently with dapagliflozin than placebo (27 vs. 12 patients).",
+   "cited_quote": "Diabetic ketoacidosis was very rare, but more frequent with dapagliflozin versus placebo (27 vs. 12 patients with events; P = 0.02)",
+   "source": "32239659",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Diabetic ketoacidosis was very rare, but more frequent with dapagliflozin versus placebo (27 vs. 12 patients with events; P = 0.02)\" in the DECLARE-TIMI 58 study of 17,160 patients with T2DM.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "SGLT2 inhibitors increase ketoacidosis risk, which limits their use in type 1 diabetes.",
+   "cited_quote": "Sodium-glucose cotransporter 2 (SGLT2) inhibitors increase ketoacidosis risk, limiting their use in type 1 diabetes.",
+   "source": "40083075",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Sodium-glucose cotransporter 2 (SGLT2) inhibitors increase ketoacidosis risk, limiting their use in type 1 diabetes.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Dapagliflozin treatment during supervised insulin withdrawal in type 1 diabetes was associated with greater blood and breath ketone concentrations compared to usual care, even without significant hyperglycemia.",
+   "cited_quote": "In adults with type 1 diabetes undergoing supervised insulin withdrawal, dapagliflozin treatment compared to usual care was associated with greater blood and breath ketone concentrations in the absence of significant hyperglycaemia.",
+   "source": "40083075",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion directly states: \"dapagliflozin treatment compared to usual care was associated with greater blood and breath ketone concentrations in the absence of significant hyperglycaemia,\" which directly establishes the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The peak β-hydroxybutyrate and breath acetone values during insulin withdrawal were both greater with dapagliflozin than with usual care.",
+   "cited_quote": "The peak BOHB and BrACE values achieved during supervised insulin withdrawal were both greater with dapagliflozin than with usual care.",
+   "source": "40083075",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The peak BOHB and BrACE values achieved during supervised insulin withdrawal were both greater with dapagliflozin than with usual care.\"",
+   "confidence": 1.0
+  }
+ ]
+}

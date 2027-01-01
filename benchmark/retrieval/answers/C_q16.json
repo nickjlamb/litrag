@@ -1,0 +1,73 @@
+{
+ "system": "C",
+ "question_id": "q16",
+ "pmids": [
+  "28910237",
+  "26995376",
+  "26338040",
+  "21410975"
+ ],
+ "answer": "No, once-weekly exenatide did not significantly reduce major adverse cardiovascular events (MACE) compared with placebo in patients with type 2 diabetes. In the EXSCEL trial, exenatide once-weekly was found to be noninferior to placebo with respect to safety, but it was not superior to placebo with respect to efficacy. The incidence of the primary composite outcome (cardiovascular death, nonfatal myocardial infarction, or nonfatal stroke) did not differ significantly between the two groups.",
+ "verdicts": [
+  {
+   "claim": "The EXSCEL trial randomly assigned patients with type 2 diabetes to receive subcutaneous injections of extended-release exenatide 2 mg or matching placebo once weekly, with the primary composite outcome being the first occurrence of death from cardiovascular causes, nonfatal myocardial infarction, or nonfatal stroke.",
+   "cited_quote": "We randomly assigned patients with type 2 diabetes, with or without previous cardiovascular disease, to receive subcutaneous injections of extended-release exenatide at a dose of 2 mg or matching placebo once weekly. The primary composite outcome was the first occurrence of death from cardiovascular causes, nonfatal myocardial infarction, or nonfatal stroke.",
+   "source": "28910237",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"We randomly assigned patients with type 2 diabetes...to receive subcutaneous injections of extended-release exenatide at a dose of 2 mg or matching placebo once weekly. The primary composite outcome was the first occurrence of death from cardiovascular causes, nonfatal myocardial infarction, or nonfatal stroke.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A primary composite outcome event occurred in 11.4% of patients in the exenatide group and 12.2% in the placebo group, with a hazard ratio of 0.91 (95% CI, 0.83 to 1.00).",
+   "cited_quote": "A primary composite outcome event occurred in 839 of 7356 patients (11.4%; 3.7 events per 100 person-years) in the exenatide group and in 905 of 7396 patients (12.2%; 4.0 events per 100 person-years) in the placebo group (hazard ratio, 0.91; 95% confidence interval [CI], 0.83 to 1.00)",
+   "source": "28910237",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A primary composite outcome event occurred in 839 of 7356 patients (11.4%...] in the exenatide group and in 905 of 7396 patients (12.2%...) in the placebo group (hazard ratio, 0.91; 95% confidence interval [CI], 0.83 to 1.00)\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Once-weekly exenatide was noninferior to placebo with respect to safety, but was not superior to placebo with respect to efficacy.",
+   "cited_quote": "exenatide, administered once weekly, was noninferior to placebo with respect to safety (P<0.001 for noninferiority) but was not superior to placebo with respect to efficacy (P=0.06 for superiority)",
+   "source": "28910237",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"exenatide, administered once weekly, was noninferior to placebo with respect to safety (P<0.001 for noninferiority) but was not superior to placebo with respect to efficacy (P=0.06 for superiority).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Rates of death from cardiovascular causes, myocardial infarction, stroke, hospitalization for heart failure, and other serious adverse events did not differ significantly between the two groups.",
+   "cited_quote": "The rates of death from cardiovascular causes, fatal or nonfatal myocardial infarction, fatal or nonfatal stroke, hospitalization for heart failure, and hospitalization for acute coronary syndrome, and the incidence of acute pancreatitis, pancreatic cancer, medullary thyroid carcinoma, and serious adverse events did not differ significantly between the two groups.",
+   "source": "28910237",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The rates of death from cardiovascular causes, fatal or nonfatal myocardial infarction, fatal or nonfatal stroke, hospitalization for heart failure, and hospitalization for acute coronary syndrome, and the incidence of acute pancreatitis, pancreatic cancer, medullary thyroid carcinoma, and serious adverse events did not differ significantly between the two groups.\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "The overall conclusion was that the incidence of major adverse cardiovascular events did not differ significantly between patients who received exenatide and those who received placebo.",
+   "cited_quote": "Among patients with type 2 diabetes with or without previous cardiovascular disease, the incidence of major adverse cardiovascular events did not differ significantly between patients who received exenatide and those who received placebo.",
+   "source": "28910237",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the conclusions: \"the incidence of major adverse cardiovascular events did not differ significantly between patients who received exenatide and those who received placebo.\"",
+   "confidence": 1.0
+  }
+ ]
+}

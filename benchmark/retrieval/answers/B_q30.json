@@ -1,0 +1,109 @@
+{
+ "system": "B",
+ "question_id": "q30",
+ "pmids": [
+  "40774158",
+  "38912654",
+  "42412744",
+  "31075665"
+ ],
+ "answer": "Yes, tirzepatide significantly reduces the severity of obstructive sleep apnea (OSA). Evidence from the phase 3 SURMOUNT-OSA trials demonstrates that tirzepatide substantially reduced the apnea-hypopnea index (AHI), hypoxic burden, and improved patient-reported outcomes in people with moderate-to-severe OSA and obesity. Specifically:\n\n1. In Trial 1 (participants not on PAP therapy), tirzepatide reduced AHI by a mean of 25.3 events/hour versus only 5.3 events/hour with placebo, yielding an estimated treatment difference of -20.0 events/hour.\n2. In Trial 2 (participants on PAP therapy), tirzepatide reduced AHI by a mean of 29.3 events/hour versus 5.5 events/hour with placebo, yielding an estimated treatment difference of -23.8 events/hour.\n3. Tirzepatide also improved body weight, hypoxic burden, hsCRP concentration, systolic blood pressure, and sleep-related patient-reported outcomes.\n4. Patient-reported outcomes including sleep disturbance, sleep-related impairment, functioning, and health-related quality of life were all significantly improved with tirzepatide compared to placebo.\n5. Post-hoc analyses confirmed that tirzepatide was consistently associated with greater improvements in both objective assessments and patient-reported outcomes across subgroups defined by baseline symptom severity.",
+ "verdicts": [
+  {
+   "claim": "In Trial 1, tirzepatide reduced AHI by a mean of 25.3 events/hour compared to 5.3 events/hour with placebo, for an estimated treatment difference of -20.0 events/hour (P<0.001).",
+   "cited_quote": "In trial 1, the mean change in AHI at week 52 was -25.3 events per hour (95% confidence interval [CI], -29.3 to -21.2) with tirzepatide and -5.3 events per hour (95% CI, -9.4 to -1.1) with placebo, for an estimated treatment difference of -20.0 events per hour (95% CI, -25.8 to -14.2) (P<0.001).",
+   "source": "38912654",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In trial 1, the mean change in AHI at week 52 was -25.3 events per hour...with tirzepatide and -5.3 events per hour...with placebo, for an estimated treatment difference of -20.0 events per hour...( P<0.001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In Trial 2, tirzepatide reduced AHI by a mean of 29.3 events/hour compared to 5.5 events/hour with placebo, for an estimated treatment difference of -23.8 events/hour (P<0.001).",
+   "cited_quote": "In trial 2, the mean change in AHI at week 52 was -29.3 events per hour (95% CI, -33.2 to -25.4) with tirzepatide and -5.5 events per hour (95% CI, -9.9 to -1.2) with placebo, for an estimated treatment difference of -23.8 events per hour (95% CI, -29.6 to -17.9) (P<0.001).",
+   "source": "38912654",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In trial 2, the mean change in AHI at week 52 was -29.3 events per hour...with tirzepatide and -5.5 events per hour...with placebo, for an estimated treatment difference of -23.8 events per hour...( P<0.001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide also reduced body weight, hypoxic burden, hsCRP concentration, and systolic blood pressure, and improved sleep-related patient-reported outcomes.",
+   "cited_quote": "Among persons with moderate-to-severe obstructive sleep apnea and obesity, tirzepatide reduced the AHI, body weight, hypoxic burden, hsCRP concentration, and systolic blood pressure and improved sleep-related patient-reported outcomes.",
+   "source": "38912654",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusions section directly states: \"tirzepatide reduced the AHI, body weight, hypoxic burden, hsCRP concentration, and systolic blood pressure and improved sleep-related patient-reported outcomes.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide treatment significantly reduced the AHI among people with moderate-to-severe OSA and obesity in the phase 3 SURMOUNT-OSA trials.",
+   "cited_quote": "In the phase 3 SURMOUNT-OSA trials, tirzepatide treatment significantly reduced the apnea-hypopnea index (AHI) among people with moderate-to-severe obstructive sleep apnea (OSA) and obesity.",
+   "source": "40774158",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In the phase 3 SURMOUNT-OSA trials, tirzepatide treatment significantly reduced the apnea-hypopnea index (AHI) among people with moderate-to-severe obstructive sleep apnea (OSA) and obesity.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide-treated participants reported significantly improved sleep-related impairment, sleep disturbance, functioning, and health-related quality of life compared to placebo at Week 52.",
+   "cited_quote": "At Week 52, compared with placebo, tirzepatide-treated participants reported significantly improved Patient-Reported Outcomes Measurement Information System (PROMIS) Short-Form Sleep-related Impairment 8a scores, PROMIS Short-Form v1.0 Sleep Disturbance 8b scores, Functional Outcomes of Sleep Questionnaire Activity-Level scores, EQ-5D-5L scores, and most domains of the Short-Form 36 Health Survey, Version 2.",
+   "source": "40774158",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"compared with placebo, tirzepatide-treated participants reported significantly improved Patient-Reported Outcomes Measurement Information System (PROMIS) Short-Form Sleep-related Impairment 8a scores, PROMIS Short-Form v1.0 Sleep Disturbance 8b scores, Functional Outcomes of Sleep Questionnaire Activity-Level scores, EQ-5D-5L scores, and most domains of the Short-Form 36 Health Survey\" — covering sleep-related impairment, sleep disturbance, functioning, and HRQoL at Week 52.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "People with OSA reported benefits in symptoms, functioning, and health-related quality of life following tirzepatide treatment, in addition to objective improvements.",
+   "cited_quote": "Results indicate that in addition to objective outcomes of improved AHI, hypoxic burden associated with OSA, and cardiovascular risk factors, people with OSA reported benefits in symptoms, functioning, and HRQoL following tirzepatide treatment.",
+   "source": "40774158",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion directly states: \"people with OSA reported benefits in symptoms, functioning, and HRQoL following tirzepatide treatment\" and explicitly notes this is \"in addition to objective outcomes of improved AHI, hypoxic burden associated with OSA, and cardiovascular risk factors.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Post-hoc analyses confirmed that tirzepatide treatment was consistently associated with greater improvements in both patient-reported outcomes and objective assessments than placebo across all subgroups.",
+   "cited_quote": "In both studies, tirzepatide treatment was consistently associated with greater improvements in PROMs and objective assessments than placebo.",
+   "source": "42412744",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"tirzepatide treatment was consistently associated with greater improvements in PROMs and objective assessments than placebo\" and the conclusions confirm \"Across subgroups, tirzepatide treatment was associated with greater improvements in PROMs than placebo\" and \"greater improvements in objective assessments versus placebo.\"",
+   "confidence": 0.95
+  },
+  {
+   "claim": "Tirzepatide treatment was associated with similar improvements in objective assessments (AHI, hypoxic burden, weight, OSA remission) across all symptom severity subgroups.",
+   "cited_quote": "Tirzepatide treatment was also associated with greater improvements in objective assessments versus placebo, though these changes were generally similar across baseline symptom severity subgroups.",
+   "source": "42412744",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Tirzepatide treatment was associated with similar improvements in objective assessments (apnea-hypopnea index, sleep apnea-specific hypoxic burden, weight, OSA remission) across all symptom severity subgroups in both studies.\"",
+   "confidence": 0.99
+  }
+ ]
+}

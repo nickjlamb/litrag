@@ -1,0 +1,109 @@
+{
+ "system": "B",
+ "question_id": "q45",
+ "pmids": [
+  "28244632",
+  "24485345",
+  "26269615",
+  "40988099"
+ ],
+ "answer": "The evidence from multiple meta-analyses of randomized controlled trials (RCTs) is mixed, but overall suggests that GLP-1 receptor agonists (GLP-1 RAs) are not clearly associated with a significantly increased risk of acute pancreatitis, though one recent meta-analysis did find a modest increased risk.\n\n1. An earlier meta-analysis (2013 data) found no increased risk of pancreatitis with GLP-1 RAs compared to comparators, though it noted that the number of observed cases was very small and confidence intervals were wide.\n\n2. A larger meta-analysis including cardiovascular outcome trials also found no statistically significant increase in pancreatitis risk with GLP-1 RAs.\n\n3. However, the most recent meta-analysis (62 RCTs, 66,232 patients) did find a statistically significant increased risk of pancreatitis overall (RR: 1.44), but this significance disappeared when studies were stratified by background medication use, suggesting that concomitant medications may be a confounding factor.\n\n4. Animal studies with dulaglutide (a GLP-1 RA) showed some mild pancreatic changes, but these were described as modest exacerbations of spontaneous lesions rather than clear drug-induced pancreatitis.\n\nIn summary, while there is a signal worth monitoring, the current body of RCT evidence does not conclusively establish that GLP-1 RAs independently cause a significant increase in acute pancreatitis risk.",
+ "verdicts": [
+  {
+   "claim": "A 2013 meta-analysis of 80 eligible trials found that the overall risk of pancreatitis was not different between GLP-1 RAs and comparators.",
+   "cited_quote": "The overall risk of pancreatitis was not different between GLP-1RA and comparators (MH-OR: 1.01[0.37; 2.76]; p = 0.99).",
+   "source": "24485345",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"80 eligible trials were identified\" and \"The overall risk of pancreatitis was not different between GLP-1RA and comparators (MH-OR: 1.01[0.37; 2.76]; p = 0.99),\" directly establishing both elements of the claim.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "The 2013 meta-analysis cautioned that the number of observed pancreatitis cases was very small and confidence intervals were wide.",
+   "cited_quote": "it should be recognized that the number of observed cases of incident pancreatitis is very small and the confidence intervals of risk estimates are wide.",
+   "source": "24485345",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"it should be recognized that the number of observed cases of incident pancreatitis is very small and the confidence intervals of risk estimates are wide.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A larger meta-analysis including cardiovascular outcome trials confirmed that the incidence of pancreatitis with GLP-1 RAs was not significantly different from comparator arms.",
+   "cited_quote": "The incidence of pancreatitis and pancreatic cancer with GLP1-RA was not significantly different from that observed in comparator arms (MH-OR [95% CI] 0.93 [0.65-1.34], P = .71, and 0.94 [0.52-1.70], P = .84, respectively)",
+   "source": "28244632",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states that the meta-analysis included CVOTs and found \"The incidence of pancreatitis and pancreatic cancer with GLP1-RA was not significantly different from that observed in comparator arms (MH-OR [95% CI] 0.93 [0.65-1.34], P = .71),\" and the aim explicitly notes inclusion of \"recently published cardiovascular outcome trials (CVOT) with GLP1-RA, which provide a substantial additional body of data.\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "That same meta-analysis confirmed the safety of GLP-1 receptor agonists with respect to pancreatitis.",
+   "cited_quote": "Presently available data confirm the safety of GLP-1 receptor agonists for pancreatitis.",
+   "source": "28244632",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the conclusions: \"Presently available data confirm the safety of GLP-1 receptor agonists for pancreatitis.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The most recent meta-analysis (62 RCTs, 66,232 patients) found a statistically significant increased risk of pancreatitis with GLP-1 RAs overall.",
+   "cited_quote": "Meta-analysis showed a significantly increased risk of pancreatitis (RR: 1.44, 95% CI 1.09-1.89, p = 0.009)",
+   "source": "40988099",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Meta-analysis showed a significantly increased risk of pancreatitis (RR: 1.44, 95% CI 1.09-1.89, p = 0.009)\" across \"62 studies\" with \"66,232 patients.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "However, this increased pancreatitis risk was no longer significant when studies were stratified by background medication use.",
+   "cited_quote": "but not when stratified by background medications (RR: 1.28, 95% CI 0.87-1.87) and without background medications (RR: 1.37, 95% CI 0.91-2.05).",
+   "source": "40988099",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Meta-analysis showed a significantly increased risk of pancreatitis (RR: 1.44, 95% CI 1.09-1.89, p = 0.009), but not when stratified by background medications (RR: 1.28, 95% CI 0.87-1.87) and without background medications (RR: 1.37, 95% CI 0.91-2.05),\" confirming the increased risk was no longer significant upon stratification by background medication use.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The most recent meta-analysis concluded that GLP-1 RAs carry only a slightly increased risk of pancreatitis, which is not significant when stratified by background medication use.",
+   "cited_quote": "GLP-1 RAs carry a slightly increased risk of pancreatitis, which is not significant when stratified by background medication use.",
+   "source": "40988099",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage's conclusion states directly: \"GLP-1 RAs carry a slightly increased risk of pancreatitis, which is not significant when stratified by background medication use.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In animal studies, dulaglutide treatment was associated with mild pancreatic changes, described as modest exacerbation of spontaneous lesions rather than clear drug-induced pancreatitis.",
+   "cited_quote": "dulaglutide treatment was associated with mild alterations in ductal epithelium and modest exacerbation of spontaneous lesions of the exocrine pancreas typically found in the ZDF rat model.",
+   "source": "26269615",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"dulaglutide treatment was associated with mild alterations in ductal epithelium and modest exacerbation of spontaneous lesions of the exocrine pancreas typically found in the ZDF rat model,\" which aligns precisely with the claim of mild pancreatic changes described as modest exacerbation of spontaneous lesions rather than clear drug-induced pancreatitis.",
+   "confidence": 0.97
+  }
+ ]
+}

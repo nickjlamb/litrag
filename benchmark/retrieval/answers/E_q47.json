@@ -1,0 +1,109 @@
+{
+ "system": "E",
+ "question_id": "q47",
+ "pmids": [
+  "30868176",
+  "28605608",
+  "32795086",
+  "26580237"
+ ],
+ "answer": "Yes, canagliflozin is associated with an increased risk of lower-limb amputation. Evidence from the CANVAS Program consistently shows that canagliflozin nearly doubled the rate of amputation compared to placebo, with amputations primarily occurring at the level of the toe or metatarsal (i.e., minor amputations). This increased risk was observed across both canagliflozin doses (100 mg and 300 mg) and across different aetiologies (ischaemic and infective), though no specific at-risk subgroup or aetiological mechanism was identified. In contrast, the SGLT2 inhibitor dapagliflozin did not show a significant increase in amputation risk in the DECLARE-TIMI 58 trial.",
+ "verdicts": [
+  {
+   "claim": "In the CANVAS Program, canagliflozin was associated with an increased risk of amputation compared to placebo, with rates of 6.3 vs. 3.4 participants per 1000 patient-years.",
+   "cited_quote": "an increased risk of amputation (6.3 vs. 3.4 participants per 1000 patient-years; hazard ratio, 1.97; 95% CI, 1.41 to 2.75)",
+   "source": "28605608",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"an increased risk of amputation (6.3 vs. 3.4 participants per 1000 patient-years; hazard ratio, 1.97; 95% CI, 1.41 to 2.75)\" for canagliflozin compared to placebo in the CANVAS Program.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Amputations with canagliflozin were primarily at the level of the toe or metatarsal (i.e., minor amputations).",
+   "cited_quote": "amputations were primarily at the level of the toe or metatarsal",
+   "source": "28605608",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"amputations were primarily at the level of the toe or metatarsal,\" which confirms the claim that amputations were primarily minor (toe or metatarsal level).",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The CANVAS Program confirmed that canagliflozin increased the risk of amputation, mainly minor, with rates of 6.30 vs 3.37 per 1000 participant-years (HR 1.97).",
+   "cited_quote": "rates were 6.30 vs 3.37 per 1000 participant-years with canagliflozin vs placebo (HR 1.97 [95% CI 1.41, 2.75])",
+   "source": "30868176",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"rates were 6.30 vs 3.37 per 1000 participant-years with canagliflozin vs placebo (HR 1.97 [95% CI 1.41, 2.75])\" and \"The CANVAS Program demonstrated that canagliflozin increased the risk of amputation (mainly minor) in this study population.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Of the amputations in the CANVAS Program, 71% were minor and 29% were major.",
+   "cited_quote": "There were 187 (1.8%) participants with atraumatic lower extremity amputations (minor 71%, major 29%)",
+   "source": "30868176",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"There were 187 (1.8%) participants with atraumatic lower extremity amputations (minor 71%, major 29%)\" which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The increased amputation risk with canagliflozin was similar for both ischaemic and infective aetiologies and for both the 100 mg and 300 mg doses.",
+   "cited_quote": "Risk was similar for ischaemic and infective aetiologies and for 100 mg and 300 mg doses.",
+   "source": "30868176",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Risk was similar for ischaemic and infective aetiologies and for 100 mg and 300 mg doses.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "No specific aetiological mechanism or at-risk subgroup for canagliflozin-associated amputation was identified in the CANVAS Program.",
+   "cited_quote": "no specific aetiological mechanism or at-risk subgroup for canagliflozin was identified",
+   "source": "30868176",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"no specific aetiological mechanism or at-risk subgroup for canagliflozin was identified,\" which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Prior history of amputation was the strongest baseline risk factor for amputation in the CANVAS Program.",
+   "cited_quote": "Overall amputation risk was strongly associated with baseline history of prior amputation (major or minor) (HR 21.31 [95% CI 15.40, 29.49])",
+   "source": "30868176",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"Overall amputation risk was strongly associated with baseline history of prior amputation (major or minor) (HR 21.31 [95% CI 15.40, 29.49]) and other established risk factors,\" with a hazard ratio of 21.31 being the highest reported, indicating it was the strongest baseline risk factor identified.",
+   "confidence": 0.9
+  },
+  {
+   "claim": "In contrast to canagliflozin, dapagliflozin did not show a significant increase in amputation risk in the DECLARE-TIMI 58 trial.",
+   "cited_quote": "Overall, there were no significant differences in any limb outcome with dapagliflozin versus placebo including limb ischemic adverse events (HR, 1.07 [95% CI, 0.90-1.26]) and amputation (HR, 1.09 [95% CI, 0.84-1.40])",
+   "source": "32795086",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"An increased risk of amputation has been observed with canagliflozin in 1 previous trial\" and then reports that with dapagliflozin \"there were no significant differences in any limb outcome... including... amputation (HR, 1.09 [95% CI, 0.84-1.40]),\" directly contrasting the two drugs' amputation risk profiles.",
+   "confidence": 0.95
+  }
+ ]
+}

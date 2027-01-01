@@ -1,0 +1,133 @@
+{
+ "system": "B",
+ "question_id": "q25",
+ "pmids": [
+  "33782047",
+  "34382353",
+  "43168005",
+  "35604416"
+ ],
+ "answer": "Yes, dapagliflozin appears to improve several clinical outcomes in patients with heart failure and reduced ejection fraction (HFrEF), including quality of life, functional capacity, and mortality, though some short-term studies show mixed results on certain parameters.\n\n1. **Quality of Life and Mortality**: A randomized controlled trial found that dapagliflozin led to significant improvements in health-related quality of life and reduced mortality compared to conventional therapy alone in chronic HFrEF patients.\n\n2. **Maximal Functional Capacity**: A separate multicentre randomized trial (DAPA-VO2) demonstrated that dapagliflozin significantly improved peak oxygen consumption (peakVO2) at both 1 and 3 months in stable HFrEF patients.\n\n3. **Blood Pressure and Haemoconcentration**: A short-term crossover trial showed that dapagliflozin reduced systolic and diastolic blood pressure and increased haemoglobin (suggesting haemoconcentration) after 2 weeks, though it did not show significant improvements in functional status, cardiac filling pressure, or lung water at that early timepoint.\n\n4. **Antiarrhythmic Effects**: The same crossover trial noted a reduction in ventricular ectopic burden, suggesting an early antiarrhythmic benefit.\n\n5. **Concerns**: The crossover trial also found a small but unexpected increase in high-sensitivity troponin T and a reduction in the reactive hyperaemia index, which warrant further investigation.",
+ "verdicts": [
+  {
+   "claim": "Dapagliflozin led to marked improvement in health-related quality of life in chronic HFrEF patients.",
+   "cited_quote": "Dapagliflozin led to marked improvement in health-related quality of life and reduced mortality in chronic heart failure with reduced ejection fraction patients.",
+   "source": "43168005",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusions section directly states: \"Dapagliflozin led to marked improvement in health-related quality of life and reduced mortality in chronic heart failure with reduced ejection fraction patients,\" which exactly matches the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Mortality was lower in the dapagliflozin group (2.4%) compared to the control group (5.9%).",
+   "cited_quote": "Mortality was lower in group B 2(2.4%) than in group A 5(5.9%).",
+   "source": "43168005",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Mortality was lower in group B 2(2.4%) than in group A 5(5.9%)\" where group B received dapagliflozin and group A was the control group.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The dapagliflozin group had significantly more improvement in quality of life and overall summary scores compared to the control group.",
+   "cited_quote": "group B had significantly more improvement in quality of life (p=0.048) and overall summary scores (p=0.037).",
+   "source": "43168005",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"group B had significantly more improvement in quality of life (p=0.048) and overall summary scores (p=0.037)\" where group B was the dapagliflozin intervention group compared to the control group A.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Dapagliflozin significantly increased peak oxygen consumption (peakVO2) at 1 and 3 months in stable HFrEF patients.",
+   "cited_quote": "PeakVO2 significantly increased in patients on treatment with dapagliflozin (1 month: +Δ 1.09 ml/kg/min, 95% confidence interval [CI] 0.14-2.04; p = 0.021, and 3 months: +Δ 1.06 ml/kg/min, 95% CI 0.07-2.04; p = 0.032).",
+   "source": "35604416",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"PeakVO2 significantly increased in patients on treatment with dapagliflozin (1 month: +Δ 1.09 ml/kg/min, 95% CI 0.14-2.04; p = 0.021, and 3 months: +Δ 1.06 ml/kg/min, 95% CI 0.07-2.04; p = 0.032)\" in stable HFrEF patients.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "No significant differences were observed in secondary endpoints such as 6-minute walk test, quality of life questionnaire, or echocardiographic parameters in the DAPA-VO2 trial.",
+   "cited_quote": "No significant differences were observed in secondary endpoints.",
+   "source": "35604416",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"No significant differences were observed in secondary endpoints,\" and lists the secondary endpoints as \"6-min walk test (6MWT) distance, quality of life (Minnesota Living with Heart Failure Questionnaire [MLHFQ]), and echocardiographic parameters.\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "After 2 weeks, dapagliflozin reduced systolic and diastolic blood pressure in type 2 diabetic HFrEF patients.",
+   "cited_quote": "Dapagliflozin reduced systolic BP [114 (105, 131) vs. 106 (98, 113) mmHg, P < 0.01] and diastolic BP [71 (61, 78) vs. 62 (55, 70) mmHg, P < 0.01].",
+   "source": "34382353",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Dapagliflozin reduced systolic BP [114 (105, 131) vs. 106 (98, 113) mmHg, P < 0.01] and diastolic BP [71 (61, 78) vs. 62 (55, 70) mmHg, P < 0.01]\" in a study of \"19 type 2 diabetic HFrEF patients\" over \"2 week treatment.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Dapagliflozin increased haemoglobin levels, suggesting haemoconcentration, after 2 weeks of treatment.",
+   "cited_quote": "Dapagliflozin increased creatinine [117 (92, 129) vs. 122 (107, 135) μmol/L, P < 0.05] and haemoglobin [135 (118, 138) vs. 136 (123, 144) g/L, P < 0.05].",
+   "source": "34382353",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Dapagliflozin increased...haemoglobin [135 (118, 138) vs. 136 (123, 144) g/L, P < 0.05]\" and the conclusion confirms \"multiple parameters supported BP reduction and haemoconcentration with dapagliflozin.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Dapagliflozin reduced ventricular ectopic burden, suggesting an early antiarrhythmic benefit.",
+   "cited_quote": "There was a reduction in ventricular ectopy [1.4 (0.1, 2.9) vs. 0.2 (0.1, 1.4) %, P < 0.05].",
+   "source": "34382353",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 98.9,
+   "support": "supports",
+   "rationale": "The passage directly states \"There was a reduction in ventricular ectopy [1.4 (0.1, 2.9) vs. 0.2 (0.1, 1.4) %, P < 0.05]\" and concludes \"Reduced ventricular ectopic burden suggests an early antiarrhythmic benefit.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "After 2 weeks, dapagliflozin did not show improvement in cardiac filling pressure, lung water, or functional status.",
+   "cited_quote": "reduction in cardiac filling pressure, lung water, and functional improvement was not shown.",
+   "source": "34382353",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"reduction in cardiac filling pressure, lung water, and functional improvement was not shown\" after 2 weeks of dapagliflozin treatment.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Dapagliflozin unexpectedly increased high-sensitivity troponin T and reduced the reactive hyperaemia index, warranting further investigation.",
+   "cited_quote": "Unexpectedly, dapagliflozin increased high-sensitivity troponin T [25 (19, 37) vs. 28 (20, 42) ng/L, P < 0.01] and reduced reactive hyperaemia index [1.29 (1.21, 1.56) vs. 1.40 (1.23, 1.84), P < 0.05].",
+   "source": "34382353",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Unexpectedly, dapagliflozin increased high-sensitivity troponin T [25 (19, 37) vs. 28 (20, 42) ng/L, P < 0.01] and reduced reactive hyperaemia index\" and concludes \"The small increase in troponin T and the reduction in the reactive hyperaemia index warrant further mechanistic exploration.\"",
+   "confidence": 0.99
+  }
+ ]
+}

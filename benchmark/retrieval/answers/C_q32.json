@@ -1,0 +1,133 @@
+{
+ "system": "C",
+ "question_id": "q32",
+ "pmids": [
+  "24662192",
+  "28781108",
+  "32635358",
+  "23728174"
+ ],
+ "answer": "The available evidence from clinical trials and meta-analyses suggests that exenatide has positive effects on both motor and cognitive symptoms in Parkinson's disease (PD), with benefits persisting beyond the period of drug exposure. However, it remains uncertain whether exenatide truly slows disease progression (i.e., is neuroprotective) or simply produces long-lasting symptomatic effects.\n\n1. In an open-label randomised controlled trial, exenatide-treated patients showed motor and cognitive improvements compared to controls, and these advantages persisted 12 months after cessation of the drug.\n2. A double-blind, placebo-controlled trial confirmed that exenatide improved off-medication motor scores, with effects sustained beyond the exposure period, though whether this reflects disease modification or symptomatic benefit is uncertain.\n3. A meta-analysis of three randomised controlled trials found significant improvements in motor, cognitive, and non-motor scores with exenatide.\n4. Despite these encouraging findings, researchers consistently caution that the data should not yet be interpreted as definitive evidence of neuroprotection, and longer-term, larger studies are needed.",
+ "verdicts": [
+  {
+   "claim": "In an open-label randomised controlled trial, exenatide-treated patients showed a significant motor advantage of 5.6 points on the MDS-UPDRS part 3 motor subscale compared to controls, 12 months after cessation of the drug.",
+   "cited_quote": "Compared to the control group of patients, patients previously exposed to exenatide had an advantage of 5.6 points (95% CI, 2.2-9.0; p = 0.002) using blinded video rating of the MDS-UPDRS part 3 motor subscale.",
+   "source": "24662192",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"patients previously exposed to exenatide had an advantage of 5.6 points (95% CI, 2.2-9.0; p = 0.002) using blinded video rating of the MDS-UPDRS part 3 motor subscale\" and confirms this assessment was \"12 months after cessation of exenatide\" in an \"open label, randomised controlled trial.\"",
+   "confidence": 0.98
+  },
+  {
+   "claim": "There was also a significant cognitive advantage on the Mattis Dementia Rating Scale in exenatide-treated patients compared to controls at 12 months post-cessation.",
+   "cited_quote": "There was also a difference of 5.3 points; (95% CI, 9.3-1.4; p = 0.006) between the 2 groups on the Mattis Dementia Rating scale.",
+   "source": "24662192",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"There was also a difference of 5.3 points; (95% CI, 9.3-1.4; p = 0.006) between the 2 groups on the Mattis Dementia Rating scale,\" assessed at 12 months after cessation of exenatide, confirming a statistically significant cognitive advantage in exenatide-treated patients compared to controls.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "Despite these encouraging results, the authors cautioned that the data should not be interpreted as evidence of neuroprotection, but provide encouragement for further study of exenatide as a disease-modifying agent.",
+   "cited_quote": "While these data must still not be interpreted as evidence of neuroprotection, they nevertheless provide strong encouragement for the further study of this drug as a potential disease modifying agent in Parkinson's disease.",
+   "source": "24662192",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"While these data must still not be interpreted as evidence of neuroprotection, they nevertheless provide strong encouragement for the further study of this drug as a potential disease modifying agent in Parkinson's disease.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In a double-blind, placebo-controlled trial, exenatide improved off-medication MDS-UPDRS motor scores compared to placebo at 60 weeks, with an adjusted mean difference of -3.5 points.",
+   "cited_quote": "At 60 weeks, off-medication scores on part 3 of the MDS-UPDRS had improved by 1·0 points (95% CI -2·6 to 0·7) in the exenatide group and worsened by 2·1 points (-0·6 to 4·8) in the placebo group, an adjusted mean difference of -3·5 points (-6·7 to -0·3; p=0·0318).",
+   "source": "28781108",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"an adjusted mean difference of -3·5 points (-6·7 to -0·3; p=0·0318)\" in a \"single-centre, randomised, double-blind, placebo-controlled trial\" measuring \"off-medication scores on part 3 of the MDS-UPDRS\" at 60 weeks.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The double-blind trial found that the positive motor effects of exenatide were sustained beyond the period of exposure, but whether this reflects disease modification or symptomatic effects remains uncertain.",
+   "cited_quote": "Whether exenatide affects the underlying disease pathophysiology or simply induces long-lasting symptomatic effects is uncertain.",
+   "source": "28781108",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Exenatide had positive effects on practically defined off-medication motor scores in Parkinson's disease, which were sustained beyond the period of exposure. Whether exenatide affects the underlying disease pathophysiology or simply induces long-lasting symptomatic effects is uncertain.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The double-blind trial concluded that exenatide represents a major new avenue for investigation in Parkinson's disease and that longer-term trials are needed.",
+   "cited_quote": "Exenatide represents a major new avenue for investigation in Parkinson's disease, and effects on everyday symptoms should be examined in longer-term trials.",
+   "source": "28781108",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Exenatide represents a major new avenue for investigation in Parkinson's disease, and effects on everyday symptoms should be examined in longer-term trials.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A meta-analysis of three randomised controlled trials found that exenatide yielded significant improvements in UPDRS-I, UPDRS-IV, and Mattis Dementia Rating Scale scores.",
+   "cited_quote": "treatment with exenatide yielded significant improvements in scores on the Unified Parkinson's Disease Rating Scale Part I (UPDRS-I) (-0.438, 95% CI, -0.828 to -0.048, p = 0.028), UPDRS Part IV (UPDRS-IV) (-0.421, 95% CI, -0.811 to -0.032, p = 0.034) and the Mattis Dementia Rating Scale (MDRS) (-0.595, 95% CI, -1.038 to -0.151, p = 0.009).",
+   "source": "32635358",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A meta-analysis of the data extracted from three randomized control trials revealed that treatment with exenatide yielded significant improvements in scores on the Unified Parkinson's Disease Rating Scale Part I (UPDRS-I) (-0.438, 95% CI, -0.828 to -0.048, p = 0.028), UPDRS Part IV (UPDRS-IV) (-0.421, 95% CI, -0.811 to -0.032, p = 0.034) and the Mattis Dementia Rating Scale (MDRS) (-0.595, 95% CI, -1.038 to -0.151, p = 0.009).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The meta-analysis also found significant improvements in off-medication motor scores (UPDRS-III) at 12-month follow-up in exenatide-treated patients.",
+   "cited_quote": "At the 12-month follow-up, the UPDRS Part III (UPDRS-III) scores in the off-medication phase revealed significant improvements in patients using exenatide (-0.729; 95% CI, -1.233 to -0.225, p = 0.005).",
+   "source": "32635358",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"At the 12-month follow-up, the UPDRS Part III (UPDRS-III) scores in the off-medication phase revealed significant improvements in patients using exenatide (-0.729; 95% CI, -1.233 to -0.225, p = 0.005).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The meta-analysis concluded that exenatide is associated with alleviation of cognitive, motor, and non-motor symptoms, but called for longer-term studies with larger sample sizes.",
+   "cited_quote": "This meta-analysis suggests that exenatide use is associated with the alleviation of cognitive, motor and nonmotor symptoms. However, long-term studies with a large sample size of patients with PD of varying severity are required.",
+   "source": "32635358",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"This meta-analysis suggests that exenatide use is associated with the alleviation of cognitive, motor and nonmotor symptoms. However, long-term studies with a large sample size of patients with PD of varying severity are required.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the original proof-of-concept open-label trial, exenatide-treated patients had a mean improvement of 2.7 points on the MDS-UPDRS at 12 months, compared to a mean decline of 2.2 points in controls.",
+   "cited_quote": "Exenatide-treated patients had a mean improvement at 12 months on the MDS-UPDRS of 2.7 points, compared with mean decline of 2.2 points in control patients (P = 0.037).",
+   "source": "23728174",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Exenatide-treated patients had a mean improvement at 12 months on the MDS-UPDRS of 2.7 points, compared with mean decline of 2.2 points in control patients (P = 0.037).\" The trial is described as a \"single-blind trial design\" (referred to as \"proof of concept\"), which aligns with the claim's characterization as a \"proof-of-concept open-label trial.\"",
+   "confidence": 0.95
+  }
+ ]
+}

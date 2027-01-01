@@ -1,0 +1,157 @@
+{
+ "system": "E",
+ "question_id": "q05",
+ "pmids": [
+  "40353578",
+  "42670242",
+  "41664890",
+  "41723034"
+ ],
+ "answer": "Based on multiple studies — including a head-to-head phase 3b clinical trial, a network meta-analysis, and two systematic reviews with meta-analyses — tirzepatide consistently leads to greater weight loss than semaglutide in adults with obesity.\n\n1. **Head-to-head clinical trial (SURMOUNT-5):** Tirzepatide produced a mean weight reduction of 20.2% vs. 13.7% with semaglutide over 72 weeks, and greater reductions in waist circumference.\n\n2. **Systematic review & meta-analysis (PMID 42670242):** Tirzepatide was associated with ~4.28 percentage points greater weight reduction and ~4.43 kg greater absolute weight loss, along with a higher likelihood of achieving ≥10%, ≥15%, and ≥20% weight loss thresholds.\n\n3. **Network meta-analysis (PMID 41664890):** Tirzepatide demonstrated superiority over semaglutide in percentage weight reduction, absolute weight loss, BMI reduction, and waist circumference reduction.\n\n4. **Systematic review & meta-analysis (PMID 41723034):** Tirzepatide was associated with significantly greater percentage body weight reduction (~4.61%) and absolute weight loss (~4.76 kg), with higher proportions of participants achieving all predefined weight loss thresholds.\n\nRegarding safety, gastrointestinal adverse events were the most common in both groups and were generally mild to moderate. However, serious adverse events were more frequent with tirzepatide in one meta-analysis. Overall, tirzepatide appears to be the more potent weight-loss agent, though further research on long-term outcomes and safety is warranted.",
+ "verdicts": [
+  {
+   "claim": "In a phase 3b head-to-head trial, tirzepatide produced a mean weight reduction of 20.2% compared to 13.7% with semaglutide at 72 weeks, a statistically significant difference.",
+   "cited_quote": "The least-squares mean percent change in weight at week 72 was -20.2% (95% confidence interval [CI], -21.4 to -19.1) with tirzepatide and -13.7% (95% CI, -14.9 to -12.6) with semaglutide (P<0.001).",
+   "source": "40353578",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The least-squares mean percent change in weight at week 72 was -20.2% ... with tirzepatide and -13.7% ... with semaglutide (P<0.001)\" in a \"phase 3b, open-label, controlled trial,\" confirming both the figures and statistical significance.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the same trial, tirzepatide also produced greater reductions in waist circumference compared to semaglutide.",
+   "cited_quote": "The least-squares mean change in waist circumference was -18.4 cm (95% CI, -19.6 to -17.2) with tirzepatide and -13.0 cm (95% CI, -14.3 to -11.7) with semaglutide (P<0.001).",
+   "source": "40353578",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The least-squares mean change in waist circumference was -18.4 cm (95% CI, -19.6 to -17.2) with tirzepatide and -13.0 cm (95% CI, -14.3 to -11.7) with semaglutide (P<0.001),\" confirming tirzepatide produced greater reductions in waist circumference.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The SURMOUNT-5 trial concluded that tirzepatide was superior to semaglutide for reduction in body weight and waist circumference.",
+   "cited_quote": "Among participants with obesity but without diabetes, treatment with tirzepatide was superior to treatment with semaglutide with respect to reduction in body weight and waist circumference at week 72.",
+   "source": "40353578",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"treatment with tirzepatide was superior to treatment with semaglutide with respect to reduction in body weight and waist circumference at week 72\" in the SURMOUNT-5 trial conclusions.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A systematic review and meta-analysis of 10 studies found tirzepatide was associated with approximately 4.28 percentage points greater weight reduction than semaglutide.",
+   "cited_quote": "Tirzepatide was associated with greater percentage weight reduction than semaglutide (MD -4.28 percentage points; 95% CI -5.28 to -3.28; p < 0.00001) and greater absolute weight loss (MD -4.43 kg; 95% CI -5.56 to -3.30; p < 0.00001).",
+   "source": "42670242",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Ten studies including 41 381 participants were analysed. Tirzepatide was associated with greater percentage weight reduction than semaglutide (MD -4.28 percentage points; 95% CI -5.28 to -3.28; p < 0.00001)\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The same meta-analysis found tirzepatide was associated with a higher likelihood of achieving ≥10%, ≥15%, and ≥20% weight loss thresholds compared to semaglutide.",
+   "cited_quote": "Tirzepatide was also associated with a higher likelihood of achieving ≥ 10%, ≥ 15% and ≥ 20% weight loss, with no difference at ≥ 5%.",
+   "source": "42670242",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Tirzepatide was also associated with a higher likelihood of achieving ≥ 10%, ≥ 15% and ≥ 20% weight loss, with no difference at ≥ 5%.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "However, serious adverse events were more frequent with tirzepatide than semaglutide in this meta-analysis.",
+   "cited_quote": "There was no significant difference in treatment discontinuation due to adverse events (RR 1.28; p = 0.54), whereas serious adverse events were more frequent with tirzepatide (RR 1.83; p = 0.007).",
+   "source": "42670242",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"serious adverse events were more frequent with tirzepatide (RR 1.83; p = 0.007)\" and reiterates this in the conclusion: \"but with a higher risk of serious adverse events.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A network meta-analysis of 28 RCTs found tirzepatide superior to semaglutide in percentage weight reduction, absolute weight loss, BMI reduction, and waist circumference reduction.",
+   "cited_quote": "Tirzepatide demonstrated superiority over semaglutide in percentage weight reduction (mean difference [MD] 6.10%; 95% CI: 3.64, 8.57), absolute weight loss (MD 4.55 kg; 95% CI: 1.28, 7.83), BMI reduction (MD 1.71 kg/m2; 95% CI: 0.08, 3.34), and waist circumference reduction (MD 2.89 cm; 95% CI: 1.25, 4.53).",
+   "source": "41664890",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A total of 28 RCTs were included\" and \"Tirzepatide demonstrated superiority over semaglutide in percentage weight reduction (mean difference [MD] 6.10%...), absolute weight loss (MD 4.55 kg...), BMI reduction (MD 1.71 kg/m2...), and waist circumference reduction (MD 2.89 cm...).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The network meta-analysis concluded that tirzepatide appeared superior to semaglutide in both body weight reduction and improvement of glycemic indices.",
+   "cited_quote": "In this NMA, tirzepatide appeared to be superior to semaglutide in both body weight reduction and improvement of glycemic indices.",
+   "source": "41664890",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion of the passage states directly: \"tirzepatide appeared to be superior to semaglutide in both body weight reduction and improvement of glycemic indices,\" which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A separate meta-analysis of 12 studies found tirzepatide associated with significantly greater percentage body weight reduction (~4.61%) and absolute weight loss (~4.76 kg) compared to semaglutide.",
+   "cited_quote": "Tirzepatide was associated with significantly greater percentage body weight reduction (MD -4.61 %; 95 % CI: -6.03, -3.20; p < 0.00001; I²=95 %) and absolute weight loss (MD -4.76 kg; 95 % CI: -6.09, -3.42; p < 0.00001; I²=87 %) compared with semaglutide.",
+   "source": "41723034",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Twelve studies met the inclusion criteria. Tirzepatide was associated with significantly greater percentage body weight reduction (MD -4.61 %; 95 % CI: -6.03, -3.20; p < 0.00001) and absolute weight loss (MD -4.76 kg; 95 % CI: -6.09, -3.42; p < 0.00001) compared with semaglutide.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "This meta-analysis also found higher proportions of tirzepatide-treated participants achieved all predefined weight loss thresholds (≥5%, ≥10%, ≥15%, and ≥20%) compared to semaglutide.",
+   "cited_quote": "Higher proportions of participants treated with tirzepatide achieved ≥ 5 % (OR 1.52; 95 % CI: 1.03-2.25; p = 0.04; I²=97 %), ≥ 10 % (OR 2.33; 95 % CI: 1.77-3.07; p < 0.00001; I²=95 %), ≥ 15 % (OR 2.82; 95 % CI: 2.06-3.87; p < 0.00001; I²=96 %), and ≥ 20 % (OR 2.28; 95 % CI: 1.62-3.21; p < 0.00001; I²=93 %) weight loss than with semaglutide.",
+   "source": "41723034",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Higher proportions of participants treated with tirzepatide achieved ≥ 5 % (OR 1.52), ≥ 10 % (OR 2.33), ≥ 15 % (OR 2.82), and ≥ 20 % (OR 2.28) weight loss than with semaglutide,\" covering all four predefined thresholds.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The authors of this meta-analysis noted that tirzepatide may represent a more potent therapeutic option, but further research is needed on long-term outcomes, cost-effectiveness, and safety.",
+   "cited_quote": "These findings suggest tirzepatide may represent a more potent therapeutic option; however, further research is warranted to assess long-term outcomes, cost-effectiveness, and safety across diverse populations.",
+   "source": "41723034",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"these findings suggest tirzepatide may represent a more potent therapeutic option; however, further research is warranted to assess long-term outcomes, cost-effectiveness, and safety across diverse populations.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the head-to-head trial, the most common adverse events in both groups were gastrointestinal and mostly mild to moderate in severity.",
+   "cited_quote": "The most common adverse events in both treatment groups were gastrointestinal, and most were mild to moderate in severity and occurred primarily during dose escalation.",
+   "source": "40353578",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The most common adverse events in both treatment groups were gastrointestinal, and most were mild to moderate in severity and occurred primarily during dose escalation.\"",
+   "confidence": 1.0
+  }
+ ]
+}

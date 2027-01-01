@@ -1,0 +1,85 @@
+{
+ "system": "B",
+ "question_id": "q38",
+ "pmids": [
+  "36181471",
+  "39258838",
+  "32127832",
+  "19853906"
+ ],
+ "answer": "Based on the available evidence, liraglutide does not appear to be clearly effective for weight management (as measured by BMI SDS) in patients with Prader-Willi syndrome (PWS), though it may have some benefit on hyperphagia in adolescents.\n\nA multicenter, 52-week, placebo-controlled trial specifically studying liraglutide in children and adolescents with PWS and obesity found that the primary endpoints were not met. Changes in BMI SDS from baseline were not significantly different between liraglutide and placebo/no treatment in either adolescents or children. However, there was a notable secondary finding: hyperphagia total and drive scores were lower in adolescents treated with liraglutide compared to no treatment at week 52, which the authors suggest warrants further investigation.",
+ "verdicts": [
+  {
+   "claim": "The trial studying liraglutide in PWS patients did not meet its coprimary endpoints of change in BMI SDS at 16 and 52 weeks.",
+   "cited_quote": "Although the coprimary endpoints were not met, changes in hyperphagia total and drive scores in adolescents warrant further studies on liraglutide in this population.",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states \"Although the coprimary endpoints were not met,\" and confirms that \"Change in BMI SDS from baseline to weeks 16 and 52 was not significantly different between treatments in adolescents...and children.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Change in BMI SDS from baseline to weeks 16 and 52 was not significantly different between liraglutide and placebo/no treatment in adolescents with PWS.",
+   "cited_quote": "Change in BMI SDS from baseline to weeks 16 and 52 was not significantly different between treatments in adolescents (estimated treatment difference: -0.07 at week 16 and -0.14 at week 52)",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Change in BMI SDS from baseline to weeks 16 and 52 was not significantly different between treatments in adolescents (estimated treatment difference: -0.07 at week 16 and -0.14 at week 52).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Change in BMI SDS was also not significantly different between treatments in children with PWS.",
+   "cited_quote": "Change in BMI SDS from baseline to weeks 16 and 52 was not significantly different between treatments in...children (-0.06 and -0.07, respectively).",
+   "source": "36181471",
+   "label": "hallucinated_quote",
+   "faithful": false,
+   "located": false,
+   "locate_score": 79.7,
+   "support": "not_found",
+   "rationale": "Cited quote not found in the retrieved source.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Changes in other weight-related parameters between treatments were also not significant in PWS patients.",
+   "cited_quote": "Changes in other weight-related parameters between treatments were not significant.",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Changes in other weight-related parameters between treatments were not significant,\" which directly establishes the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Despite the lack of weight benefit, hyperphagia total and drive scores were lower in adolescents with PWS treated with liraglutide at week 52.",
+   "cited_quote": "At week 52, hyperphagia total and drive scores were lower in adolescents treated with liraglutide vs no treatment.",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"At week 52, hyperphagia total and drive scores were lower in adolescents treated with liraglutide vs no treatment,\" and confirms the lack of weight benefit with \"Change in BMI SDS from baseline to weeks 16 and 52 was not significantly different between treatments in adolescents.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The most common adverse events with liraglutide in PWS patients were gastrointestinal disorders.",
+   "cited_quote": "The most common adverse events with liraglutide were gastrointestinal disorders.",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The most common adverse events with liraglutide were gastrointestinal disorders.\"",
+   "confidence": 1.0
+  }
+ ]
+}

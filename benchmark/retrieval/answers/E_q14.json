@@ -1,0 +1,73 @@
+{
+ "system": "E",
+ "question_id": "q14",
+ "pmids": [
+  "27295427",
+  "30793465",
+  "31725627",
+  "31721979"
+ ],
+ "answer": "Yes, liraglutide reduced cardiovascular mortality in adults with type 2 diabetes. Evidence from the LEADER randomized controlled trial, a subanalysis of the DEVOTE trial, and a systematic review and meta-analysis all consistently demonstrate that liraglutide is associated with significantly lower rates of cardiovascular death compared to placebo or no liraglutide use.",
+ "verdicts": [
+  {
+   "claim": "In the LEADER trial, fewer patients died from cardiovascular causes in the liraglutide group (4.7%) than in the placebo group (6.0%), with a hazard ratio of 0.78 (95% CI, 0.66 to 0.93; P=0.007).",
+   "cited_quote": "Fewer patients died from cardiovascular causes in the liraglutide group (219 patients [4.7%]) than in the placebo group (278 [6.0%]) (hazard ratio, 0.78; 95% CI, 0.66 to 0.93; P=0.007).",
+   "source": "27295427",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Fewer patients died from cardiovascular causes in the liraglutide group (219 patients [4.7%]) than in the placebo group (278 [6.0%]) (hazard ratio, 0.78; 95% CI, 0.66 to 0.93; P=0.007).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The LEADER trial also showed that the rate of death from any cause was lower in the liraglutide group (8.2%) than in the placebo group (9.6%), with a hazard ratio of 0.85 (P=0.02).",
+   "cited_quote": "The rate of death from any cause was lower in the liraglutide group (381 patients [8.2%]) than in the placebo group (447 [9.6%]) (hazard ratio, 0.85; 95% CI, 0.74 to 0.97; P=0.02).",
+   "source": "27295427",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The rate of death from any cause was lower in the liraglutide group (381 patients [8.2%]) than in the placebo group (447 [9.6%]) (hazard ratio, 0.85; 95% CI, 0.74 to 0.97; P=0.02).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In a DEVOTE subanalysis, liraglutide use versus no liraglutide use was associated with a significantly lower hazard rate for all-cause mortality (HR 0.50; 95% CI 0.29–0.88) in patients with type 2 diabetes on basal insulin.",
+   "cited_quote": "Liraglutide use versus no liraglutide use was associated with significantly lower hazard rates for MACE [0.62 (0.41; 0.92)95%CI ] and all-cause mortality [0.50 (0.29; 0.88)95%CI ].",
+   "source": "30793465",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Liraglutide use versus no liraglutide use was associated with significantly lower hazard rates for...all-cause mortality [0.50 (0.29; 0.88)95%CI]\" in patients with type 2 diabetes using basal insulin in the DEVOTE trial.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A systematic review and meta-analysis found that liraglutide treatment was associated with a significantly lower risk of cardiovascular death (RR = 0.77, 95% CI: 0.65–0.91, P = .002) compared to all comparator groups.",
+   "cited_quote": "We found patients in the liraglutide group had a lower risk of major cardiovascular events (MACE) (RR = 0.89, 95% CI: 0.82-0.96, P = .002), acute myocardial infarction (AMI) (RR = 0.85, 95% CI: 0.74-0.99, P = .036), all-cause death (RR = 0.84, 95% CI: 0.74-0.96, P = .009), and cardiovascular death (RR = 0.77, 95% CI: 0.65-0.91, P = .002) than all comparator groups.",
+   "source": "31725627",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"cardiovascular death (RR = 0.77, 95% CI: 0.65-0.91, P = .002) than all comparator groups,\" which exactly matches the claim's figures and comparison group.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A post hoc analysis of the LEADER trial found that liraglutide was associated with a 15.7% relative risk reduction in total MACE (first and recurrent events) compared with placebo.",
+   "cited_quote": "Liraglutide was associated with a 15.7% relative risk reduction in total MACE (hazard ratio [HR], 0.84; 95% CI, 0.76-0.93) and a 13.4% reduction in total expanded MACE (HR, 0.87; 95% CI, 0.81-0.93) compared with placebo.",
+   "source": "31721979",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Liraglutide was associated with a 15.7% relative risk reduction in total MACE (hazard ratio [HR], 0.84; 95% CI, 0.76-0.93)\" in a \"post hoc analysis of the Liraglutide Effect and Action in Diabetes: Evaluation of Cardiovascular Outcome Results (LEADER) randomized, double-blind, clinical trial,\" with total MACE defined as \"first and recurrent events.\"",
+   "confidence": 1.0
+  }
+ ]
+}

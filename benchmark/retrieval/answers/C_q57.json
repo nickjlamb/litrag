@@ -1,0 +1,12 @@
+{
+ "system": "C",
+ "question_id": "q57",
+ "pmids": [
+  "28748377",
+  "31422062",
+  "21584276",
+  "40962119"
+ ],
+ "answer": "The provided passages do not contain any information about GLP-1 receptor agonists and glaucoma risk. The passages address microvascular complications (nephropathy and retinopathy), cardiovascular outcomes, mortality, kidney outcomes, and the risk of non-arteritic anterior ischemic optic neuropathy (NAION) associated with GLP-1 receptor agonists — but glaucoma is not mentioned or studied in any of them. Therefore, this question cannot be answered based on the available passages.",
+ "verdicts": []
+}

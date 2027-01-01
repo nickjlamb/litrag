@@ -1,0 +1,86 @@
+{
+ "B": {
+  "questions": 58,
+  "claims": 339,
+  "faithful_claims": 317,
+  "fabricated_quotes": 5,
+  "labels": {
+   "supported": 317,
+   "unsupported": 17,
+   "hallucinated_quote": 5
+  },
+  "answers_with_an_unfaithful_claim": 16,
+  "answerable": 50,
+  "grounded_answers": 43,
+  "answerable_declined": [
+   "q10",
+   "q11",
+   "q31"
+  ],
+  "unanswerable": 8,
+  "unanswerable_declined": [
+   "q51",
+   "q52",
+   "q53",
+   "q56",
+   "q57",
+   "q58",
+   "q59",
+   "q60"
+  ]
+ },
+ "C": {
+  "questions": 58,
+  "claims": 336,
+  "faithful_claims": 325,
+  "fabricated_quotes": 2,
+  "labels": {
+   "supported": 325,
+   "unsupported": 9,
+   "hallucinated_quote": 2
+  },
+  "answers_with_an_unfaithful_claim": 9,
+  "answerable": 50,
+  "grounded_answers": 44,
+  "answerable_declined": [
+   "q10",
+   "q26"
+  ],
+  "unanswerable": 8,
+  "unanswerable_declined": [
+   "q51",
+   "q52",
+   "q53",
+   "q56",
+   "q57",
+   "q58",
+   "q59",
+   "q60"
+  ]
+ },
+ "E": {
+  "questions": 58,
+  "claims": 416,
+  "faithful_claims": 407,
+  "fabricated_quotes": 2,
+  "labels": {
+   "supported": 407,
+   "unsupported": 7,
+   "hallucinated_quote": 2
+  },
+  "answers_with_an_unfaithful_claim": 7,
+  "answerable": 50,
+  "grounded_answers": 50,
+  "answerable_declined": [],
+  "unanswerable": 8,
+  "unanswerable_declined": [
+   "q51",
+   "q52",
+   "q53",
+   "q56",
+   "q57",
+   "q58",
+   "q59"
+  ]
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "system": "E",
+ "question_id": "q42",
+ "pmids": [
+  "31189520",
+  "30903796",
+  "33318068",
+  "38985161"
+ ],
+ "answer": "Yes, oral semaglutide is generally better than sitagliptin at lowering HbA1c, as demonstrated across multiple Phase 3 clinical trials (PIONEER 3, PIONEER 7, PIONEER 12, and the PIONEER 7 extension). At effective doses (7 mg and 14 mg), oral semaglutide consistently produced significantly greater reductions in HbA1c compared to sitagliptin 100 mg. The 3 mg dose showed mixed results — it was superior to sitagliptin in the PIONEER 12 trial but failed to demonstrate non-inferiority in PIONEER 3. Long-term data from the PIONEER 7 extension also confirmed that switching from sitagliptin to oral semaglutide helped more patients achieve HbA1c targets.",
+ "verdicts": [
+  {
+   "claim": "In PIONEER 7, a significantly greater proportion of participants achieved HbA1c <7% with oral semaglutide (flexible dose) than with sitagliptin (58% vs 25%).",
+   "cited_quote": "a greater proportion of participants achieved an HbA1c of less than 7% with oral semaglutide than did with sitagliptin (treatment policy estimand: 58% [134 of 230] vs 25% [60 of 238])",
+   "source": "31189520",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 99.5,
+   "support": "supports",
+   "rationale": "The passage directly states: \"a greater proportion of participants achieved an HbA1c of less than 7% with oral semaglutide than did with sitagliptin (treatment policy estimand: 58% [134 of 230] vs 25% [60 of 238])\" with an odds ratio of 4.40 and p<0.0001, confirming statistical significance.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In PIONEER 7, the odds of achieving HbA1c <7% were significantly better with oral semaglutide than sitagliptin (OR 4.40, p<0.0001).",
+   "cited_quote": "The odds of achieving an HbA1c of less than 7% was significantly better with oral semaglutide than sitagliptin (treatment policy estimand: odds ratio [OR] 4·40, 95% CI 2·89-6·70, p<0·0001)",
+   "source": "31189520",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 99.5,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The odds of achieving an HbA1c of less than 7% was significantly better with oral semaglutide than sitagliptin (treatment policy estimand: odds ratio [OR] 4·40, 95% CI 2·89-6·70, p<0·0001).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In PIONEER 3, oral semaglutide 7 mg/d and 14 mg/d significantly reduced HbA1c compared with sitagliptin at week 26.",
+   "cited_quote": "Semaglutide, 7 and 14 mg/d, compared with sitagliptin, significantly reduced HbA1c (differences, -0.3% [95% CI, -0.4% to -0.1%] and -0.5% [95% CI, -0.6% to -0.4%], respectively; P < .001 for both)",
+   "source": "30903796",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide, 7 and 14 mg/d, compared with sitagliptin, significantly reduced HbA1c (differences, -0.3% [95% CI, -0.4% to -0.1%] and -0.5% [95% CI, -0.6% to -0.4%], respectively; P < .001 for both)...from baseline to week 26.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In PIONEER 3, the 3 mg/d dose of oral semaglutide failed to demonstrate non-inferiority to sitagliptin with respect to HbA1c.",
+   "cited_quote": "Noninferiority of semaglutide, 3 mg/d, with respect to HbA1c was not demonstrated.",
+   "source": "30903796",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states: \"Noninferiority of semaglutide, 3 mg/d, with respect to HbA1c was not demonstrated,\" directly confirming the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In PIONEER 3, week 78 reductions in HbA1c were statistically significantly greater with semaglutide 14 mg/d vs sitagliptin.",
+   "cited_quote": "Week 78 reductions in both end points were statistically significantly greater with semaglutide, 14 mg/d, vs sitagliptin.",
+   "source": "30903796",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states: \"Week 78 reductions in both end points were statistically significantly greater with semaglutide, 14 mg/d, vs sitagliptin,\" where \"both end points\" refers to HbA1c and body weight.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In the PIONEER 7 long-term extension, more patients achieved HbA1c <7.0% after switching from sitagliptin to oral semaglutide (52.6%) than those who continued sitagliptin (28.6%).",
+   "cited_quote": "More patients achieved HbA1c <7.0% with oral semaglutide (52.6%) than sitagliptin (28.6%; p=0.0011)",
+   "source": "33318068",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"More patients achieved HbA1c <7.0% with oral semaglutide (52.6%) than sitagliptin (28.6%; p=0.0011)\" in the switch part of the extension.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In PIONEER 12, all three doses of oral semaglutide (3 mg, 7 mg, and 14 mg) produced significantly greater reductions in HbA1c from baseline to week 26 compared to sitagliptin 100 mg.",
+   "cited_quote": "Significantly greater reductions in HbA1c from baseline to week 26 were reported for all doses of oral semaglutide vs sitagliptin 100 mg.",
+   "source": "38985161",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Significantly greater reductions in HbA1c from baseline to week 26 were reported for all doses of oral semaglutide vs sitagliptin 100 mg,\" with specific ETDs provided for 3 mg, 7 mg, and 14 mg doses.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In PIONEER 12, the estimated treatment differences in HbA1c for oral semaglutide 3 mg, 7 mg, and 14 mg vs sitagliptin were -0.2, -0.7, and -1.0 percentage points, respectively.",
+   "cited_quote": "The corresponding ETDs (95% CI) in percentage points vs sitagliptin 100 mg were -0.2 (-0.3, -0.1), -0.7 (-0.8, -0.6) and -1.0 (-1.1, -0.8), respectively.",
+   "source": "38985161",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states: \"The corresponding ETDs (95% CI) in percentage points vs sitagliptin 100 mg were -0.2 (-0.3, -0.1), -0.7 (-0.8, -0.6) and -1.0 (-1.1, -0.8), respectively\" for oral semaglutide 3 mg, 7 mg, and 14 mg.",
+   "confidence": 1.0
+  }
+ ]
+}

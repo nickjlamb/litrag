@@ -1,0 +1,85 @@
+{
+ "system": "C",
+ "question_id": "q25",
+ "pmids": [
+  "33782047",
+  "38537918",
+  "43168005",
+  "36027570"
+ ],
+ "answer": "Yes, dapagliflozin improves clinical outcomes in patients with heart failure and reduced ejection fraction (HFrEF). Evidence from multiple studies demonstrates benefits across several key outcomes:\n\n1. **Reduction in cardiovascular death and heart failure hospitalization**: In the DAPA-HF trial, patients on dapagliflozin lost significantly fewer days to cardiovascular death and heart failure hospitalization compared to placebo over 360 days.\n\n2. **Reduction in all-cause death and hospitalization**: Dapagliflozin also reduced days lost to death and hospitalization from all causes compared to placebo.\n\n3. **Improved health-related quality of life (HRQoL)**: A randomized controlled trial found that dapagliflozin led to significantly greater improvement in quality of life scores compared to conventional therapy alone.\n\n4. **Reduced mortality**: The same RCT showed lower mortality in the dapagliflozin group compared to the control group.\n\n5. **Cumulative benefit over time**: The benefit of dapagliflozin in reducing days of full health lost increased progressively over the first year of treatment.",
+ "verdicts": [
+  {
+   "claim": "In the DAPA-HF trial, patients in the dapagliflozin group lost significantly fewer days through cardiovascular death and heart failure hospitalization compared to the placebo group over 360 days.",
+   "cited_quote": "Over 360 days, patients in the dapagliflozin group (n = 2,127) lost 10.6 ± 1.0 (2.9%) of potential follow-up days through cardiovascular death and heart failure hospitalization, compared with 14.4 ± 1.0 days (4.0%) in the placebo group (n = 2,108)",
+   "source": "38537918",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"patients in the dapagliflozin group (n = 2,127) lost 10.6 ± 1.0 (2.9%) of potential follow-up days through cardiovascular death and heart failure hospitalization, compared with 14.4 ± 1.0 days (4.0%) in the placebo group,\" with a between-treatment difference of \"-3.8 days [95% CI: -6.6 to -1.0 days]\" over 360 days, confirming significantly fewer days lost in the dapagliflozin group.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Dapagliflozin also reduced days lost to death and hospitalization from all causes compared to placebo.",
+   "cited_quote": "Patients receiving dapagliflozin also had fewer days lost to death and hospitalization from all causes vs placebo (15.5 ± 1.1 days [4.3%] vs 20.3 ± 1.1 days [5.6%])",
+   "source": "38537918",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Patients receiving dapagliflozin also had fewer days lost to death and hospitalization from all causes vs placebo (15.5 ± 1.1 days [4.3%] vs 20.3 ± 1.1 days [5.6%]).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The benefit of dapagliflozin in reducing days of full health lost increased over time during the first year.",
+   "cited_quote": "Dapagliflozin reduced the total days of potential full health lost due to death, hospitalizations, and impaired well-being, and this benefit increased over time during the first year.",
+   "source": "38537918",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the conclusions: \"Dapagliflozin reduced the total days of potential full health lost due to death, hospitalizations, and impaired well-being, and this benefit increased over time during the first year.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In a randomized controlled trial, dapagliflozin led to significantly greater improvement in health-related quality of life compared to conventional therapy alone in HFrEF patients.",
+   "cited_quote": "Both the groups showed improvement post-intervention, but group B had significantly more improvement in quality of life (p=0.048) and overall summary scores (p=0.037)",
+   "source": "43168005",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states that \"group B had significantly more improvement in quality of life (p=0.048) and overall summary scores (p=0.037),\" where group B received dapagliflozin in addition to conventional therapy, compared to group A which received conventional therapy alone.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Dapagliflozin was associated with lower mortality compared to the control group in HFrEF patients.",
+   "cited_quote": "Mortality was lower in group B 2(2.4%) than in group A 5(5.9%)",
+   "source": "43168005",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Mortality was lower in group B 2(2.4%) than in group A 5(5.9%)\" where group B received dapagliflozin in addition to conventional therapy, confirming lower mortality in the dapagliflozin group compared to the control group in HFrEF patients.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Dapagliflozin led to marked improvement in health-related quality of life and reduced mortality in chronic heart failure with reduced ejection fraction patients.",
+   "cited_quote": "Dapagliflozin led to marked improvement in health-related quality of life and reduced mortality in chronic heart failure with reduced ejection fraction patients.",
+   "source": "43168005",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage's conclusions section directly states: \"Dapagliflozin led to marked improvement in health-related quality of life and reduced mortality in chronic heart failure with reduced ejection fraction patients,\" which is verbatim identical to the claim, and is further supported by the results showing significantly better quality of life scores (p=0.048, p=0.037) and lower mortality in group B (2.4%) vs group A (5.9%).",
+   "confidence": 1.0
+  }
+ ]
+}

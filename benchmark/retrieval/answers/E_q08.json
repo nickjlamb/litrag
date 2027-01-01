@@ -1,0 +1,121 @@
+{
+ "system": "E",
+ "question_id": "q08",
+ "pmids": [
+  "33625476",
+  "33567185",
+  "33667417",
+  "40961953"
+ ],
+ "answer": "Once-weekly subcutaneous semaglutide 2.4 mg, used as an adjunct to intensive behavioral therapy, achieves substantial weight loss compared to placebo:\n\n1. **STEP 1 trial** (semaglutide + lifestyle intervention, no diabetes): The mean change in body weight from baseline to week 68 was -14.9% in the semaglutide group compared with -2.4% with placebo (an estimated treatment difference of -12.4 percentage points). In absolute terms, this corresponded to -15.3 kg vs -2.6 kg. Additionally, 86.4% of semaglutide participants achieved ≥5% weight loss, 69.1% achieved ≥10%, and 50.5% achieved ≥15%.\n\n2. **STEP 3 trial** (semaglutide + intensive behavioral therapy with initial low-calorie diet, no diabetes): At week 68, the estimated mean body weight change from baseline was -16.0% for semaglutide vs -5.7% for placebo (a difference of -10.3 percentage points). Some 86.6% of semaglutide participants lost ≥5% of baseline body weight, 75.3% lost ≥10%, and 55.8% lost ≥15%.\n\nIn both trials, gastrointestinal adverse events were more common with semaglutide than placebo, though they were generally transient and mild-to-moderate in severity.",
+ "verdicts": [
+  {
+   "claim": "In the STEP 1 trial, the mean change in body weight from baseline to week 68 was -14.9% in the semaglutide group compared with -2.4% with placebo, for an estimated treatment difference of -12.4 percentage points.",
+   "cited_quote": "The mean change in body weight from baseline to week 68 was -14.9% in the semaglutide group as compared with -2.4% with placebo, for an estimated treatment difference of -12.4 percentage points (95% confidence interval [CI], -13.4 to -11.5; P<0.001).",
+   "source": "33567185",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean change in body weight from baseline to week 68 was -14.9% in the semaglutide group as compared with -2.4% with placebo, for an estimated treatment difference of -12.4 percentage points.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP 1 trial, the absolute weight change was -15.3 kg in the semaglutide group compared with -2.6 kg in the placebo group.",
+   "cited_quote": "The change in body weight from baseline to week 68 was -15.3 kg in the semaglutide group as compared with -2.6 kg in the placebo group (estimated treatment difference, -12.7 kg; 95% CI, -13.7 to -11.7).",
+   "source": "33567185",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The change in body weight from baseline to week 68 was -15.3 kg in the semaglutide group as compared with -2.6 kg in the placebo group.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP 1 trial, 86.4% of semaglutide participants achieved ≥5% weight loss, 69.1% achieved ≥10%, and 50.5% achieved ≥15% at week 68.",
+   "cited_quote": "More participants in the semaglutide group than in the placebo group achieved weight reductions of 5% or more (1047 participants [86.4%] vs. 182 [31.5%]), 10% or more (838 [69.1%] vs. 69 [12.0%]), and 15% or more (612 [50.5%] vs. 28 [4.9%]) at week 68 (P<0.001 for all three comparisons of odds).",
+   "source": "33567185",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"More participants in the semaglutide group than in the placebo group achieved weight reductions of 5% or more (1047 participants [86.4%] vs. 182 [31.5%]), 10% or more (838 [69.1%] vs. 69 [12.0%]), and 15% or more (612 [50.5%] vs. 28 [4.9%]) at week 68.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP 3 trial, at week 68, the estimated mean body weight change from baseline was -16.0% for semaglutide vs -5.7% for placebo, a difference of -10.3 percentage points.",
+   "cited_quote": "At week 68, the estimated mean body weight change from baseline was -16.0% for semaglutide vs -5.7% for placebo (difference, -10.3 percentage points [95% CI, -12.0 to -8.6]; P < .001).",
+   "source": "33625476",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"At week 68, the estimated mean body weight change from baseline was -16.0% for semaglutide vs -5.7% for placebo (difference, -10.3 percentage points [95% CI, -12.0 to -8.6]; P < .001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP 3 trial, 86.6% of semaglutide participants lost ≥5% of baseline body weight, compared with 47.6% in the placebo group.",
+   "cited_quote": "More participants treated with semaglutide vs placebo lost at least 5% of baseline body weight (86.6% vs 47.6%, respectively; P < .001).",
+   "source": "33625476",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"More participants treated with semaglutide vs placebo lost at least 5% of baseline body weight (86.6% vs 47.6%, respectively; P < .001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP 3 trial, 75.3% of semaglutide participants achieved ≥10% weight loss and 55.8% achieved ≥15% weight loss, compared with 27.0% and 13.2% in the placebo group, respectively.",
+   "cited_quote": "A higher proportion of participants in the semaglutide vs placebo group achieved weight losses of at least 10% or 15% (75.3% vs 27.0% and 55.8% vs 13.2%, respectively; P < .001).",
+   "source": "33625476",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A higher proportion of participants in the semaglutide vs placebo group achieved weight losses of at least 10% or 15% (75.3% vs 27.0% and 55.8% vs 13.2%, respectively; P < .001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP 3 trial, semaglutide was used as an adjunct to intensive behavioral therapy with an initial low-calorie diet, involving 30 counseling visits over 68 weeks.",
+   "cited_quote": "both combined with a low-calorie diet for the first 8 weeks and intensive behavioral therapy (ie, 30 counseling visits) during 68 weeks.",
+   "source": "33625476",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"both combined with a low-calorie diet for the first 8 weeks and intensive behavioral therapy (ie, 30 counseling visits) during 68 weeks,\" confirming semaglutide was used as an adjunct to intensive behavioral therapy with an initial low-calorie diet involving 30 counseling visits over 68 weeks.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP 1 trial, nausea and diarrhea were the most common adverse events with semaglutide, typically transient and mild-to-moderate in severity.",
+   "cited_quote": "Nausea and diarrhea were the most common adverse events with semaglutide; they were typically transient and mild-to-moderate in severity and subsided with time.",
+   "source": "33567185",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Nausea and diarrhea were the most common adverse events with semaglutide; they were typically transient and mild-to-moderate in severity and subsided with time.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP 3 trial, gastrointestinal adverse events were more frequent with semaglutide (82.8%) vs placebo (63.2%), and treatment was discontinued due to these events in 3.4% of semaglutide participants vs 0% of placebo participants.",
+   "cited_quote": "Gastrointestinal adverse events were more frequent with semaglutide (82.8%) vs placebo (63.2%). Treatment was discontinued owing to these events in 3.4% of semaglutide participants vs 0% of placebo participants.",
+   "source": "33625476",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Gastrointestinal adverse events were more frequent with semaglutide (82.8%) vs placebo (63.2%). Treatment was discontinued owing to these events in 3.4% of semaglutide participants vs 0% of placebo participants.\"",
+   "confidence": 1.0
+  }
+ ]
+}

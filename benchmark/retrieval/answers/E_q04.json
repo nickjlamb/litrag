@@ -1,0 +1,61 @@
+{
+ "system": "E",
+ "question_id": "q04",
+ "pmids": [
+  "38819983",
+  "35658024",
+  "37385275",
+  "40490415"
+ ],
+ "answer": "The mean weight loss achieved with tirzepatide 15 mg in adults with obesity varied across trials and populations:\n\n1. **SURMOUNT-1 (general obesity, no diabetes, 72 weeks):** A mean weight reduction of **-20.9%** was observed.\n2. **SURMOUNT-CN (Chinese adults with obesity, no diabetes, 52 weeks):** A mean weight reduction of **-17.5%** was observed.\n3. **SURMOUNT-2 (adults with obesity and type 2 diabetes, 72 weeks):** A mean weight reduction of **-14.7%** was observed.\n4. **SURMOUNT-2 Japanese subpopulation (adults with obesity and type 2 diabetes, 72 weeks):** A mean weight reduction of **-10.2%** was observed.",
+ "verdicts": [
+  {
+   "claim": "In the SURMOUNT-1 trial (72 weeks, adults with obesity without diabetes), tirzepatide 15 mg achieved a mean percentage change in weight of -20.9%.",
+   "cited_quote": "The mean percentage change in weight at week 72 was -15.0% (95% confidence interval [CI], -15.9 to -14.2) with 5-mg weekly doses of tirzepatide, -19.5% (95% CI, -20.4 to -18.5) with 10-mg doses, and -20.9% (95% CI, -21.8 to -19.9) with 15-mg doses and -3.1% (95% CI, -4.3 to -1.9) with placebo",
+   "source": "35658024",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean percentage change in weight at week 72 was... -20.9% (95% CI, -21.8 to -19.9) with 15-mg doses,\" in the context of the SURMOUNT-1 trial involving adults with obesity excluding diabetes over 72 weeks.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the SURMOUNT-CN trial (52 weeks, Chinese adults with obesity without diabetes), tirzepatide 15 mg achieved a mean body weight change of -17.5%.",
+   "cited_quote": "The mean change in body weight at week 52 was -13.6% (95% CI, -15.8% to -11.4%) with tirzepatide 10 mg, -17.5% (95% CI, -19.7% to -15.3%) with tirzepatide 15 mg, and -2.3% with placebo",
+   "source": "38819983",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean change in body weight at week 52 was... -17.5% (95% CI, -19.7% to -15.3%) with tirzepatide 15 mg,\" in a 52-week trial of Chinese adults with obesity or overweight excluding diabetes.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In the SURMOUNT-2 trial (72 weeks, adults with obesity and type 2 diabetes), tirzepatide 15 mg achieved a least-squares mean change in bodyweight of -14.7%.",
+   "cited_quote": "Least-squares mean change in bodyweight at week 72 with tirzepatide 10 mg and 15 mg was -12·8% (SE 0·6) and -14·7% (0·5), respectively, and -3·2% (0·5) with placebo",
+   "source": "37385275",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Least-squares mean change in bodyweight at week 72 with tirzepatide 10 mg and 15 mg was -12·8% (SE 0·6) and -14·7% (0·5), respectively,\" confirming the claimed -14.7% for tirzepatide 15 mg in this 72-week trial in adults with obesity and type 2 diabetes.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In the Japanese subpopulation of SURMOUNT-2 (adults with obesity and type 2 diabetes), tirzepatide 15 mg achieved a mean percent change in body weight of -10.2%.",
+   "cited_quote": "The mean percent change (standard error) in body weight from baseline to week 72 was statistically significantly greater for both tirzepatide 10 mg (p = 0.001) and 15 mg (p = 0.013) compared with placebo: -12.4% (1.8%) and -10.2% (1.8%), respectively, compared with -3.5% (1.8%)",
+   "source": "40490415",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean percent change (standard error) in body weight from baseline to week 72 was statistically significantly greater for both tirzepatide 10 mg (p = 0.001) and 15 mg (p = 0.013) compared with placebo: -12.4% (1.8%) and -10.2% (1.8%), respectively,\" confirming that tirzepatide 15 mg achieved a mean percent change in body weight of -10.2%.",
+   "confidence": 1.0
+  }
+ ]
+}

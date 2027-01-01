@@ -1,0 +1,73 @@
+{
+ "system": "E",
+ "question_id": "q09",
+ "pmids": [
+  "33667417",
+  "39089293",
+  "39824696",
+  "40961953"
+ ],
+ "answer": "Based on the provided clinical trial data, people with type 2 diabetes lose approximately 9.6% of their body weight on semaglutide 2.4 mg once weekly over 68 weeks, compared to 3.4% with placebo (a treatment difference of -6.2 percentage points). Additionally, about 68.8% of patients on semaglutide 2.4 mg achieved at least a 5% weight reduction. In a newer trial (STEP UP T2D) using semaglutide 2.4 mg as a comparator arm over 72 weeks, a similar magnitude of weight loss was observed. In an East Asian subgroup (STEP 6), the estimated mean change in body weight with semaglutide 2.4 mg ranged from -9.40% to -16.42% across subgroups.",
+ "verdicts": [
+  {
+   "claim": "In adults with overweight or obesity and type 2 diabetes, semaglutide 2.4 mg once weekly led to an estimated mean body weight change of -9.6% from baseline to week 68, compared to -3.4% with placebo.",
+   "cited_quote": "Estimated change in mean bodyweight from baseline to week 68 was -9·6% (SE 0·4) with semaglutide 2·4 mg vs -3·4% (0·4) with placebo.",
+   "source": "33667417",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Estimated change in mean bodyweight from baseline to week 68 was -9·6% (SE 0·4) with semaglutide 2·4 mg vs -3·4% (0·4) with placebo,\" which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The estimated treatment difference for semaglutide 2.4 mg versus placebo in patients with type 2 diabetes was -6.2 percentage points.",
+   "cited_quote": "Estimated treatment difference for semaglutide 2·4 mg versus placebo was -6·2 percentage points (95% CI -7·3 to -5·2; p<0·0001).",
+   "source": "33667417",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Estimated treatment difference for semaglutide 2·4 mg versus placebo was -6·2 percentage points (95% CI -7·3 to -5·2; p<0·0001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Approximately 68.8% of patients with type 2 diabetes on semaglutide 2.4 mg achieved a weight reduction of at least 5% at week 68, compared to 28.5% on placebo.",
+   "cited_quote": "At week 68, more patients on semaglutide 2·4 mg than on placebo achieved weight reductions of at least 5% (267 [68·8%] of 388 vs 107 [28·5%] of 376; odds ratio 4·88, 95% CI 3·58 to 6·64; p<0·0001).",
+   "source": "33667417",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"more patients on semaglutide 2·4 mg than on placebo achieved weight reductions of at least 5% (267 [68·8%] of 388 vs 107 [28·5%] of 376)\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP UP T2D trial, semaglutide 2.4 mg was used as a comparator arm in adults with obesity and type 2 diabetes over 72 weeks, with semaglutide 7.2 mg leading to greater reductions than 2.4 mg.",
+   "cited_quote": "Semaglutide 2·4 mg is approved for weight management in adults with obesity or overweight in the presence of at least one obesity-related complication; however, many people with obesity and type 2 diabetes do not reach their bodyweight reduction goals with this dose.",
+   "source": "40961953",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage confirms semaglutide 2.4 mg was used as a comparator arm over 72 weeks, but the primary efficacy comparisons reported are between semaglutide 7.2 mg and placebo, not between the two semaglutide doses. The passage states \"Compared with placebo, semaglutide 7·2 mg led to greater reductions in mean bodyweight (-13·2% vs -3·9%)\" but does not directly report a statistical comparison of 7.2 mg vs 2.4 mg for bodyweight reduction, so the claim that 7.2 mg led to \"greater reductions than 2.4 mg\" is not directly established by the passage.",
+   "confidence": 0.75
+  },
+  {
+   "claim": "In an East Asian population (STEP 6), which included a subset of Japanese participants with type 2 diabetes, the estimated mean change in body weight with semaglutide 2.4 mg ranged from -9.40% to -16.42% across all subgroups.",
+   "cited_quote": "the estimated mean change in BW was clinically relevant across all subgroups for semaglutide 2.4 mg, ranging from -9.40 % to -16.42 %.",
+   "source": "39824696",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"the estimated mean change in BW was clinically relevant across all subgroups for semaglutide 2.4 mg, ranging from -9.40 % to -16.42 %\" and confirms the study included \"Japanese and Korean adults\" with \"A subset of Japanese participants with type 2 diabetes (T2D) was also included.\"",
+   "confidence": 1.0
+  }
+ ]
+}

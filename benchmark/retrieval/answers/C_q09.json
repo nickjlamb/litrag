@@ -1,0 +1,85 @@
+{
+ "system": "C",
+ "question_id": "q09",
+ "pmids": [
+  "36121652",
+  "39609879",
+  "40550013",
+  "42575111"
+ ],
+ "answer": "Based on the provided passages, people with type 2 diabetes tend to lose somewhat less weight on semaglutide than those without diabetes, though the magnitude varies by study context:\n\n1. **Retrospective cohort study (PMID 36121652):** Patients with type 2 diabetes lost a mean of 3.9% of body weight at 3 months and 7.2% at 6 months on semaglutide (1.7 mg or 2.4 mg weekly), compared to 6.3% and 11.8% respectively in those without type 2 diabetes.\n\n2. **Post hoc analysis in MASLD/MASH patients (PMID 39609879):** In patients with metabolic liver disease, the estimated treatment difference with semaglutide versus placebo was -10.2 kg (-10.8%) for those with type 2 diabetes, which was not statistically significantly different from those without diabetes (-11.6 kg, -13.1%).\n\n3. **STEP 12 trial in Chinese adults (PMID 42575111):** The overall bodyweight reduction with semaglutide 2.4 mg was -12.1% versus -2.2% with placebo (estimated treatment difference of -9.9 percentage points), in a population that included participants with and without type 2 diabetes (19.4% had type 2 diabetes), though results were not broken down separately by diabetes status.\n\nIn summary, people with type 2 diabetes on semaglutide 2.4 mg can expect roughly 7–11% body weight loss, which is generally somewhat lower than in people without type 2 diabetes, though in some MASLD/MASH populations the difference is not statistically significant.",
+ "verdicts": [
+  {
+   "claim": "Patients with type 2 diabetes lost a mean of 3.9% of body weight at 3 months on semaglutide (1.7 mg or 2.4 mg weekly).",
+   "cited_quote": "Patients with type 2 diabetes had a lower mean (SD) percentage weight loss at 3 and 6 months compared with those without type 2 diabetes: 3.9% (3.1%) vs 6.3% (3.7%) at 3 months (P = .001)",
+   "source": "36121652",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Patients with type 2 diabetes had a lower mean (SD) percentage weight loss at 3 and 6 months compared with those without type 2 diabetes: 3.9% (3.1%) vs 6.3% (3.7%) at 3 months.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Patients with type 2 diabetes lost a mean of 7.2% of body weight at 6 months on semaglutide (1.7 mg or 2.4 mg weekly).",
+   "cited_quote": "7.2% (6.3%) vs 11.8% (5.3%) at 6 months (P = .005)",
+   "source": "36121652",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Patients with type 2 diabetes had a lower mean (SD) percentage weight loss at...6 months compared with those without type 2 diabetes:...7.2% (6.3%)...at 6 months.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In patients with MASLD/MASH and type 2 diabetes, the estimated treatment difference with semaglutide versus placebo was -10.2 kg (-10.8%).",
+   "cited_quote": "estimated treatment differences with semaglutide versus placebo were similar overall for people with type 2 diabetes (-10.2 kg; -10.8%), pre-type 2 diabetes (-9.8 kg; -10.2%) and no diabetes (-11.6 kg; -13.1%)",
+   "source": "39609879",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"estimated treatment differences with semaglutide versus placebo were similar overall for people with type 2 diabetes (-10.2 kg; -10.8%)\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In MASLD/MASH patients, differences in weight loss between those with and without type 2 diabetes were not statistically significant.",
+   "cited_quote": "Differences between groups were not statistically significant (p > 0.50 for all)",
+   "source": "39609879",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Differences between groups were not statistically significant (p > 0.50 for all)\" when comparing weight loss between people with type 2 diabetes, pre-type 2 diabetes, and no diabetes in MASLD/MASH patients receiving semaglutide.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the STEP 12 trial of Chinese adults (19.4% of whom had type 2 diabetes), semaglutide 2.4 mg produced an overall bodyweight reduction of -12.1% versus -2.2% with placebo.",
+   "cited_quote": "Bodyweight reduction was greater with semaglutide versus placebo (-12·1% [SE 0·6] vs -2·2% [0·8]; estimated treatment difference -9·9 percentage points [95% CI -11·8 to -8·0]; p<0·0001)",
+   "source": "42575111",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"47 (19·4%) participants had type 2 diabetes\" and \"Bodyweight reduction was greater with semaglutide versus placebo (-12·1% [SE 0·6] vs -2·2% [0·8])\", confirming all elements of the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Weight loss mediated by GLP-1 analogues like semaglutide is generally lower in patients with type 2 diabetes versus those without.",
+   "cited_quote": "Weight loss mediated by glucagon-like peptide-1 (GLP-1) analogues is lower in patients with type 2 diabetes versus those without.",
+   "source": "39609879",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage opens by stating \"Weight loss mediated by glucagon-like peptide-1 (GLP-1) analogues is lower in patients with type 2 diabetes versus those without,\" which directly supports the general claim. However, the study's own findings show that in MASLD/MASH patients specifically, weight loss was \"similar...regardless of type 2 diabetes status,\" partially qualifying the general statement.",
+   "confidence": 0.75
+  }
+ ]
+}

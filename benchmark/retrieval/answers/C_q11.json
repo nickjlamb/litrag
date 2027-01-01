@@ -1,0 +1,73 @@
+{
+ "system": "C",
+ "question_id": "q11",
+ "pmids": [
+  "41161687",
+  "40747302",
+  "43195834",
+  "37840095"
+ ],
+ "answer": "Yes, tirzepatide produces substantial additional weight loss following an intensive lifestyle intervention. The SURMOUNT-3 phase 3 trial demonstrated that adults with overweight or obesity (without diabetes) who had already achieved ≥5% weight reduction through a 12-week intensive lifestyle intervention experienced significantly greater additional weight loss when subsequently treated with tirzepatide compared to placebo. Specifically, tirzepatide led to an additional mean weight change of -18.4% from randomization, versus +2.5% with placebo, for an estimated treatment difference of -20.8 percentage points. Furthermore, 87.5% of tirzepatide-treated participants achieved an additional ≥5% weight reduction, compared to only 16.5% with placebo. The most common adverse events were gastrointestinal in nature and were generally mild to moderate in severity.",
+ "verdicts": [
+  {
+   "claim": "The SURMOUNT-3 trial randomized adults with overweight or obesity (excluding diabetes) who had already achieved ≥5% weight reduction after a 12-week intensive lifestyle intervention to tirzepatide or placebo for 72 weeks.",
+   "cited_quote": "This double-blind, placebo-controlled trial randomized (1:1) adults with body mass index ≥30 or ≥27 kg/m2 and at least one obesity-related complication (excluding diabetes), who achieved ≥5.0% weight reduction after a 12-week intensive lifestyle intervention, to tirzepatide maximum tolerated dose (10 or 15 mg) or placebo once weekly for 72 weeks (n = 579).",
+   "source": "37840095",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"randomized (1:1) adults with body mass index ≥30 or ≥27 kg/m2 and at least one obesity-related complication (excluding diabetes), who achieved ≥5.0% weight reduction after a 12-week intensive lifestyle intervention, to tirzepatide maximum tolerated dose (10 or 15 mg) or placebo once weekly for 72 weeks.\"",
+   "confidence": 0.95
+  },
+  {
+   "claim": "Tirzepatide resulted in an additional mean weight change of -18.4% from randomization, compared to +2.5% with placebo, yielding an estimated treatment difference of -20.8 percentage points.",
+   "cited_quote": "The coprimary endpoint of additional mean per cent weight change from randomization to week 72 was met with changes of -18.4% (standard error (s.e.) 0.7) with tirzepatide and 2.5% (s.e. 1.0) with placebo (estimated treatment difference -20.8 percentage points (95% confidence interval (CI) -23.2%, -18.5%; P < 0.001).",
+   "source": "37840095",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"changes of -18.4% (standard error (s.e.) 0.7) with tirzepatide and 2.5% (s.e. 1.0) with placebo (estimated treatment difference -20.8 percentage points (95% confidence interval (CI) -23.2%, -18.5%; P < 0.001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "87.5% of tirzepatide-treated participants achieved an additional ≥5% weight reduction, compared to only 16.5% with placebo.",
+   "cited_quote": "The coprimary endpoint of the percentage of participants achieving additional weight reduction ≥5% was met with 87.5% (s.e. 2.2) with tirzepatide and 16.5% (s.e. 3.0) with placebo achieving this threshold (odds ratio 34.6%; 95% CI 19.2%, 62.6%; P < 0.001).",
+   "source": "37840095",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The coprimary endpoint of the percentage of participants achieving additional weight reduction ≥5% was met with 87.5% (s.e. 2.2) with tirzepatide and 16.5% (s.e. 3.0) with placebo achieving this threshold.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The most common adverse events with tirzepatide in this trial were gastrointestinal, and most were mild to moderate in severity.",
+   "cited_quote": "The most common adverse events with tirzepatide were gastrointestinal, with most being mild to moderate in severity.",
+   "source": "37840095",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The most common adverse events with tirzepatide were gastrointestinal, with most being mild to moderate in severity.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The authors concluded that tirzepatide provided substantial additional reduction in body weight in participants who had already lost weight through intensive lifestyle intervention.",
+   "cited_quote": "Tirzepatide provided substantial additional reduction in body weight in participants who had achieved ≥5.0% weight reduction with intensive lifestyle intervention.",
+   "source": "37840095",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Tirzepatide provided substantial additional reduction in body weight in participants who had achieved ≥5.0% weight reduction with intensive lifestyle intervention.\"",
+   "confidence": 1.0
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "system": "B",
+ "question_id": "q21",
+ "pmids": [
+  "34903039",
+  "32971040",
+  "38785209",
+  "38796653"
+ ],
+ "answer": "Yes, semaglutide slows the decline of kidney function in diabetic kidney disease, as demonstrated across multiple large randomized controlled trials and pooled analyses.\n\n1. **FLOW Trial (PMID: 38785209):** In patients with type 2 diabetes and chronic kidney disease, semaglutide 1.0 mg weekly significantly reduced the risk of major kidney disease events by 24% compared to placebo. The annual eGFR slope was meaningfully less steep in the semaglutide group, indicating a slower rate of kidney function decline.\n\n2. **Pooled SUSTAIN 6 and LEADER Analysis (PMID: 34903039):** Semaglutide/liraglutide significantly slowed eGFR slope decline and reduced the risk of persistent 40% and 50% eGFR reductions versus placebo. Effects were more pronounced in patients with baseline eGFR <60 mL/min/1.73 m², suggesting greater benefit in those with pre-existing chronic kidney disease.\n\n3. **SUSTAIN 1–7 Post-hoc Analysis (PMID: 32971040):** Semaglutide was associated with an initial early reduction in eGFR that plateaued, with no overall increase in eGFR decline versus placebo over the full study period. Semaglutide also produced marked reductions in urinary albumin-to-creatinine ratio (UACR), particularly in patients with pre-existing microalbuminuria or macroalbuminuria.\n\nOverall, the evidence consistently supports that semaglutide slows kidney function decline and reduces albuminuria in patients with type 2 diabetes and chronic kidney disease.",
+ "verdicts": [
+  {
+   "claim": "In the FLOW trial, semaglutide reduced the risk of a primary kidney outcome event by 24% compared to placebo in patients with type 2 diabetes and chronic kidney disease.",
+   "cited_quote": "The risk of a primary-outcome event was 24% lower in the semaglutide group than in the placebo group (331 vs. 410 first events; hazard ratio, 0.76; 95% confidence interval [CI], 0.66 to 0.88; P = 0.0003).",
+   "source": "38785209",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The risk of a primary-outcome event was 24% lower in the semaglutide group than in the placebo group (331 vs. 410 first events; hazard ratio, 0.76; 95% confidence interval [CI], 0.66 to 0.88; P = 0.0003).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the FLOW trial, the mean annual eGFR slope was less steep by 1.16 ml/min/1.73 m² in the semaglutide group, indicating a slower decrease in kidney function.",
+   "cited_quote": "the mean annual eGFR slope was less steep (indicating a slower decrease) by 1.16 ml per minute per 1.73 m2 in the semaglutide group (P<0.001)",
+   "source": "38785209",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the mean annual eGFR slope was less steep (indicating a slower decrease) by 1.16 ml per minute per 1.73 m2 in the semaglutide group (P<0.001),\" which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the FLOW trial, semaglutide also reduced the risk of major cardiovascular events by 18% and the risk of death from any cause by 20%.",
+   "cited_quote": "the risk of major cardiovascular events 18% lower (hazard ratio, 0.82; 95% CI, 0.68 to 0.98; P = 0.029), and the risk of death from any cause 20% lower (hazard ratio, 0.80; 95% CI, 0.67 to 0.95, P = 0.01)",
+   "source": "38785209",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the risk of major cardiovascular events 18% lower (hazard ratio, 0.82; 95% CI, 0.68 to 0.98; P = 0.029), and the risk of death from any cause 20% lower (hazard ratio, 0.80; 95% CI, 0.67 to 0.95, P = 0.01).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the pooled SUSTAIN 6 and LEADER analysis, semaglutide 1.0 mg significantly slowed eGFR slope decline by 0.87 mL/min/1.73 m²/year versus placebo.",
+   "cited_quote": "With semaglutide 1.0 mg and liraglutide, eGFR slope decline was significantly slowed by 0.87 and 0.26 mL/min/1.73 m2/y (P<0.0001 and P<0.001), respectively, versus placebo.",
+   "source": "34903039",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"With semaglutide 1.0 mg and liraglutide, eGFR slope decline was significantly slowed by 0.87 and 0.26 mL/min/1.73 m2/y (P<0.0001 and P<0.001), respectively, versus placebo.\"",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In the pooled SUSTAIN 6 and LEADER analysis, semaglutide/liraglutide significantly lowered the risk of persistent 40% and 50% eGFR reductions versus placebo.",
+   "cited_quote": "Semaglutide/liraglutide significantly lowered risk of persistent 40% and 50% eGFR reductions versus placebo (hazard ratio [HR], 0.86 [95% CI, 0.75-0.99]; P=0.039 and HR, 0.80 [95% CI, 0.66-0.97]; P=0.023, respectively).",
+   "source": "34903039",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide/liraglutide significantly lowered risk of persistent 40% and 50% eGFR reductions versus placebo (hazard ratio [HR], 0.86 [95% CI, 0.75-0.99]; P=0.039 and HR, 0.80 [95% CI, 0.66-0.97]; P=0.023, respectively).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The kidney-protective effects of semaglutide/liraglutide appeared more pronounced in patients with preexisting chronic kidney disease.",
+   "cited_quote": "In patients with type 2 diabetes, semaglutide/liraglutide offered kidney-protective effects, which appeared more pronounced in patients with preexisting chronic kidney disease.",
+   "source": "34903039",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion of the passage directly states: \"semaglutide/liraglutide offered kidney-protective effects, which appeared more pronounced in patients with preexisting chronic kidney disease.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In patients with baseline eGFR 30 to <60 mL/min/1.73 m², semaglutide/liraglutide reduced the likelihood of persistent eGFR reduction across all thresholds, with hazard ratios ranging from 0.71 for 30% reduction to 0.54 for 57% reduction.",
+   "cited_quote": "In patients with baseline eGFR 30 to <60 mL/min/1.73 m2, the likelihood of persistent reduction for all thresholds was increased, ranging from HR 0.71 for 30% reduction (95% CI, 0.59-0.85; P=0.0003, Pinteraction=0.017) to 0.54 for 57% reduction (95% CI, 0.36-0.81; P=0.003, Pinteraction=0.035).",
+   "source": "34903039",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In patients with baseline eGFR 30 to <60 mL/min/1.73 m2, the likelihood of persistent reduction for all thresholds was increased, ranging from HR 0.71 for 30% reduction (95% CI, 0.59-0.85; P=0.0003, Pinteraction=0.017) to 0.54 for 57% reduction (95% CI, 0.36-0.81; P=0.003, Pinteraction=0.035).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the pooled SUSTAIN 6 and LEADER analysis, semaglutide/liraglutide lowered albuminuria from baseline to 2 years after randomization by 24% versus placebo.",
+   "cited_quote": "semaglutide/liraglutide lowered albuminuria from baseline to 2 years after randomization by 24% versus placebo (95% CI, 20%-27%; P<0.001).",
+   "source": "34903039",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In the pooled analysis, semaglutide/liraglutide lowered albuminuria from baseline to 2 years after randomization by 24% versus placebo (95% CI, 20%-27%; P<0.001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the SUSTAIN 1–7 post-hoc analysis, semaglutide was associated with an initial early decline in eGFR that plateaued, with no overall increase in eGFR decline versus placebo over the full study period.",
+   "cited_quote": "Across the SUSTAIN 1-7 trials, semaglutide was associated with initial reductions in eGFR that plateaued, and marked reductions in UACR. This post-hoc analysis suggests no increase in the risk of kidney adverse events with semaglutide versus the active comparators used across SUSTAIN 1-7.",
+   "source": "32971040",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"semaglutide was associated with initial reductions in eGFR that plateaued\" and in SUSTAIN 6, \"Overall (ie, from baseline to week 104), the eGFR decline in SUSTAIN 6 was similar between semaglutide and placebo,\" and in SUSTAIN 1-5/7, eGFR \"plateaued\" after week 12, directly supporting the claim of an early decline that plateaued with no overall increase in eGFR decline versus placebo.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In the SUSTAIN 1–6 trials, UACR decreased in patients with pre-existing microalbuminuria or macroalbuminuria at baseline.",
+   "cited_quote": "In SUSTAIN 1-6, UACR decreased in patients with pre-existing microalbuminuria or macroalbuminuria at baseline; it did not change or increased in those with normoalbuminuria at baseline.",
+   "source": "32971040",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In SUSTAIN 1-6, UACR decreased in patients with pre-existing microalbuminuria or macroalbuminuria at baseline.\"",
+   "confidence": 1.0
+  }
+ ]
+}

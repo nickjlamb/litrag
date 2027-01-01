@@ -1,0 +1,145 @@
+{
+ "system": "E",
+ "question_id": "q44",
+ "pmids": [
+  "34894326",
+  "29178519",
+  "42380920",
+  "40239470"
+ ],
+ "answer": "The evidence on whether semaglutide increases the risk of diabetic retinopathy (DR) progression or complications is mixed and nuanced:\n\n1. **Overall risk across all trials**: Meta-analyses generally find no statistically significant increased risk of DR with semaglutide when all trials are pooled together. One meta-analysis of 23 RCTs found no overall increased DR risk, and a broader meta-analysis of GLP-1 receptor agonists (including semaglutide) also found no significant association.\n\n2. **Increased risk vs. placebo specifically**: When semaglutide is compared specifically to placebo (rather than active comparators), a statistically significant increased risk of DR is observed. Subgroup analyses also show higher risk in older patients (≥60 years) and those with longer diabetes duration (≥10 years).\n\n3. **Semaglutide shows the highest RR among GLP-1RAs**: Across GLP-1 receptor agonists, semaglutide demonstrated the highest relative risk for DR progression in individual studies, contrasting with the overall class finding.\n\n4. **The SUSTAIN 6 signal and its likely mechanism**: The increased DR complication rate seen in SUSTAIN 6 is largely attributed to the rapidity and magnitude of HbA1c reduction early in treatment, particularly in patients with pre-existing DR, poor glycemic control, and insulin use — a phenomenon already known with insulin therapy.\n\n5. **Central retinal thickness (CRT)**: A post-hoc analysis found that semaglutide did not impact CRT beyond what could be explained by glycemic changes, and that improved glycemic control (increased Time in Range) was itself associated with increased CRT, further supporting the glycemia-mediated mechanism.\n\nIn summary, semaglutide does not appear to independently increase DR risk beyond what is explained by rapid glycemic improvement, but caution is warranted — especially in high-risk patients — and further investigation is needed.",
+ "verdicts": [
+  {
+   "claim": "A meta-analysis of 23 RCTs found that overall, semaglutide was not associated with increased diabetic retinopathy risk compared with controls.",
+   "cited_quote": "Overall, semaglutide was not associated with increased DR risk compared with controls when all trials were combined (RR 1.14, 95% CI 0.98-1.33).",
+   "source": "34894326",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Overall, semaglutide was not associated with increased DR risk compared with controls when all trials were combined (RR 1.14, 95% CI 0.98-1.33)\" across \"23 randomized trials involving 22,096 patients with T2DM.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "When compared specifically to placebo, semaglutide was associated with a statistically significant increased risk of diabetic retinopathy.",
+   "cited_quote": "Subgroup analysis showed that semaglutide was associated with an increased risk of DR compared with placebo (RR 1.24, 95% CI 1.03-1.50).",
+   "source": "34894326",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Subgroup analysis showed that semaglutide was associated with an increased risk of DR compared with placebo (RR 1.24, 95% CI 1.03-1.50),\" which is statistically significant as the confidence interval excludes 1.0.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Older patients (≥60 years) and those with longer diabetes duration (≥10 years) had increased DR risk when using semaglutide.",
+   "cited_quote": "patient age ≥ 60 years and diabetes duration ≥ 10 years were also factors for increased risk of DR when using semaglutide (RR 1.27, 95% CI 1.02-1.59; RR 1.28, 95% CI 1.04-1.58, respectively).",
+   "source": "34894326",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"patient age ≥ 60 years and diabetes duration ≥ 10 years were also factors for increased risk of DR when using semaglutide (RR 1.27, 95% CI 1.02-1.59; RR 1.28, 95% CI 1.04-1.58, respectively).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The SUSTAIN 6 trial found a significantly higher rate of retinopathy complications in the semaglutide-treated group compared with placebo.",
+   "cited_quote": "The SUSTAIN 6 trial found a significantly higher rate of retinopathy complications in the semaglutide-treated group compared with the placebo group.",
+   "source": "34894326",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The SUSTAIN 6 trial found a significantly higher rate of retinopathy complications in the semaglutide-treated group compared with the placebo group.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The majority of the DR complication effect seen with semaglutide in SUSTAIN 6 may be attributed to the magnitude and rapidity of HbA1c reduction in the first 16 weeks, particularly in patients with pre-existing DR, poor glycemic control, and insulin use.",
+   "cited_quote": "The majority of the effect with semaglutide vs placebo in SUSTAIN 6 may be attributed to the magnitude and rapidity of HbA1c reduction during the first 16 weeks of treatment in patients who had pre-existing DR and poor glycaemic control at baseline, and who were treated with insulin.",
+   "source": "29178519",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The majority of the effect with semaglutide vs placebo in SUSTAIN 6 may be attributed to the magnitude and rapidity of HbA1c reduction during the first 16 weeks of treatment in patients who had pre-existing DR and poor glycaemic control at baseline, and who were treated with insulin.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Early worsening of DR is a known phenomenon associated with rapid glycemic improvement, and the SUSTAIN 6 findings are consistent with this pattern seen with insulin.",
+   "cited_quote": "Early worsening of DR is a known phenomenon associated with the rapidity and magnitude of improvement in glycaemic control with insulin; the DRC findings in SUSTAIN 6 are consistent with this.",
+   "source": "29178519",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Early worsening of DR is a known phenomenon associated with the rapidity and magnitude of improvement in glycaemic control with insulin; the DRC findings in SUSTAIN 6 are consistent with this.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "There was no imbalance in DR adverse events across the SUSTAIN 1 to 5 and Japanese trials.",
+   "cited_quote": "There was no imbalance in DR adverse events across the SUSTAIN 1 to 5 and Japanese trials.",
+   "source": "29178519",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"There was no imbalance in DR adverse events across the SUSTAIN 1 to 5 and Japanese trials.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A broader meta-analysis of GLP-1 receptor agonists found no statistically significant association between GLP-1RA use and DR progression overall.",
+   "cited_quote": "The meta-analysis indicated no statistically significant association between GLP-1RA use and DR progression (pooled RR = 1.07, 95% confidence interval [CI]: 0.90-1.28).",
+   "source": "42380920",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The meta-analysis indicated no statistically significant association between GLP-1RA use and DR progression (pooled RR = 1.07, 95% confidence interval [CI]: 0.90-1.28),\" and the conclusion reaffirms that \"GLP-1RA therapy is not significantly associated with an increased risk of DR progression.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Among GLP-1RAs, semaglutide demonstrated the highest relative risk for DR progression, contrasting with the overall class results.",
+   "cited_quote": "semaglutide demonstrated the highest RR for DR progression in two studies (RR = 1.76 [1.11-2.79] and RR = 6.41 [0.67-61.46]), a unique finding contrasting with the overall results.",
+   "source": "42380920",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"semaglutide demonstrated the highest RR for DR progression in two studies (RR = 1.76 [1.11-2.79] and RR = 6.41 [0.67-61.46]), a unique finding contrasting with the overall results.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide treatment did not impact central retinal thickness beyond what could be explained by glycemic changes.",
+   "cited_quote": "Semaglutide treatment did not impact CRT beyond what could be explained by changes in glycaemia.",
+   "source": "40239470",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the conclusion: \"Semaglutide treatment did not impact CRT beyond what could be explained by changes in glycaemia,\" which is essentially identical to the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Across all interventions, increased Time in Range (improved glycemia) was associated with increases in central retinal thickness, supporting a glycemia-mediated link to DR.",
+   "cited_quote": "Across all interventions, increased TIR was associated with increases in CRT, thus supporting the link between rapid improved glycemia and DR.",
+   "source": "40239470",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Across all interventions, increased TIR was associated with increases in CRT, thus supporting the link between rapid improved glycemia and DR.\"",
+   "confidence": 0.99
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "system": "E",
+ "question_id": "q38",
+ "pmids": [
+  "36181471",
+  "21632815",
+  "37672063",
+  "41184626"
+ ],
+ "answer": "Based on the available passages, liraglutide did not demonstrate statistically significant superiority over placebo for weight management in pediatric patients with Prader-Willi syndrome (PWS), though it showed some benefit on hyperphagia scores in adolescents.\n\nIn a 52-week, placebo-controlled trial specifically in children and adolescents with PWS and obesity, the co-primary endpoints (change in BMI SDS at 16 and 52 weeks) were not met in either adolescents or children. However, liraglutide did show a positive effect on hyperphagia scores in adolescents, which the authors noted warrants further investigation. The most common adverse events were gastrointestinal disorders. Notably, the general pediatric meta-analyses showing liraglutide's effectiveness in weight reduction did not specifically focus on PWS patients, so those findings may not directly apply to this population.",
+ "verdicts": [
+  {
+   "claim": "The co-primary endpoints of change in BMI SDS from baseline to weeks 16 and 52 were not significantly different between liraglutide and placebo in adolescents with PWS.",
+   "cited_quote": "Change in BMI SDS from baseline to weeks 16 and 52 was not significantly different between treatments in adolescents (estimated treatment difference: -0.07 at week 16 and -0.14 at week 52)",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Change in BMI SDS from baseline to weeks 16 and 52 was not significantly different between treatments in adolescents (estimated treatment difference: -0.07 at week 16 and -0.14 at week 52).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The co-primary endpoints were also not met in children with PWS.",
+   "cited_quote": "Change in BMI SDS from baseline to weeks 16 and 52 was not significantly different between treatments in...children (-0.06 and -0.07, respectively)",
+   "source": "36181471",
+   "label": "hallucinated_quote",
+   "faithful": false,
+   "located": false,
+   "locate_score": 80.3,
+   "support": "not_found",
+   "rationale": "Cited quote not found in the retrieved source.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Changes in other weight-related parameters between treatments were also not significant in PWS patients.",
+   "cited_quote": "Changes in other weight-related parameters between treatments were not significant.",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Changes in other weight-related parameters between treatments were not significant,\" which directly establishes the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Despite the lack of significant weight loss, liraglutide did reduce hyperphagia total and drive scores in adolescents with PWS at week 52.",
+   "cited_quote": "At week 52, hyperphagia total and drive scores were lower in adolescents treated with liraglutide vs no treatment.",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"At week 52, hyperphagia total and drive scores were lower in adolescents treated with liraglutide vs no treatment,\" while also confirming that \"the coprimary endpoints were not met\" (i.e., no significant weight loss difference), which aligns with the claim's framing of \"despite the lack of significant weight loss.\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "The most common adverse events with liraglutide in PWS patients were gastrointestinal disorders.",
+   "cited_quote": "The most common adverse events with liraglutide were gastrointestinal disorders.",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The most common adverse events with liraglutide were gastrointestinal disorders.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The authors concluded that although the primary endpoints were not met, the hyperphagia findings in adolescents warrant further studies on liraglutide in PWS.",
+   "cited_quote": "Although the coprimary endpoints were not met, changes in hyperphagia total and drive scores in adolescents warrant further studies on liraglutide in this population.",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion states directly: \"Although the coprimary endpoints were not met, changes in hyperphagia total and drive scores in adolescents warrant further studies on liraglutide in this population.\"",
+   "confidence": 1.0
+  }
+ ]
+}

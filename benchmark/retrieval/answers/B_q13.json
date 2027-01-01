@@ -1,0 +1,109 @@
+{
+ "system": "B",
+ "question_id": "q13",
+ "pmids": [
+  "40752805",
+  "41879791",
+  "32005073",
+  "40162642"
+ ],
+ "answer": "Yes, oral semaglutide reduces cardiovascular events in adults with type 2 diabetes. Evidence from both a large randomized controlled trial (the SOUL trial) and a systematic meta-analysis consistently demonstrates a significant reduction in major adverse cardiovascular events (MACE) with oral semaglutide compared to placebo.\n\nIn the SOUL trial, oral semaglutide significantly reduced the risk of MACE (a composite of death from cardiovascular causes, nonfatal myocardial infarction, or nonfatal stroke) in high-risk patients with type 2 diabetes and atherosclerotic cardiovascular disease and/or chronic kidney disease. A meta-analysis of five RCTs confirmed these findings, showing a significant reduction in cardiovascular events. Additionally, a post hoc analysis of the SOUL trial found that oral semaglutide was associated with early and sustained improvements in multiple cardiovascular risk factors, including HbA1c, body weight, blood pressure, and inflammatory markers, which may contribute to its cardioprotective effects.",
+ "verdicts": [
+  {
+   "claim": "In the SOUL trial, oral semaglutide significantly reduced the risk of major adverse cardiovascular events compared to placebo, with a hazard ratio of 0.86.",
+   "cited_quote": "A primary-outcome event occurred in 579 of the 4825 participants (12.0%; incidence, 3.1 events per 100 person-years) in the oral semaglutide group, as compared with 668 of the 4825 participants (13.8%; incidence, 3.7 events per 100 person-years) in the placebo group (hazard ratio, 0.86; 95% confidence interval, 0.77 to 0.96; P = 0.006).",
+   "source": "40162642",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"hazard ratio, 0.86; 95% confidence interval, 0.77 to 0.96; P = 0.006\" and concludes that \"the use of oral semaglutide was associated with a significantly lower risk of major adverse cardiovascular events than placebo.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The SOUL trial's primary outcome was a composite of death from cardiovascular causes, nonfatal myocardial infarction, or nonfatal stroke.",
+   "cited_quote": "The primary outcome was major adverse cardiovascular events (a composite of death from cardiovascular causes, nonfatal myocardial infarction, or nonfatal stroke), assessed in a time-to-first-event analysis.",
+   "source": "40162642",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states: \"The primary outcome was major adverse cardiovascular events (a composite of death from cardiovascular causes, nonfatal myocardial infarction, or nonfatal stroke), assessed in a time-to-first-event analysis.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Oral semaglutide was associated with a significantly lower risk of major adverse cardiovascular events than placebo without an increase in serious adverse events.",
+   "cited_quote": "Among persons with type 2 diabetes and atherosclerotic cardiovascular disease, chronic kidney disease, or both, the use of oral semaglutide was associated with a significantly lower risk of major adverse cardiovascular events than placebo, without an increase in the incidence of serious adverse events.",
+   "source": "40162642",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the use of oral semaglutide was associated with a significantly lower risk of major adverse cardiovascular events than placebo, without an increase in the incidence of serious adverse events.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A meta-analysis of five RCTs found a significant reduction in cardiovascular events with oral semaglutide, with a risk ratio of 0.86.",
+   "cited_quote": "A significant difference was observed for cardiovascular events with a risk ratio (RR) of 0.86 (95 % CI: 0.78-0.95; p = 0.0029; I2 = 0 %) and hazard ratio (HR) of 0.85 (95 % CI: 0.77-0.95), respectively.",
+   "source": "40752805",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A significant difference was observed for cardiovascular events with a risk ratio (RR) of 0.86 (95 % CI: 0.78-0.95; p = 0.0029; I2 = 0 %)\" and confirms the analysis was based on \"5 eligible studies.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The meta-analysis concluded that oral semaglutide was cardioprotective in T2DM patients, with consistent reductions in cardiovascular event risk.",
+   "cited_quote": "The meta-analysis revealed that oral semaglutide was cardioprotective in T2DM patients with consistent reductions in cardiovascular event risk.",
+   "source": "40752805",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion section of the passage states directly: \"The meta-analysis revealed that oral semaglutide was cardioprotective in T2DM patients with consistent reductions in cardiovascular event risk,\" which matches the claim verbatim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the SOUL trial, once-daily oral semaglutide reduced the risk of major adverse cardiovascular events by 14% versus placebo.",
+   "cited_quote": "In the SOUL randomized clinical trial, once-daily oral semaglutide reduced risk of major adverse cardiovascular (CV) events by 14% vs placebo in people with T2D and ASCVD and/or chronic kidney disease (CKD) receiving standard of care (SoC)",
+   "source": "41879791",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"once-daily oral semaglutide reduced risk of major adverse cardiovascular (CV) events by 14% vs placebo in people with T2D and ASCVD and/or chronic kidney disease (CKD) receiving standard of care.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Oral semaglutide was associated with early and sustained improvements in multiple cardiovascular risk factors, including HbA1c, body weight, systolic blood pressure, and hsCRP.",
+   "cited_quote": "Early (13 weeks) improvements in HbA1c (-0.87 percentage points), body weight (-2.54%), systolic BP (SBP, -3.84 mm Hg), pulse pressure (-3.81 mm Hg), hsCRP (-18.08%), total cholesterol (TC, -7.00%), non-high-density lipoprotein cholesterol (non-HDL-C, -8.02%), HDL-C (-4.49%), and triglycerides (-8.15%) were observed with oral semaglutide vs placebo and sustained over the trial duration.",
+   "source": "41879791",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"oral semaglutide was associated with early and sustained improvements vs placebo in multiple ASCVD risk factors,\" and specifically lists improvements in HbA1c, body weight, systolic BP (SBP), and hsCRP among the outcomes measured at both early (13 weeks) and sustained (week 156) timepoints.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "However, no significant differences were found for nonfatal stroke, all-cause mortality, death from cardiovascular causes, or nonfatal myocardial infarction in the meta-analysis.",
+   "cited_quote": "In contrast, no significant difference was found for nonfatal stroke, all-cause mortality, death from cardiovascular causes, and nonfatal myocardial infarction.",
+   "source": "40752805",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"no significant difference was found for nonfatal stroke, all-cause mortality, death from cardiovascular causes, and nonfatal myocardial infarction,\" which matches the claim exactly.",
+   "confidence": 0.99
+  }
+ ]
+}

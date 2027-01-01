@@ -1,0 +1,61 @@
+{
+ "system": "B",
+ "question_id": "q08",
+ "pmids": [
+  "33567185",
+  "32441473",
+  "33755728",
+  "33625476"
+ ],
+ "answer": "Based on the STEP 3 randomized clinical trial, once-weekly subcutaneous semaglutide 2.4 mg as an adjunct to intensive behavioral therapy (combined with an initial low-calorie diet) achieved a mean body weight reduction of 16.0% from baseline at week 68, compared to 5.7% with placebo — a difference of 10.3 percentage points. Additionally, 86.6% of semaglutide-treated participants lost at least 5% of baseline body weight, 75.3% lost at least 10%, and 55.8% lost at least 15%, all significantly greater than placebo.",
+ "verdicts": [
+  {
+   "claim": "At week 68, semaglutide 2.4 mg once weekly as an adjunct to intensive behavioral therapy achieved an estimated mean body weight change of -16.0% from baseline, compared to -5.7% for placebo, a difference of -10.3 percentage points.",
+   "cited_quote": "At week 68, the estimated mean body weight change from baseline was -16.0% for semaglutide vs -5.7% for placebo (difference, -10.3 percentage points [95% CI, -12.0 to -8.6]; P < .001).",
+   "source": "33625476",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"At week 68, the estimated mean body weight change from baseline was -16.0% for semaglutide vs -5.7% for placebo (difference, -10.3 percentage points [95% CI, -12.0 to -8.6]; P < .001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "86.6% of semaglutide-treated participants lost at least 5% of baseline body weight, compared to 47.6% with placebo.",
+   "cited_quote": "More participants treated with semaglutide vs placebo lost at least 5% of baseline body weight (86.6% vs 47.6%, respectively; P < .001).",
+   "source": "33625476",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"More participants treated with semaglutide vs placebo lost at least 5% of baseline body weight (86.6% vs 47.6%, respectively; P < .001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "75.3% of semaglutide participants achieved weight loss of at least 10%, and 55.8% achieved at least 15%, compared to 27.0% and 13.2% with placebo, respectively.",
+   "cited_quote": "A higher proportion of participants in the semaglutide vs placebo group achieved weight losses of at least 10% or 15% (75.3% vs 27.0% and 55.8% vs 13.2%, respectively; P < .001).",
+   "source": "33625476",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A higher proportion of participants in the semaglutide vs placebo group achieved weight losses of at least 10% or 15% (75.3% vs 27.0% and 55.8% vs 13.2%, respectively; P < .001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The STEP 3 trial combined semaglutide with a low-calorie diet for the first 8 weeks and intensive behavioral therapy consisting of 30 counseling visits over 68 weeks.",
+   "cited_quote": "Participants were randomized (2:1) to semaglutide, 2.4 mg (n = 407) or placebo (n = 204), both combined with a low-calorie diet for the first 8 weeks and intensive behavioral therapy (ie, 30 counseling visits) during 68 weeks.",
+   "source": "33625476",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"both combined with a low-calorie diet for the first 8 weeks and intensive behavioral therapy (ie, 30 counseling visits) during 68 weeks.\"",
+   "confidence": 1.0
+  }
+ ]
+}

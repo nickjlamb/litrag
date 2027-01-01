@@ -1,0 +1,145 @@
+{
+ "system": "E",
+ "question_id": "q27",
+ "pmids": [
+  "38587233",
+  "37622681",
+  "42342009",
+  "38599221"
+ ],
+ "answer": "Yes, semaglutide consistently improves symptoms in patients with obesity and heart failure with preserved ejection fraction (HFpEF) across multiple randomized trials and pooled analyses. Evidence from the STEP-HFpEF trial, the STEP-HFpEF DM trial (which included patients with type 2 diabetes), a prespecified pooled analysis of both trials, and a systematic review and meta-analysis all demonstrate significant improvements in heart failure-related symptoms (as measured by the KCCQ-CSS), exercise function (6-minute walk distance), inflammatory markers (CRP), and heart failure hospitalization rates, with a favorable safety profile compared to placebo.",
+ "verdicts": [
+  {
+   "claim": "In the STEP-HFpEF trial, semaglutide led to a significantly greater improvement in KCCQ-CSS compared to placebo (estimated difference of 7.8 points).",
+   "cited_quote": "The mean change in the KCCQ-CSS was 16.6 points with semaglutide and 8.7 points with placebo (estimated difference, 7.8 points; 95% confidence interval [CI], 4.8 to 10.9; P<0.001)",
+   "source": "37622681",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean change in the KCCQ-CSS was 16.6 points with semaglutide and 8.7 points with placebo (estimated difference, 7.8 points; 95% confidence interval [CI], 4.8 to 10.9; P<0.001),\" confirming both the estimated difference of 7.8 points and its statistical significance.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP-HFpEF trial, semaglutide also produced significantly greater weight loss than placebo.",
+   "cited_quote": "the mean percentage change in body weight was -13.3% with semaglutide and -2.6% with placebo (estimated difference, -10.7 percentage points; 95% CI, -11.9 to -9.4; P<0.001)",
+   "source": "37622681",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the mean percentage change in body weight was -13.3% with semaglutide and -2.6% with placebo (estimated difference, -10.7 percentage points; 95% CI, -11.9 to -9.4; P<0.001),\" confirming significantly greater weight loss with semaglutide.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP-HFpEF trial, semaglutide improved 6-minute walk distance significantly more than placebo.",
+   "cited_quote": "The mean change in the 6-minute walk distance was 21.5 m with semaglutide and 1.2 m with placebo (estimated difference, 20.3 m; 95% CI, 8.6 to 32.1; P<0.001)",
+   "source": "37622681",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"The mean change in the 6-minute walk distance was 21.5 m with semaglutide and 1.2 m with placebo (estimated difference, 20.3 m; 95% CI, 8.6 to 32.1; P<0.001),\" directly establishing that semaglutide significantly improved 6-minute walk distance compared to placebo.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP-HFpEF trial, semaglutide produced more wins than placebo on the hierarchical composite endpoint.",
+   "cited_quote": "In the analysis of the hierarchical composite end point, semaglutide produced more wins than placebo (win ratio, 1.72; 95% CI, 1.37 to 2.15; P<0.001)",
+   "source": "37622681",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In the analysis of the hierarchical composite end point, semaglutide produced more wins than placebo (win ratio, 1.72; 95% CI, 1.37 to 2.15; P<0.001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP-HFpEF DM trial (patients with type 2 diabetes), semaglutide led to a significantly greater improvement in KCCQ-CSS compared to placebo.",
+   "cited_quote": "The mean change in the KCCQ-CSS was 13.7 points with semaglutide and 6.4 points with placebo (estimated difference, 7.3 points; 95% confidence interval [CI], 4.1 to 10.4; P<0.001)",
+   "source": "38587233",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean change in the KCCQ-CSS was 13.7 points with semaglutide and 6.4 points with placebo (estimated difference, 7.3 points; 95% confidence interval [CI], 4.1 to 10.4; P<0.001),\" confirming a statistically significant greater improvement with semaglutide.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the STEP-HFpEF DM trial, semaglutide also produced significantly greater weight loss than placebo.",
+   "cited_quote": "the mean percentage change in body weight was -9.8% with semaglutide and -3.4% with placebo (estimated difference, -6.4 percentage points; 95% CI, -7.6 to -5.2; P<0.001)",
+   "source": "38587233",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the mean percentage change in body weight was -9.8% with semaglutide and -3.4% with placebo (estimated difference, -6.4 percentage points; 95% CI, -7.6 to -5.2; P<0.001),\" confirming significantly greater weight loss with semaglutide.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP-HFpEF DM trial, semaglutide was associated with fewer serious adverse events than placebo.",
+   "cited_quote": "Serious adverse events were reported in 55 participants (17.7%) in the semaglutide group and 88 (28.8%) in the placebo group",
+   "source": "38587233",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Serious adverse events were reported in 55 participants (17.7%) in the semaglutide group and 88 (28.8%) in the placebo group,\" confirming that semaglutide was associated with fewer serious adverse events than placebo.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the prespecified pooled analysis of both STEP-HFpEF trials, semaglutide significantly improved KCCQ-CSS and reduced body weight compared to placebo.",
+   "cited_quote": "Improvements in KCCQ-CSS and reductions in bodyweight between baseline and week 52 were significantly greater in the semaglutide group than in the placebo group (mean between-group difference for the change from baseline to week 52 in KCCQ-CSS 7·5 points [95% CI 5·3 to 9·8]; p<0·0001; mean between-group difference in bodyweight at week 52 -8·4% [-9·2 to -7·5]; p<0·0001)",
+   "source": "38599221",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Improvements in KCCQ-CSS and reductions in bodyweight between baseline and week 52 were significantly greater in the semaglutide group than in the placebo group (mean between-group difference for the change from baseline to week 52 in KCCQ-CSS 7·5 points [95% CI 5·3 to 9·8]; p<0·0001; mean between-group difference in bodyweight at week 52 -8·4% [-9·2 to -7·5]; p<0·0001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the pooled analysis, the efficacy of semaglutide on the dual primary endpoints was largely consistent across multiple patient subgroups.",
+   "cited_quote": "For the dual primary endpoints, the efficacy of semaglutide was largely consistent across multiple subgroups, including those defined by age, race, sex, BMI, systolic blood pressure, baseline CRP, and left ventricular ejection fraction",
+   "source": "38599221",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"For the dual primary endpoints, the efficacy of semaglutide was largely consistent across multiple subgroups, including those defined by age, race, sex, BMI, systolic blood pressure, baseline CRP, and left ventricular ejection fraction.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A meta-analysis of six randomized trials found that semaglutide significantly improved KCCQ scores in HFpEF populations.",
+   "cited_quote": "Semaglutide significantly reduced NT-proBNP levels (mean difference -119.7 pg/ml; 95% CI -144.4 to -95.1; p <0.001) and improved KCCQ scores in trials enrolling HFpEF populations (mean difference +8.27 points; 95% CI 6.04 to 10.50; p <0.001)",
+   "source": "42342009",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Six randomized trials (n = 4,216 participants) met inclusion criteria\" and \"improved KCCQ scores in trials enrolling HFpEF populations (mean difference +8.27 points; 95% CI 6.04 to 10.50; p <0.001).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The meta-analysis also found that semaglutide was associated with a lower risk of heart-failure hospitalization.",
+   "cited_quote": "Semaglutide was also associated with a lower risk of heart-failure hospitalization (odds ratio 0.81; 95% CI 0.75 to 0.88; p <0.001)",
+   "source": "42342009",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide was also associated with a lower risk of heart-failure hospitalization (odds ratio 0.81; 95% CI 0.75 to 0.88; p <0.001).\"",
+   "confidence": 1.0
+  }
+ ]
+}

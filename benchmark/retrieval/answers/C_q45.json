@@ -1,0 +1,97 @@
+{
+ "system": "C",
+ "question_id": "q45",
+ "pmids": [
+  "28244632",
+  "24485345",
+  "31422062",
+  "26269615"
+ ],
+ "answer": "Based on the available evidence from multiple meta-analyses of randomized controlled trials, GLP-1 receptor agonists (GLP-1 RAs) are NOT associated with a statistically significant increased risk of acute pancreatitis in patients with type 2 diabetes. Both earlier and more recent meta-analyses, including those incorporating large cardiovascular outcome trials, consistently show no significant increase in pancreatitis risk. However, preclinical animal studies have shown some pancreatic changes with GLP-1 RA treatment, and the number of observed pancreatitis cases in clinical trials remains small, leaving some uncertainty.",
+ "verdicts": [
+  {
+   "claim": "A meta-analysis of 113 randomized controlled trials found that the incidence of pancreatitis with GLP-1 RAs was not significantly different from comparator arms.",
+   "cited_quote": "The incidence of pancreatitis and pancreatic cancer with GLP1-RA was not significantly different from that observed in comparator arms (MH-OR [95% CI] 0.93 [0.65-1.34], P = .71, and 0.94 [0.52-1.70], P = .84, respectively)",
+   "source": "28244632",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"Of the 113 trials fulfilling inclusion criteria\" and \"The incidence of pancreatitis and pancreatic cancer with GLP1-RA was not significantly different from that observed in comparator arms (MH-OR [95% CI] 0.93 [0.65-1.34], P = .71)\"",
+   "confidence": 0.98
+  },
+  {
+   "claim": "The same meta-analysis confirmed the safety of GLP-1 receptor agonists with respect to pancreatitis.",
+   "cited_quote": "Presently available data confirm the safety of GLP-1 receptor agonists for pancreatitis.",
+   "source": "28244632",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Presently available data confirm the safety of GLP-1 receptor agonists for pancreatitis,\" which directly establishes the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "An earlier meta-analysis of 80 randomized trials also found no significant increase in pancreatitis risk with GLP-1 RAs compared to comparators.",
+   "cited_quote": "The overall risk of pancreatitis was not different between GLP-1RA and comparators (MH-OR: 1.01[0.37; 2.76]; p = 0.99).",
+   "source": "24485345",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"80 eligible trials were identified\" and \"The overall risk of pancreatitis was not different between GLP-1RA and comparators (MH-OR: 1.01[0.37; 2.76]; p = 0.99),\" directly supporting the claim that a meta-analysis of 80 randomized trials found no significant increase in pancreatitis risk with GLP-1 RAs compared to comparators.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "However, the earlier meta-analysis cautioned that the number of observed pancreatitis cases was very small and confidence intervals were wide.",
+   "cited_quote": "it should be recognized that the number of observed cases of incident pancreatitis is very small and the confidence intervals of risk estimates are wide.",
+   "source": "24485345",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"it should be recognized that the number of observed cases of incident pancreatitis is very small and the confidence intervals of risk estimates are wide,\" which matches the claim's caution about small case numbers and wide confidence intervals.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A systematic review and meta-analysis of cardiovascular outcome trials also found no increase in risk of pancreatitis with GLP-1 receptor agonist treatment.",
+   "cited_quote": "There was no increase in risk of severe hypoglycaemia, pancreatitis, or pancreatic cancer.",
+   "source": "31422062",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states \"There was no increase in risk of severe hypoglycaemia, pancreatitis, or pancreatic cancer,\" directly confirming the claim that no increased risk of pancreatitis was found with GLP-1 receptor agonist treatment in this systematic review and meta-analysis.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In a preclinical animal study, dulaglutide (a GLP-1 RA) was associated with mild pancreatic changes in ZDF rats, including increased acinar atrophy and neutrophilic inflammation at higher doses.",
+   "cited_quote": "Microscopic dulaglutide-related pancreatic changes included increased interlobular ductal epithelium without ductal cell proliferation (≥0.5 mg/kg), increased acinar atrophy with/without inflammation (≥1.5 mg/kg), and increased incidence/severity of neutrophilic acinar pancreatic inflammation (5.0 mg/kg).",
+   "source": "26269615",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Microscopic dulaglutide-related pancreatic changes included increased interlobular ductal epithelium without ductal cell proliferation (≥0.5 mg/kg), increased acinar atrophy with/without inflammation (≥1.5 mg/kg), and increased incidence/severity of neutrophilic acinar pancreatic inflammation (5.0 mg/kg),\" confirming mild pancreatic changes including acinar atrophy and neutrophilic inflammation at higher doses in ZDF rats.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The preclinical study concluded that dulaglutide treatment was associated with mild alterations and modest exacerbation of spontaneous lesions in the exocrine pancreas of ZDF rats.",
+   "cited_quote": "dulaglutide treatment was associated with mild alterations in ductal epithelium and modest exacerbation of spontaneous lesions of the exocrine pancreas typically found in the ZDF rat model.",
+   "source": "26269615",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"dulaglutide treatment was associated with mild alterations in ductal epithelium and modest exacerbation of spontaneous lesions of the exocrine pancreas typically found in the ZDF rat model,\" which matches the claim precisely.",
+   "confidence": 1.0
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "system": "B",
+ "question_id": "q56",
+ "pmids": [
+  "28501352",
+  "35030451",
+  "39626095",
+  "28569363"
+ ],
+ "answer": "The provided passages do not contain any information about GLP-1 receptor agonists and asthma exacerbations. The passages focus on cardiovascular outcomes, mortality, obstructive sleep apnea, and atrial fibrillation in relation to GLP-1 receptor agonists. Therefore, this question cannot be answered based on the available evidence.",
+ "verdicts": []
+}

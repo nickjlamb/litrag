@@ -1,0 +1,97 @@
+{
+ "system": "E",
+ "question_id": "q12",
+ "pmids": [
+  "37952131",
+  "38907684",
+  "41138739",
+  "42610271"
+ ],
+ "answer": "Yes, semaglutide significantly reduces major adverse cardiovascular events (MACE) in adults with overweight or obesity who do not have diabetes. The SELECT trial demonstrated that weekly subcutaneous semaglutide 2.4 mg was superior to placebo in reducing the composite of cardiovascular death, nonfatal myocardial infarction, and nonfatal stroke. This benefit was consistent regardless of baseline HbA1c, changes in HbA1c, baseline adiposity measures, and across all baseline hsCRP subgroups. The cardiovascular protection appeared to be mediated only partially through weight or waist circumference reduction, with inflammation reduction also playing a potential role.",
+ "verdicts": [
+  {
+   "claim": "In the SELECT trial, semaglutide 2.4 mg reduced the primary cardiovascular endpoint (composite of cardiovascular death, nonfatal myocardial infarction, or nonfatal stroke) compared to placebo, with a hazard ratio of 0.80 (95% CI, 0.72 to 0.90; P<0.001).",
+   "cited_quote": "A primary cardiovascular end-point event occurred in 569 of the 8803 patients (6.5%) in the semaglutide group and in 701 of the 8801 patients (8.0%) in the placebo group (hazard ratio, 0.80; 95% confidence interval, 0.72 to 0.90; P<0.001).",
+   "source": "37952131",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A primary cardiovascular end-point event occurred in 569 of the 8803 patients (6.5%) in the semaglutide group and in 701 of the 8801 patients (8.0%) in the placebo group (hazard ratio, 0.80; 95% confidence interval, 0.72 to 0.90; P<0.001),\" with the primary endpoint defined as \"a composite of death from cardiovascular causes, nonfatal myocardial infarction, or nonfatal stroke.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The trial enrolled patients with preexisting cardiovascular disease and overweight or obesity but no history of diabetes.",
+   "cited_quote": "we enrolled patients 45 years of age or older who had preexisting cardiovascular disease and a body-mass index (the weight in kilograms divided by the square of the height in meters) of 27 or greater but no history of diabetes.",
+   "source": "37952131",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"we enrolled patients 45 years of age or older who had preexisting cardiovascular disease and a body-mass index...of 27 or greater but no history of diabetes.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Semaglutide reduced cardiovascular events irrespective of baseline HbA1c or change in HbA1c, suggesting benefit even in normoglycemic individuals.",
+   "cited_quote": "semaglutide reduced cardiovascular events irrespective of baseline HbA1c or change in HbA1c. Thus, semaglutide is expected to confer cardiovascular benefits in people with established atherosclerotic cardiovascular disease who are normoglycemic at baseline and/or in those without HbA1c improvements.",
+   "source": "38907684",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"semaglutide reduced cardiovascular events irrespective of baseline HbA1c or change in HbA1c. Thus, semaglutide is expected to confer cardiovascular benefits in people with established atherosclerotic cardiovascular disease who are normoglycemic at baseline.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The cardioprotective effects of semaglutide were independent of baseline adiposity and weight loss, with only a small association with waist circumference reduction.",
+   "cited_quote": "The cardioprotective effects of semaglutide were independent of baseline adiposity and weight loss and had only a small association with waist circumference, suggesting some mechanisms for benefit beyond adiposity reduction.",
+   "source": "41138739",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage's interpretation section states directly: \"The cardioprotective effects of semaglutide were independent of baseline adiposity and weight loss and had only a small association with waist circumference, suggesting some mechanisms for benefit beyond adiposity reduction.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "An estimated 33% of the observed MACE benefit was mediated through waist circumference reduction.",
+   "cited_quote": "An estimated 33% of the observed benefit on MACE was mediated through waist circumference reduction (HR 0·86 [95% CI 0·77-0·97] after adjustment for time-varying changes in waist circumference).",
+   "source": "41138739",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"An estimated 33% of the observed benefit on MACE was mediated through waist circumference reduction (HR 0·86 [95% CI 0·77-0·97] after adjustment for time-varying changes in waist circumference).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Semaglutide reduced hsCRP levels by 37.8% at 104 weeks and reduced MACE risk across all hsCRP subgroups, suggesting inflammation reduction as a partial mechanism.",
+   "cited_quote": "Semaglutide reduced hsCRP levels (-37.8% [104 weeks]) and risk of MACE across all hsCRP subgroups.",
+   "source": "42610271",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Semaglutide reduced hsCRP levels (-37.8% [104 weeks]) and risk of MACE across all hsCRP subgroups\" and \"Modeling suggests decreased inflammation as contributing in part to the benefits seen with semaglutide in SELECT,\" directly establishing all elements of the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Modeling from the SELECT substudy suggests decreased inflammation contributed in part to the cardiovascular benefits seen with semaglutide.",
+   "cited_quote": "Modeling suggests decreased inflammation as contributing in part to the benefits seen with semaglutide in SELECT.",
+   "source": "42610271",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Modeling suggests decreased inflammation as contributing in part to the benefits seen with semaglutide in SELECT.\"",
+   "confidence": 1.0
+  }
+ ]
+}

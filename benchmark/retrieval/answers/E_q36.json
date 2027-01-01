@@ -1,0 +1,121 @@
+{
+ "system": "E",
+ "question_id": "q36",
+ "pmids": [
+  "30187620",
+  "42497473",
+  "42920001",
+  "24401727"
+ ],
+ "answer": "Yes, GLP-1 receptor agonists (GLP-1RAs) consistently reduce antipsychotic-induced weight gain, as demonstrated across multiple systematic reviews and meta-analyses. They produce clinically meaningful reductions in body weight, BMI, waist circumference, and glycemic markers in antipsychotic-treated patients with schizophrenia. The effect appears to vary by agent, with semaglutide showing the largest reduction, followed by liraglutide, while exenatide shows smaller, sometimes non-significant effects. The benefits are particularly pronounced in patients treated with clozapine or olanzapine. The main adverse effects are gastrointestinal in nature (nausea, vomiting, constipation).",
+ "verdicts": [
+  {
+   "claim": "A meta-analysis of individual participant data found that GLP-1RAs produced significantly greater body weight loss compared to controls in antipsychotic-treated patients.",
+   "cited_quote": "body weight loss was 3.71 kg (95% CI = 2.44-4.99 kg) greater for GLP-1RA versus control (p < 0.001)",
+   "source": "30187620",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"body weight loss was 3.71 kg (95% CI = 2.44-4.99 kg) greater for GLP-1RA versus control (p < 0.001)\" based on \"Individual participant data from studies randomizing patients to GLP-1RA or control were meta-analysed.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "GLP-1RAs also significantly reduced waist circumference, BMI, HbA1c, fasting glucose, and visceral adiposity in antipsychotic-treated patients.",
+   "cited_quote": "Waist circumference, body mass index, HbA1c, fasting glucose and visceral adiposity were each significantly lower with GLP-1RA.",
+   "source": "30187620",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Waist circumference, body mass index, HbA1c, fasting glucose and visceral adiposity were each significantly lower with GLP-1RA,\" confirming all five secondary outcomes listed in the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The weight loss benefit of GLP-1RAs was especially pronounced in patients treated with clozapine or olanzapine.",
+   "cited_quote": "Body weight loss with GLP-1RAs was greater for clozapine/olanzapine-treated patients (n = 141) than other antipsychotics (n = 27) (4.70 kg, 95% CI = 3.13-6.27 vs. 1.5 kg, 95% CI = -1.47-4.47) (p < 0.001).",
+   "source": "30187620",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Body weight loss with GLP-1RAs was greater for clozapine/olanzapine-treated patients (n = 141) than other antipsychotics (n = 27) (4.70 kg, 95% CI = 3.13-6.27 vs. 1.5 kg, 95% CI = -1.47-4.47) (p < 0.001),\" confirming the weight loss benefit was especially pronounced in clozapine/olanzapine-treated patients.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A larger meta-analysis of eight randomized clinical trials confirmed that GLP-1RAs significantly reduced body weight, BMI, waist circumference, and HbA1c in antipsychotic-treated patients with schizophrenia.",
+   "cited_quote": "GLP-1RAs significantly reduced body weight (MD -6.47; 95% CI, -9.61 to -3.32), body mass index (MD -2.83; 95% CI, -3.81 to -1.86), waist circumference (MD -5.35; 95% CI, -6.60 to -4.09), and glycated hemoglobin levels (MD -0.32; 95% CI, -0.39 to -0.26) compared with placebo or standard care.",
+   "source": "42497473",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Eight randomized clinical trials including 523 participants were analyzed. GLP-1RAs significantly reduced body weight (MD -6.47; 95% CI, -9.61 to -3.32), body mass index (MD -2.83; 95% CI, -3.81 to -1.86), waist circumference (MD -5.35; 95% CI, -6.60 to -4.09), and glycated hemoglobin levels (MD -0.32; 95% CI, -0.39 to -0.26) compared with placebo or standard care\" in antipsychotic-treated patients with schizophrenia.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "Across agents, semaglutide showed the largest weight reduction, liraglutide a moderate significant reduction, and exenatide a smaller non-significant reduction.",
+   "cited_quote": "exenatide showed a smaller and non-significant reduction in body weight, liraglutide showed a significant moderate reduction, and semaglutide showed the largest reduction.",
+   "source": "42497473",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"exenatide showed a smaller and non-significant reduction in body weight, liraglutide showed a significant moderate reduction, and semaglutide showed the largest reduction.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Another meta-analysis of eight RCTs found significant reductions in body weight, BMI, HbA1c, waist circumference, visceral fat mass, and LDL-C with GLP-1RA treatment.",
+   "cited_quote": "GLP-1RAs treatment was associated with significant reductions in body weight (MD = -6.54 kg, 95% CI: -9.80 to -3.29, P < 0.001, I2 = 92%), BMI (MD = -2.34 kg/m2, 95% CI: -3.34 to -1.34, P < 0.001, I² = 85%), HbA1c (MD = -0.32%, 95% CI: -0.39 to -0.26, P < 0.001, I² = 52%), waist circumference (MD = -5.22 cm, 95% CI: -6.55 to -3.88, P < 0.001, I2 = 27%), visceral fat mass (MD = -0.31 kg, 95% CI: -0.46 to -0.16, P < 0.001, I2 = 11%), and LDL-C (MD = -0.16 mmol/L, 95% CI: -0.31 to -0.01, P = 0.03, I2 = 54%)",
+   "source": "42920001",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Eight RCTs involving 535 randomized participants were included. GLP-1RAs treatment was associated with significant reductions in body weight (MD = -6.54 kg)...BMI (MD = -2.34 kg/m2)...HbA1c (MD = -0.32%)...waist circumference (MD = -5.22 cm)...visceral fat mass (MD = -0.31 kg)...and LDL-C (MD = -0.16 mmol/L),\" which directly establishes all elements of the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Weight reduction was greatest with semaglutide, followed by liraglutide, and increased with longer treatment duration.",
+   "cited_quote": "Weight reduction was greatest with semaglutide, followed by liraglutide, and increased with longer treatment duration (both P for subgroup differences < 0.05).",
+   "source": "42920001",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Weight reduction was greatest with semaglutide, followed by liraglutide, and increased with longer treatment duration (both P for subgroup differences < 0.05).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "GLP-1RAs were associated with higher risks of gastrointestinal adverse events including nausea, vomiting, and constipation.",
+   "cited_quote": "GLP-1RAs were associated with higher risks of nausea (RR = 1.61, 95% CI: 1.20 to 2.16), vomiting (RR = 2.10, 95% CI: 1.32 to 3.35), and constipation (RR = 2.34, 95% CI: 1.23 to 4.47)",
+   "source": "42920001",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"GLP-1RAs were associated with higher risks of nausea (RR = 1.61, 95% CI: 1.20 to 2.16), vomiting (RR = 2.10, 95% CI: 1.32 to 3.35), and constipation (RR = 2.34, 95% CI: 1.23 to 4.47),\" which fully establishes the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The overall conclusion across reviews is that GLP-1RAs are effective and tolerable for antipsychotic-associated body weight gain.",
+   "cited_quote": "GLP-1RAs are effective and tolerable for antipsychotic-associated body weight gain, particularly clozapine/olanzapine-treated patients.",
+   "source": "30187620",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage's conclusion directly states: \"GLP-1RAs are effective and tolerable for antipsychotic-associated body weight gain, particularly clozapine/olanzapine-treated patients.\"",
+   "confidence": 0.98
+  }
+ ]
+}

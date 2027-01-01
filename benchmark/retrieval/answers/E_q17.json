@@ -1,0 +1,97 @@
+{
+ "system": "E",
+ "question_id": "q17",
+ "pmids": [
+  "41406444",
+  "41903177",
+  "41940793",
+  "42114520"
+ ],
+ "answer": "Tirzepatide compared favorably with dulaglutide for cardiovascular outcomes across several analyses from the SURPASS-CVOT trial:\n\n1. **Primary MACE-3 endpoint (noninferiority):** In the main trial, tirzepatide was noninferior to dulaglutide for the composite of cardiovascular death, myocardial infarction, or stroke, with a hazard ratio of 0.92 (95.3% CI, 0.83–1.01; P=0.003 for noninferiority), though it did not achieve superiority (P=0.09).\n\n2. **Broad cardiorenal composite (post hoc):** A post hoc analysis found that tirzepatide was associated with a significantly lower incidence of a 6-component composite cardiorenal outcome (all-cause mortality, MI, stroke, coronary revascularization, hospitalization for heart failure, and adverse kidney outcomes) compared with dulaglutide (HR 0.84; 95% CI, 0.79–0.90; P<0.001).\n\n3. **Indirect comparison vs. placebo:** An indirect analysis using REWIND trial data estimated that tirzepatide versus placebo was associated with lower MACE-3 (HR 0.72; 95% CI 0.55–0.94), lower CV death or heart failure (HR 0.70), and lower all-cause death (HR 0.61).\n\n4. **Gastrointestinal adverse events** were more common with tirzepatide than dulaglutide in both the primary trial and post hoc analyses, though other adverse events were similar between groups.",
+ "verdicts": [
+  {
+   "claim": "Tirzepatide was noninferior to dulaglutide for the primary composite endpoint of cardiovascular death, myocardial infarction, or stroke, with a hazard ratio of 0.92.",
+   "cited_quote": "A primary end-point event occurred in 801 patients (12.2%) in the tirzepatide group and 862 (13.1%) in the dulaglutide group (hazard ratio, 0.92; 95.3% confidence interval, 0.83 to 1.01; P = 0.003 for noninferiority; P = 0.09 for superiority).",
+   "source": "41406444",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A primary end-point event occurred in 801 patients (12.2%) in the tirzepatide group and 862 (13.1%) in the dulaglutide group (hazard ratio, 0.92; 95.3% confidence interval, 0.83 to 1.01; P = 0.003 for noninferiority)\" and the conclusion confirms \"tirzepatide was noninferior to dulaglutide with respect to a composite of death from cardiovascular causes, myocardial infarction, or stroke.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Tirzepatide did not achieve superiority over dulaglutide for the primary MACE-3 endpoint.",
+   "cited_quote": "P = 0.09 for superiority",
+   "source": "41406444",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"P = 0.09 for superiority,\" indicating that the superiority threshold was not met, and the upper limit of the confidence interval (1.01) was not less than 1.00, which was the pre-specified criterion for superiority.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In a post hoc analysis, tirzepatide was associated with a significantly lower incidence of a broad 6-component composite cardiorenal outcome compared with dulaglutide.",
+   "cited_quote": "the primary cardiorenal end point occurred in 1559 tirzepatide-treated patients (23.7%) and 1803 dulaglutide-treated patients (27.4%; hazard ratio [HR], 0.84; 95% CI, 0.79-0.90; P < .001).",
+   "source": "41903177",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the dual GLP-1 and GIP agonist tirzepatide, compared with the GLP-1 agonist dulaglutide, was associated with a lower incidence of a broad 6-component composite cardiovascular and kidney end point\" with a statistically significant result (HR, 0.84; 95% CI, 0.79-0.90; P < .001) in a post hoc analysis.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Sensitivity analyses in the post hoc study showed similar hazard ratios for narrower composite endpoints excluding kidney or heart failure outcomes.",
+   "cited_quote": "Sensitivity analyses showed similar hazard ratios for a narrower 5-component end point (without the kidney composite outcomes: HR, 0.86; 95% CI, 0.80-0.93) and the 4-component composite (without either kidney or heart failure end points: HR, 0.86; 95% CI, 0.80-0.93).",
+   "source": "41903177",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Sensitivity analyses showed similar hazard ratios for a narrower 5-component end point (without the kidney composite outcomes: HR, 0.86; 95% CI, 0.80-0.93) and the 4-component composite (without either kidney or heart failure end points: HR, 0.86; 95% CI, 0.80-0.93).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "An indirect comparison with imputed placebo estimated that tirzepatide was associated with lower MACE-3 compared with placebo.",
+   "cited_quote": "tirzepatide versus placebo was associated with lower MACE-3 (HR 0.72; 95% CI 0.55, 0.94), death from CV cause or heart failure events (HR 0.70; 95% CI 0.51, 0.96), and all-cause death (HR 0.61; 95% CI 0.45, 0.82).",
+   "source": "41940793",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"tirzepatide versus placebo was associated with lower MACE-3 (HR 0.72; 95% CI 0.55, 0.94)\" in the context of \"indirect treatment effect comparisons.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Gastrointestinal adverse events were more common with tirzepatide than dulaglutide in the main trial.",
+   "cited_quote": "more gastrointestinal adverse events were observed in the tirzepatide group",
+   "source": "41406444",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"more gastrointestinal adverse events were observed in the tirzepatide group,\" confirming that gastrointestinal adverse events were more common with tirzepatide than dulaglutide.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Gastrointestinal adverse events were also more common with tirzepatide in the post hoc analysis.",
+   "cited_quote": "Gastrointestinal adverse events were more common with tirzepatide (2827 patients [42.5%]) than dulaglutide (2387 patients [35.9%]) treatment. Other adverse events were similar.",
+   "source": "41903177",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Gastrointestinal adverse events were more common with tirzepatide (2827 patients [42.5%]) than dulaglutide (2387 patients [35.9%]) treatment.\"",
+   "confidence": 1.0
+  }
+ ]
+}

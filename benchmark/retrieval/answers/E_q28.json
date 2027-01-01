@@ -1,0 +1,109 @@
+{
+ "system": "E",
+ "question_id": "q28",
+ "pmids": [
+  "39555826",
+  "39556714",
+  "40903131",
+  "40701669"
+ ],
+ "answer": "Based on the SUMMIT trial and its analyses, tirzepatide significantly reduces the risk of worsening heart failure in people with obesity and heart failure with preserved ejection fraction (HFpEF). Specifically:\n\n1. **Worsening heart failure events**: Tirzepatide reduced worsening heart failure events compared to placebo (8.0% vs. 14.2%), with a hazard ratio of 0.54.\n2. **Composite endpoint**: The combined risk of cardiovascular death or worsening heart failure was significantly lower with tirzepatide (hazard ratio 0.62), with the benefit primarily driven by fewer worsening heart failure events.\n3. **Consistent benefit regardless of diabetes status**: The reduction in worsening heart failure was similar in patients with and without type 2 diabetes.\n4. **Consistent benefit regardless of BMI or waist-height ratio**: Tirzepatide consistently reduced the risk of worsening heart failure or cardiovascular death regardless of baseline BMI or central adiposity.\n5. **Improved health status and functional capacity**: Tirzepatide also improved quality of life (KCCQ-CSS), 6-minute walk distance, NYHA functional class, and reduced the need for heart failure medications.",
+ "verdicts": [
+  {
+   "claim": "Worsening heart failure events occurred in significantly fewer patients in the tirzepatide group (8.0%) compared to placebo (14.2%), with a hazard ratio of 0.54.",
+   "cited_quote": "Worsening heart-failure events occurred in 29 patients (8.0%) in the tirzepatide group and in 52 patients (14.2%) in the placebo group (hazard ratio, 0.54; 95% CI, 0.34 to 0.85)",
+   "source": "39555826",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Worsening heart-failure events occurred in 29 patients (8.0%) in the tirzepatide group and in 52 patients (14.2%) in the placebo group (hazard ratio, 0.54; 95% CI, 0.34 to 0.85).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide led to a lower risk of the composite of cardiovascular death or worsening heart failure compared to placebo.",
+   "cited_quote": "Treatment with tirzepatide led to a lower risk of a composite of death from cardiovascular causes or worsening heart failure than placebo and improved health status in patients with heart failure with preserved ejection fraction and obesity.",
+   "source": "39555826",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Treatment with tirzepatide led to a lower risk of a composite of death from cardiovascular causes or worsening heart failure than placebo,\" with a hazard ratio of 0.62 (95% CI, 0.41 to 0.95; P = 0.026).",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The overall cardiovascular death or worsening heart failure benefit of tirzepatide was primarily related to fewer worsening heart failure events.",
+   "cited_quote": "Overall, cardiovascular death or worsening heart failure events occurred less frequently in the tirzepatide group (HR: 0.62; 95% CI: 0.41-0.95; P = 0.026), primarily related to fewer worsening heart failure events.",
+   "source": "40903131",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"cardiovascular death or worsening heart failure events occurred less frequently in the tirzepatide group (HR: 0.62; 95% CI: 0.41-0.95; P = 0.026), primarily related to fewer worsening heart failure events.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide produced consistent beneficial effects across all composites of death and worsening heart failure events, with hazard ratios ranging from 0.41 to 0.67.",
+   "cited_quote": "tirzepatide produced a consistent beneficial effect across all composites of death and worsening heart failure events, analyzed as time to first event (hazard ratios, 0.41-0.67).",
+   "source": "39556714",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"tirzepatide produced a consistent beneficial effect across all composites of death and worsening heart failure events, analyzed as time to first event (hazard ratios, 0.41-0.67).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The reduction in worsening heart failure with tirzepatide was similar in patients with and without type 2 diabetes.",
+   "cited_quote": "The effect in patients with or without diabetes was similar: HR of 0.64 (95% CI: 0.35-1.15) in patients with diabetes and 0.61 (95% CI: 0.33-1.10) in patients without diabetes (Pinteraction = 0.95).",
+   "source": "40903131",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"The effect in patients with or without diabetes was similar: HR of 0.64 (95% CI: 0.35-1.15) in patients with diabetes and 0.61 (95% CI: 0.33-1.10) in patients without diabetes (Pinteraction = 0.95),\" directly establishing that the reduction in cardiovascular death or worsening heart failure events was similar across both groups.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "Tirzepatide consistently reduced the risk of worsening heart failure or cardiovascular death regardless of baseline BMI or waist-height ratio.",
+   "cited_quote": "There was no evidence of heterogeneity in the effect of tirzepatide on the risk of worsening HF or cardiovascular death by BMI or WHR tertile.",
+   "source": "40701669",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Tirzepatide consistently reduced the risk of HF or cardiovascular death regardless of baseline BMI\" and earlier notes \"There was no evidence of heterogeneity in the effect of tirzepatide on the risk of worsening HF or cardiovascular death by BMI or WHR tertile.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Tirzepatide improved KCCQ clinical summary score, 6-minute walk distance, quality of life, and reduced heart failure medication burden.",
+   "cited_quote": "Tirzepatide produced a comprehensive, meaningful improvement in heart failure across multiple complementary domains; enhanced health status, quality of life, functional capacity, exercise tolerance, and well-being; and reduced symptoms and medication burden in patients with heart failure with preserved ejection fraction and obesity.",
+   "source": "39556714",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"tirzepatide increased the Kansas City Cardiomyopathy Questionnaire Clinical Summary Score by 6.9 points...6-minute walk distance 18.3 meters...and EQ-5D-5L 0.06\" (quality of life measure), and \"required fewer heart failure medications (P=0.015).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Tirzepatide shifted patients to a more favorable NYHA functional class and required fewer heart failure medications.",
+   "cited_quote": "The tirzepatide group shifted to a more favorable Patient Global Impression of Severity Overall Health score (proportional odds ratio, 1.99 [95% CI, 1.44-2.76]) and New York Heart Association class (proportional odds ratio, 2.26 [95% CI, 1.54-3.31]; both P<0.001) and required fewer heart failure medications (P=0.015).",
+   "source": "39556714",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The tirzepatide group shifted to a more favorable...New York Heart Association class (proportional odds ratio, 2.26 [95% CI, 1.54-3.31]; both P<0.001) and required fewer heart failure medications (P=0.015).\"",
+   "confidence": 1.0
+  }
+ ]
+}

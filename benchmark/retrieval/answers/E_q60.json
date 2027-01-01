@@ -1,0 +1,37 @@
+{
+ "system": "E",
+ "question_id": "q60",
+ "pmids": [
+  "40975112",
+  "39037553",
+  "40510020",
+  "40717199"
+ ],
+ "answer": "The provided passages do not contain data specifically on weight loss achieved by tirzepatide in adolescents with obesity without diabetes. The SURPASS-PEDS trial (PMID: 40975112) studied tirzepatide in children and adolescents aged 10–18 years, but these participants had type 2 diabetes (not obesity without diabetes), and the weight outcome reported was BMI reduction rather than overall weight loss. The other passages address weight loss in adults without diabetes or in adults with early-onset obesity, not in adolescents without diabetes.\n\nWhat can be said from the available evidence is that in adolescents with type 2 diabetes, tirzepatide resulted in significant BMI reductions of 7.4% (5 mg) and 11.2% (10 mg) compared to 0.4% with placebo at 30 weeks. No data on weight loss in adolescents with obesity but without diabetes are available in these passages.",
+ "verdicts": [
+  {
+   "claim": "The SURPASS-PEDS trial studied tirzepatide in children and adolescents aged 10 to under 18 years with youth-onset type 2 diabetes, not obesity without diabetes.",
+   "cited_quote": "Participants aged 10 to <18 years with youth-onset type 2 diabetes inadequately controlled with metformin and/or basal insulin were randomly assigned (1:1:1) to receive tirzepatide 5 mg, 10 mg, or placebo",
+   "source": "40975112",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states \"Participants aged 10 to <18 years with youth-onset type 2 diabetes inadequately controlled with metformin and/or basal insulin,\" confirming the trial studied tirzepatide in children and adolescents with youth-onset type 2 diabetes, not obesity without diabetes.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In adolescents with type 2 diabetes, tirzepatide resulted in BMI reductions of 7.4% and 11.2% for the 5 mg and 10 mg groups, respectively, compared with 0.4% in the placebo group at 30 weeks.",
+   "cited_quote": "Tirzepatide also resulted in significant reductions in BMI of 7·4% and 11·2% for the 5 mg and 10 mg groups, respectively, compared with 0·4% in the placebo group at 30 weeks.",
+   "source": "40975112",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Tirzepatide also resulted in significant reductions in BMI of 7·4% and 11·2% for the 5 mg and 10 mg groups, respectively, compared with 0·4% in the placebo group at 30 weeks.\"",
+   "confidence": 1.0
+  }
+ ]
+}

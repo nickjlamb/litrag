@@ -1,0 +1,133 @@
+{
+ "system": "C",
+ "question_id": "q44",
+ "pmids": [
+  "40810985",
+  "34894326",
+  "29756388",
+  "36596264"
+ ],
+ "answer": "The evidence on whether semaglutide increases the risk of diabetic retinopathy (DR) progression or complications is mixed and nuanced:\n\n1. **Overall risk (all comparators combined):** Most large meta-analyses find no statistically significant overall increase in DR risk when semaglutide is compared to all controls combined. A 78-trial meta-analysis (73,640 participants) found no significant association (OR 1.04; 95% CI 0.92–1.17), and a 23-trial meta-analysis (22,096 patients) similarly found no significant overall increase (RR 1.14, 95% CI 0.98–1.33).\n\n2. **Versus placebo specifically:** When semaglutide is compared only to placebo (rather than active comparators), the risk of DR appears elevated. One meta-analysis found an increased DR risk versus placebo (RR 1.24, 95% CI 1.03–1.50), and an earlier systematic review reported an odds ratio of 1.32 (95% CI 0.98–1.77) versus placebo, though this did not reach statistical significance.\n\n3. **Subcutaneous semaglutide and A1c reduction:** The risk appears particularly associated with parenteral (subcutaneous) semaglutide, especially when used for more than one year and when A1c reductions exceed 1.0%. This suggests a possible \"early worsening\" phenomenon linked to rapid glycemic improvement.\n\n4. **High-risk subgroups:** Older patients (≥60 years) and those with longer diabetes duration (≥10 years) appear to face a higher DR risk when using semaglutide.\n\n5. **Clinical context:** Despite the elevated relative risk in some analyses, the absolute risk difference for DR worsening with semaglutide is small compared to its cardiovascular benefits, though close ophthalmologic monitoring is recommended when initiating therapy.\n\nIn summary, semaglutide does not appear to significantly increase overall DR risk, but specific subgroups and conditions (placebo comparison, subcutaneous route, large A1c drops, longer duration, older/longer-duration diabetes patients) may face a modestly elevated risk. Ophthalmologic collaboration and baseline retinopathy grading are advised.",
+ "verdicts": [
+  {
+   "claim": "A large meta-analysis of 78 trials with 73,640 participants found that semaglutide did not significantly increase or reduce the risk of diabetic retinopathy overall.",
+   "cited_quote": "Semaglutide did not increase or reduce the risk of eye disorders (OR, 1.01; 95% CI, 0.91-1.12) or diabetic retinopathy (OR, 1.04; 95% CI, 0.92-1.17).",
+   "source": "40810985",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A total of 78 trials with 73 640 participants were included\" and \"Semaglutide did not increase or reduce the risk of...diabetic retinopathy (OR, 1.04; 95% CI, 0.92-1.17).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A meta-analysis of 23 randomized trials found that overall, semaglutide was not associated with increased diabetic retinopathy risk compared with all controls combined.",
+   "cited_quote": "Overall, semaglutide was not associated with increased DR risk compared with controls when all trials were combined (RR 1.14, 95% CI 0.98-1.33).",
+   "source": "34894326",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Overall, semaglutide was not associated with increased DR risk compared with controls when all trials were combined (RR 1.14, 95% CI 0.98-1.33)\" across \"23 randomized trials involving 22,096 patients.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "When compared specifically to placebo, semaglutide was associated with a statistically significant increased risk of diabetic retinopathy.",
+   "cited_quote": "Subgroup analysis showed that semaglutide was associated with an increased risk of DR compared with placebo (RR 1.24, 95% CI 1.03-1.50).",
+   "source": "34894326",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Subgroup analysis showed that semaglutide was associated with an increased risk of DR compared with placebo (RR 1.24, 95% CI 1.03-1.50),\" which is statistically significant as the confidence interval excludes 1.0.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Older patients (≥60 years) and those with longer diabetes duration (≥10 years) had an increased risk of diabetic retinopathy when using semaglutide.",
+   "cited_quote": "patient age ≥ 60 years and diabetes duration ≥ 10 years were also factors for increased risk of DR when using semaglutide (RR 1.27, 95% CI 1.02-1.59; RR 1.28, 95% CI 1.04-1.58, respectively).",
+   "source": "34894326",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"patient age ≥ 60 years and diabetes duration ≥ 10 years were also factors for increased risk of DR when using semaglutide (RR 1.27, 95% CI 1.02-1.59; RR 1.28, 95% CI 1.04-1.58, respectively).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "An earlier systematic review found the odds ratio for diabetic retinopathy with semaglutide versus placebo was 1.32, though this did not reach statistical significance.",
+   "cited_quote": "the odds ratio for diabetic retinopathy compared with placebo was 1.32 (95% CI, 0.98-1.77).",
+   "source": "29756388",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"the odds ratio for diabetic retinopathy compared with placebo was 1.32 (95% CI, 0.98-1.77),\" and since the confidence interval crosses 1.0, this result did not reach statistical significance, consistent with the claim.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "Across the GLP-1 RA drug class as a whole, there was no significant increase in retinopathy risk, but parenteral semaglutide specifically showed a significant increase.",
+   "cited_quote": "For the GLP1-RA class, there was no increase in the relative rate (rr) for retinopathy (rr = 1.09,95%CI; 0.925,1.289, p = 0.30), with only an increase with parenteral semaglutide (rr = 1.73; 1.10:2.71, p = 0.02).",
+   "source": "36596264",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"For the GLP1-RA class, there was no increase in the relative rate (rr) for retinopathy (rr = 1.09, 95%CI; 0.925,1.289, p = 0.30), with only an increase with parenteral semaglutide (rr = 1.73; 1.10:2.71, p = 0.02).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The increased diabetic retinopathy risk with subcutaneous semaglutide was predominantly seen when used for more than one year and when A1c reductions exceeded 1.0%.",
+   "cited_quote": "The change in DR was predominantly found for subcutaneous semaglutide given for >1 year (rr = 1.559,1.068,2.276, p = 0.022) and with decreases in A1c > 1.0% (rr = 1.59; 1.092,2.316, p = 0.016).",
+   "source": "36596264",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The change in DR was predominantly found for subcutaneous semaglutide given for >1 year (rr = 1.559,1.068,2.276, p = 0.022) and with decreases in A1c > 1.0% (rr = 1.59; 1.092,2.316, p = 0.016).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Despite the elevated relative risk for DR with semaglutide, the absolute risk difference for worsening retinopathy is small compared to its cardiovascular benefit, with NNH of 77 versus NNT of 43 for MACE.",
+   "cited_quote": "The computation for semaglutide was NNH = 77 and NNT = 43.",
+   "source": "36596264",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The computation for semaglutide was NNH = 77 and NNT = 43,\" confirming the specific NNH and NNT values cited in the claim, and the overall meta-analysis frames this as a balance of retinopathy risk versus cardiovascular benefit.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "Close collaboration with ophthalmology to grade baseline retinopathy is recommended when initiating semaglutide.",
+   "cited_quote": "There should be close collaboration with ophthalmology to grade the baseline degree of retinopathy when initiating and following patients.",
+   "source": "36596264",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"There should be close collaboration with ophthalmology to grade the baseline degree of retinopathy when initiating and following patients.\"",
+   "confidence": 0.95
+  },
+  {
+   "claim": "The current evidence on diabetic retinopathy risk with semaglutide is sufficient to avoid missing alternative results, according to trial sequential analysis.",
+   "cited_quote": "TSA provided evidence that the sample size was sufficient to avoid missing alternative results for diabetic retinopathy but not for NAION.",
+   "source": "40810985",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states: \"TSA provided evidence that the sample size was sufficient to avoid missing alternative results for diabetic retinopathy but not for NAION,\" directly confirming the claim.",
+   "confidence": 0.99
+  }
+ ]
+}

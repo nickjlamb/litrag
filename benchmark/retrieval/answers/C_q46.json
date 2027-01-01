@@ -1,0 +1,61 @@
+{
+ "system": "C",
+ "question_id": "q46",
+ "pmids": [
+  "28244632",
+  "31422062",
+  "22236411",
+  "41883191"
+ ],
+ "answer": "Based on the provided passages, GLP-1 receptor agonists are associated with an increased risk of cholelithiasis (gallstones), but the evidence on broader biliary disease is limited to this finding. One meta-analysis of randomized controlled trials found a statistically significant 30% increased risk of cholelithiasis with GLP-1 receptor agonist therapy, while another large meta-analysis of cardiovascular outcome trials did not specifically report on cholelithiasis but found no increase in pancreatitis or pancreatic cancer.",
+ "verdicts": [
+  {
+   "claim": "A meta-analysis of GLP-1 receptor agonist trials found a significantly increased risk of cholelithiasis compared to comparator arms.",
+   "cited_quote": "a significantly increased risk of cholelithiasis (MH-OR [95% CI] 1.30 [1.01-1.68], P = .041) was detected",
+   "source": "28244632",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"a significantly increased risk of cholelithiasis (MH-OR [95% CI] 1.30 [1.01-1.68], P = .041) was detected\" in the results of this meta-analysis of GLP-1 receptor agonist trials.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The authors concluded that GLP-1 receptor agonist therapy is associated with an increased risk of cholelithiasis that warrants further investigation.",
+   "cited_quote": "therapy with those drugs is associated with an increased risk of cholelithiasis, which deserves further investigation",
+   "source": "28244632",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"therapy with those drugs is associated with an increased risk of cholelithiasis, which deserves further investigation,\" matching the claim precisely.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The same meta-analysis confirmed that GLP-1 receptor agonists are safe with respect to pancreatitis, with no significant increase in risk.",
+   "cited_quote": "The incidence of pancreatitis and pancreatic cancer with GLP1-RA was not significantly different from that observed in comparator arms (MH-OR [95% CI] 0.93 [0.65-1.34], P = .71, and 0.94 [0.52-1.70], P = .84, respectively)",
+   "source": "28244632",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Presently available data confirm the safety of GLP-1 receptor agonists for pancreatitis,\" and the results show \"The incidence of pancreatitis...with GLP1-RA was not significantly different from that observed in comparator arms (MH-OR [95% CI] 0.93 [0.65-1.34], P = .71).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A separate meta-analysis of cardiovascular outcome trials also found no increase in risk of pancreatitis or pancreatic cancer with GLP-1 receptor agonists.",
+   "cited_quote": "There was no increase in risk of severe hypoglycaemia, pancreatitis, or pancreatic cancer.",
+   "source": "31422062",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states \"There was no increase in risk of severe hypoglycaemia, pancreatitis, or pancreatic cancer,\" directly confirming the claim about no increased risk of pancreatitis or pancreatic cancer with GLP-1 receptor agonists in this meta-analysis of cardiovascular outcome trials.",
+   "confidence": 0.95
+  }
+ ]
+}

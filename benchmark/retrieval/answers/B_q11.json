@@ -1,0 +1,12 @@
+{
+ "system": "B",
+ "question_id": "q11",
+ "pmids": [
+  "42119587",
+  "38078870",
+  "40510020",
+  "40903801"
+ ],
+ "answer": "The provided passages do not address whether tirzepatide produces additional weight loss following an intensive lifestyle intervention. The studies described (SURMOUNT-MAINTAIN and SURMOUNT-4) examine tirzepatide's role in maintaining weight loss after an initial open-label tirzepatide lead-in period, not after an intensive lifestyle intervention. The meta-analysis (PMID 40510020) compares tirzepatide to placebo in individuals with overweight or obesity without diabetes, but does not specifically evaluate tirzepatide as an add-on to an intensive lifestyle intervention. Therefore, the passages cannot answer this question.",
+ "verdicts": []
+}

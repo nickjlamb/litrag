@@ -1,0 +1,109 @@
+{
+ "system": "C",
+ "question_id": "q30",
+ "pmids": [
+  "40774158",
+  "42412744",
+  "38912654",
+  "41616874"
+ ],
+ "answer": "Yes, tirzepatide significantly reduces the severity of obstructive sleep apnea (OSA). Evidence from phase 3 randomized controlled trials (SURMOUNT-OSA) and a systematic review/meta-analysis consistently demonstrates that tirzepatide substantially reduces the apnea-hypopnea index (AHI), hypoxic burden, and improves patient-reported outcomes related to sleep quality, functioning, and health-related quality of life in people with moderate-to-severe OSA and obesity.",
+ "verdicts": [
+  {
+   "claim": "In Trial 1 (participants not using PAP), tirzepatide reduced the AHI by a mean of 25.3 events per hour compared to 5.3 events per hour with placebo, yielding an estimated treatment difference of -20.0 events per hour.",
+   "cited_quote": "In trial 1, the mean change in AHI at week 52 was -25.3 events per hour (95% confidence interval [CI], -29.3 to -21.2) with tirzepatide and -5.3 events per hour (95% CI, -9.4 to -1.1) with placebo, for an estimated treatment difference of -20.0 events per hour (95% CI, -25.8 to -14.2) (P<0.001).",
+   "source": "38912654",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In trial 1, the mean change in AHI at week 52 was -25.3 events per hour...with tirzepatide and -5.3 events per hour...with placebo, for an estimated treatment difference of -20.0 events per hour.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In Trial 2 (participants using PAP), tirzepatide reduced the AHI by a mean of 29.3 events per hour compared to 5.5 events per hour with placebo, yielding an estimated treatment difference of -23.8 events per hour.",
+   "cited_quote": "In trial 2, the mean change in AHI at week 52 was -29.3 events per hour (95% CI, -33.2 to -25.4) with tirzepatide and -5.5 events per hour (95% CI, -9.9 to -1.2) with placebo, for an estimated treatment difference of -23.8 events per hour (95% CI, -29.6 to -17.9) (P<0.001).",
+   "source": "38912654",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In trial 2, the mean change in AHI at week 52 was -29.3 events per hour...with tirzepatide and -5.5 events per hour...with placebo, for an estimated treatment difference of -23.8 events per hour.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide also significantly improved hypoxic burden, hsCRP concentration, systolic blood pressure, and sleep-related patient-reported outcomes.",
+   "cited_quote": "Among persons with moderate-to-severe obstructive sleep apnea and obesity, tirzepatide reduced the AHI, body weight, hypoxic burden, hsCRP concentration, and systolic blood pressure and improved sleep-related patient-reported outcomes.",
+   "source": "38912654",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the conclusions: \"tirzepatide reduced the AHI, body weight, hypoxic burden, hsCRP concentration, and systolic blood pressure and improved sleep-related patient-reported outcomes,\" and further confirms in the results that \"Significant improvements in the measurements for all prespecified key secondary end points were observed with tirzepatide as compared with placebo.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A meta-analysis found that tirzepatide ranked highest among novel antidiabetic agents for producing the greatest AHI reduction.",
+   "cited_quote": "The NMA results suggested that tirzepatide ranking highest of producing the greatest AHI reduction (MD = -21.85 events/h, 95 % CI [-27.52, -16.34]), along with the most substantial decreases in body weight (MD = -19.41 kg, 95 % CI [-21.00, -17.82]) and blood pressure (MDSBP = -5.86 mmHg, 95 % CI [-7.97, -3.74]; MDDBP = -1.96 mmHg, 95 % CI [-3.45, -0.46]).",
+   "source": "41616874",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The NMA results suggested that tirzepatide ranking highest of producing the greatest AHI reduction (MD = -21.85 events/h, 95 % CI [-27.52, -16.34]),\" confirming the claim that tirzepatide ranked highest among novel antidiabetic agents for AHI reduction in this meta-analysis.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Tirzepatide was associated with significant improvements in patient-reported sleep disturbance, sleep-related impairment, functioning, and health-related quality of life.",
+   "cited_quote": "At Week 52, compared with placebo, tirzepatide-treated participants reported significantly improved Patient-Reported Outcomes Measurement Information System (PROMIS) Short-Form Sleep-related Impairment 8a scores, PROMIS Short-Form v1.0 Sleep Disturbance 8b scores, Functional Outcomes of Sleep Questionnaire Activity-Level scores, EQ-5D-5L scores, and most domains of the Short-Form 36 Health Survey, Version 2.",
+   "source": "40774158",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"compared with placebo, tirzepatide-treated participants reported significantly improved Patient-Reported Outcomes Measurement Information System (PROMIS) Short-Form Sleep-related Impairment 8a scores, PROMIS Short-Form v1.0 Sleep Disturbance 8b scores, Functional Outcomes of Sleep Questionnaire Activity-Level scores, EQ-5D-5L scores, and most domains of the Short-Form 36 Health Survey,\" which directly establishes improvements in sleep disturbance, sleep-related impairment, functioning, and HRQoL.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Participants with worse fatigue, sleepiness, and sleep quality at baseline generally experienced larger improvements in patient-reported outcomes with tirzepatide than those with milder symptoms.",
+   "cited_quote": "Participants with worse fatigue, sleepiness, and sleep quality at baseline generally had larger improvements on related PROMs than those with milder symptoms.",
+   "source": "42412744",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Participants with worse fatigue, sleepiness, and sleep quality at baseline generally had larger improvements on related PROMs than those with milder symptoms.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide was associated with consistent improvements in objective assessments including AHI, sleep apnea-specific hypoxic burden, weight, and OSA remission across all baseline symptom severity subgroups.",
+   "cited_quote": "Tirzepatide treatment was also associated with greater improvements in objective assessments versus placebo, though these changes were generally similar across baseline symptom severity subgroups.",
+   "source": "42412744",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Tirzepatide treatment was associated with similar improvements in objective assessments (apnea-hypopnea index, sleep apnea-specific hypoxic burden, weight, OSA remission) across all symptom severity subgroups in both studies.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "For obesity-related OSA patients intolerant to CPAP therapy, tirzepatide may represent a potential adjunctive or alternative pharmacological option.",
+   "cited_quote": "For obesity-related OSA patients intolerant to continuous positive airway pressure therapy, tirzepatide may represent a potential adjunctive or alternative pharmacological option.",
+   "source": "41616874",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"For obesity-related OSA patients intolerant to continuous positive airway pressure therapy, tirzepatide may represent a potential adjunctive or alternative pharmacological option.\"",
+   "confidence": 1.0
+  }
+ ]
+}

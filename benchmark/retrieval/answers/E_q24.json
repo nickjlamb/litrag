@@ -1,0 +1,85 @@
+{
+ "system": "E",
+ "question_id": "q24",
+ "pmids": [
+  "38061371",
+  "32994159",
+  "36331190",
+  "37062851"
+ ],
+ "answer": "Yes, empagliflozin benefits patients with chronic kidney disease (CKD) who have low or no albuminuria. Evidence from the EMPA-KIDNEY trial shows that empagliflozin slowed the rate of CKD progression across all levels of albuminuria, including those with little or no albuminuria. Notably, patients with lower baseline urinary albumin-to-creatinine ratio (uACR) actually showed a larger *relative* reduction in the chronic eGFR slope compared to those with higher albuminuria. The trial investigators concluded that albuminuria alone should not be used to determine whether to treat with an SGLT2 inhibitor. Additionally, data from the EMPA-REG OUTCOME trial confirmed consistent cardiovascular and kidney benefits across all KDIGO risk categories, which include patients with low albuminuria.",
+ "verdicts": [
+  {
+   "claim": "Empagliflozin slowed the rate of CKD progression among all types of participants in the EMPA-KIDNEY trial, including those with little albuminuria.",
+   "cited_quote": "Empagliflozin slowed the rate of progression of chronic kidney disease among all types of participant in the EMPA-KIDNEY trial, including those with little albuminuria.",
+   "source": "38061371",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the interpretation: \"Empagliflozin slowed the rate of progression of chronic kidney disease among all types of participant in the EMPA-KIDNEY trial, including those with little albuminuria.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Patients with the lowest baseline uACR (<30 mg/g) showed the largest relative reduction in chronic eGFR slope (86%) compared to those with the highest uACR (≥2000 mg/g, 29% reduction).",
+   "cited_quote": "the absolute difference in chronic slopes was lower in patients with lower baseline uACR, but because this group progressed more slowly than those with higher uACR, this translated to a larger relative difference in chronic slopes in this group (86% [36-136] reduction in the chronic slope among those with baseline uACR <30 mg/g compared with a 29% [19-38] reduction for those with baseline uACR ≥2000 mg/g; ptrend<0·0001).",
+   "source": "38061371",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"86% [36-136] reduction in the chronic slope among those with baseline uACR <30 mg/g compared with a 29% [19-38] reduction for those with baseline uACR ≥2000 mg/g.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The EMPA-KIDNEY investigators concluded that albuminuria alone should not be used to determine whether to treat with an SGLT2 inhibitor.",
+   "cited_quote": "Albuminuria alone should not be used to determine whether to treat with an SGLT2 inhibitor.",
+   "source": "38061371",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the INTERPRETATION section: \"Albuminuria alone should not be used to determine whether to treat with an SGLT2 inhibitor.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the EMPA-REG OUTCOME trial, empagliflozin showed consistent risk reductions across all KDIGO risk categories (which include low-albuminuria patients) for both cardiovascular and kidney outcomes.",
+   "cited_quote": "Empagliflozin showed consistent risk reductions across KDIGO categories for cardiovascular outcomes (P values for treatment by subgroup interactions ranged from 0.26 to 0.85) and kidney outcomes (P values for treatment by subgroup interactions ranged from 0.16 to 0.60).",
+   "source": "32994159",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Empagliflozin showed consistent risk reductions across KDIGO categories for cardiovascular outcomes...and kidney outcomes,\" and notes that 47% of patients were in the \"low\" KDIGO risk category (which corresponds to low albuminuria), confirming the consistency extended to low-albuminuria patients.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "The effect of empagliflozin on treatment benefit was unaffected by baseline CKD status, including albuminuria level, in the EMPA-REG OUTCOME trial.",
+   "cited_quote": "The observed effects of empagliflozin versus placebo on cardiovascular and kidney outcomes were consistent across the KDIGO risk categories, indicating that the effect of treatment benefit of empagliflozin was unaffected by baseline CKD status.",
+   "source": "32994159",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage states \"the effect of treatment benefit of empagliflozin was unaffected by baseline CKD status\" and shows consistent effects \"across KDIGO categories,\" which incorporates both eGFR and albuminuria (urinary albumin-creatinine ratio) in the two-dimensional KDIGO classification. However, the passage does not explicitly single out \"albuminuria level\" as an independent factor; it is subsumed within the KDIGO risk categories rather than analyzed separately.",
+   "confidence": 0.75
+  },
+  {
+   "claim": "In the EMPA-KIDNEY trial, results for the primary outcome (kidney disease progression or cardiovascular death) were consistent among patients with or without diabetes and across subgroups defined by eGFR ranges.",
+   "cited_quote": "Results were consistent among patients with or without diabetes and across subgroups defined according to eGFR ranges.",
+   "source": "36331190",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Results were consistent among patients with or without diabetes and across subgroups defined according to eGFR ranges,\" which exactly matches the claim.",
+   "confidence": 1.0
+  }
+ ]
+}

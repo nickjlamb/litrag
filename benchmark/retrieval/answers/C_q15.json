@@ -1,0 +1,73 @@
+{
+ "system": "C",
+ "question_id": "q15",
+ "pmids": [
+  "33397395",
+  "34984808",
+  "24980665",
+  "35546790"
+ ],
+ "answer": "The provided passages do not directly answer whether dulaglutide reduces major cardiovascular events in adults with type 2 diabetes predominantly without established cardiovascular disease. However, the passages do offer some relevant context:\n\n1. The REWIND trial population (referenced in two passages) included patients with type 2 diabetes, cardiovascular risk factors, and only 31% with previous cardiovascular disease — meaning the majority did not have established CVD. However, none of the passages report the primary cardiovascular outcome results of REWIND (i.e., reduction in MACE).\n\n2. One passage notes that GLP-1 receptor agonists have shown significant reductions in major cardiovascular events in recent cardiovascular outcome trials, but does not specify whether this was in patients with or without established CVD.\n\n3. The passages do show that dulaglutide improves several surrogate cardiovascular risk markers (e.g., arterial stiffness, endothelial function, blood pressure, lipids), which may be relevant to cardiovascular risk reduction, but these are not direct cardiovascular event outcomes.\n\n4. Dulaglutide was not associated with a reduced incidence of atrial fibrillation or flutter in the REWIND population.\n\nIn summary, the passages do not provide sufficient data to directly confirm or deny that dulaglutide reduces cardiovascular events specifically in patients predominantly without established cardiovascular disease.",
+ "verdicts": [
+  {
+   "claim": "The REWIND trial population included patients with type 2 diabetes and cardiovascular risk factors, with only 31% having previous cardiovascular disease — meaning the majority did not have established CVD.",
+   "cited_quote": "9543 participants (mean age 66 ± 7 years, with cardiovascular risk factors and 31% with previous cardiovascular disease)",
+   "source": "34984808",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states participants had \"cardiovascular risk factors and 31% with previous cardiovascular disease,\" directly confirming that 31% had prior CVD, meaning the majority (69%) did not have established CVD.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "Recent cardiovascular outcome trials have shown significant reductions in major cardiovascular events with GLP-1 receptor agonists, though the passages do not specify whether this was in patients with or without established CVD.",
+   "cited_quote": "Recent cardiovascular outcome trials have shown significant reductions in major cardiovascular (CV) events with glucagon-like peptide (GLP)-1 receptor agonists.",
+   "source": "33397395",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage confirms that \"Recent cardiovascular outcome trials have shown significant reductions in major cardiovascular (CV) events with glucagon-like peptide (GLP)-1 receptor agonists,\" but it does not address whether this was in patients with or without established CVD — making the claim's qualifier about the absence of that specification accurate, though the passage itself simply omits that detail rather than explicitly stating it.",
+   "confidence": 0.75
+  },
+  {
+   "claim": "Dulaglutide was not associated with a reduced incidence of atrial fibrillation or flutter in the REWIND trial population.",
+   "cited_quote": "This post hoc analysis of data from the REWIND trial showed that treatment with dulaglutide was not associated with a reduced incidence of AA in this at-risk group of patients with type 2 diabetes.",
+   "source": "34984808",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"treatment with dulaglutide was not associated with a reduced incidence of AA in this at-risk group of patients with type 2 diabetes,\" where AA refers to atrial fibrillation or atrial flutter.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Dulaglutide improved surrogate vascular markers such as arterial stiffness and endothelial function in patients with type 2 diabetes, which may be relevant to cardiovascular risk.",
+   "cited_quote": "subjects with type 2 diabetes treated with conventional therapy plus 1.5 mg/day of subcutaneous dulaglutide compared with subjects treated with conventional therapy alone showed favourable metabolic effects associated with positive effects on vascular health markers such as arterial stiffness and endothelial function markers.",
+   "source": "33397395",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"subjects with type 2 diabetes treated with conventional therapy plus 1.5 mg/day of subcutaneous dulaglutide...showed favourable metabolic effects associated with positive effects on vascular health markers such as arterial stiffness and endothelial function markers,\" and links these to \"cardiovascular risk factors...and cardiovascular events and vascular health surrogate markers.\"",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Dulaglutide 1.5 mg significantly reduced 24-hour systolic blood pressure compared to placebo.",
+   "cited_quote": "dulaglutide 1.5 mg significantly reduced SBP (least squares mean difference [95% confidence interval]), -2.8 mm Hg [-4.6, -1.0]; P≤0.001)",
+   "source": "24980665",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"dulaglutide 1.5 mg significantly reduced SBP (least squares mean difference [95% confidence interval]), -2.8 mm Hg [-4.6, -1.0]; P≤0.001)\" and confirms \"Dulaglutide 1.5 mg was associated with a reduction in 24-hour SBP.\"",
+   "confidence": 0.99
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "system": "B",
+ "question_id": "q09",
+ "pmids": [
+  "33567185",
+  "40934115",
+  "39089293",
+  "41850241"
+ ],
+ "answer": "The provided passages do not contain specific data on the exact amount of weight lost by people with type 2 diabetes on semaglutide 2.4 mg. However, the meta-analysis passage (PMID: 41850241) does indicate that weight loss outcomes are notably worse in individuals with type 2 diabetes compared to those without diabetes. Specifically, up to 79.8% of individuals with type 2 diabetes did not achieve ≥10% weight loss on semaglutide, compared to only 30.1% of those without type 2 diabetes. The other passages focus on populations without diabetes (PMID: 33567185, 40934115, 39089293) and therefore do not directly answer the question about weight loss in people with type 2 diabetes on semaglutide 2.4 mg.",
+ "verdicts": [
+  {
+   "claim": "Across trials including patients with and without type 2 diabetes, 65.1% of participants did not achieve ≥10% total body weight reduction on semaglutide.",
+   "cited_quote": "33.4% and 65.1% of participants did not achieve ≥5% or ≥10% total body weight reduction, respectively.",
+   "source": "41850241",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"65.1% of participants did not achieve ≥5% or ≥10% total body weight reduction, respectively\" across included trials of patients with and without type 2 diabetes, confirming that 65.1% did not achieve ≥10% total body weight reduction.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "Among individuals with type 2 diabetes specifically, up to 79.8% did not achieve ≥10% weight loss on semaglutide, indicating worse outcomes compared to those without diabetes.",
+   "cited_quote": "higher rates of suboptimal outcomes among individuals with type 2 diabetes mellitus (T2DM), with up to 79.8% not achieving ≥10% weight loss, compared to 30.1% among individuals without T2DM.",
+   "source": "41850241",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"higher rates of suboptimal outcomes among individuals with type 2 diabetes mellitus (T2DM), with up to 79.8% not achieving ≥10% weight loss, compared to 30.1% among individuals without T2DM,\" which fully establishes both the 79.8% figure and the worse outcomes compared to those without diabetes.",
+   "confidence": 0.99
+  }
+ ]
+}

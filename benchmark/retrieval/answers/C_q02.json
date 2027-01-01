@@ -1,0 +1,97 @@
+{
+ "system": "C",
+ "question_id": "q02",
+ "pmids": [
+  "33755728",
+  "33567185",
+  "36216945",
+  "42673571"
+ ],
+ "answer": "After discontinuing once-weekly semaglutide, body weight increases substantially and rapidly. Evidence from multiple trials shows that patients who stop semaglutide regain a significant portion of the weight they had lost during treatment:\n\n1. **STEP 4 trial**: Participants who were switched from semaglutide to placebo after a 20-week run-in (during which they lost a mean of 10.6% of body weight) regained weight over the following 48 weeks. Those who continued semaglutide lost an additional 7.9%, while those switched to placebo gained 6.9%, resulting in a difference of 14.8 percentage points.\n\n2. **Meta-analysis of post-discontinuation trajectories**: After stopping semaglutide or tirzepatide, weight regain was rapid and clinically meaningful, with an estimated regain rate of about 1.04 kg/month. Based on modeling, 50% of the initial weight loss was projected to be regained by approximately 7.5 months, and a return to baseline weight was projected by approximately 15 months after discontinuation.",
+ "verdicts": [
+  {
+   "claim": "Participants who completed a 20-week semaglutide run-in (with a mean weight loss of 10.6%) and were then switched to placebo gained 6.9% body weight over the following 48 weeks.",
+   "cited_quote": "With continued semaglutide, mean body weight change from week 20 to week 68 was -7.9% vs +6.9% with the switch to placebo (difference, -14.8 [95% CI, -16.0 to -13.5] percentage points; P < .001).",
+   "source": "33755728",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"mean body weight change from week 20 to week 68 was -7.9% vs +6.9% with the switch to placebo\" and confirms the run-in period resulted in \"a mean weight loss of 10.6%.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Participants who completed the 20-week run-in period had achieved a mean weight loss of 10.6% before randomization.",
+   "cited_quote": "Among 803 study participants who completed the 20-week run-in period (with a mean weight loss of 10.6%) and were randomized",
+   "source": "33755728",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Among 803 study participants who completed the 20-week run-in period (with a mean weight loss of 10.6%) and were randomized...\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "After discontinuation of semaglutide or tirzepatide, weight regain was rapid and clinically meaningful.",
+   "cited_quote": "Weight regain after discontinuation of semaglutide or tirzepatide was rapid and clinically meaningful.",
+   "source": "42673571",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the conclusions: \"Weight regain after discontinuation of semaglutide or tirzepatide was rapid and clinically meaningful.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The estimated monthly weight regain rate after discontinuing semaglutide or tirzepatide was approximately 1.04 kg per month.",
+   "cited_quote": "Estimated weight loss at cessation was 15.35 kg (95% credible interval [CrI] 11.18-19.60), followed by regain of 1.04 kg/month (95% CrI 0.80-1.29).",
+   "source": "42673571",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"followed by regain of 1.04 kg/month (95% CrI 0.80-1.29)\" after discontinuation of semaglutide or tirzepatide.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Based on a linear model, 50% of the initial weight loss was projected to be regained by approximately 7.5 months after discontinuation.",
+   "cited_quote": "Based on the linear model, 50% of initial weight loss was projected to be regained by 7.50 months (95% CrI 5.05-10.57), with return to baseline weight by 15.00 months (95% CrI 10.10-21.13).",
+   "source": "42673571",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"50% of initial weight loss was projected to be regained by 7.50 months (95% CrI 5.05-10.57)\" and explicitly notes this was \"Based on the linear model.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Return to baseline weight was projected to occur by approximately 15 months after discontinuation.",
+   "cited_quote": "with return to baseline weight by 15.00 months (95% CrI 10.10-21.13)",
+   "source": "42673571",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"return to baseline weight by 15.00 months (95% CrI 10.10-21.13),\" which directly establishes the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Early monitoring and proactive maintenance planning may be warranted after treatment cessation with semaglutide or tirzepatide.",
+   "cited_quote": "Early monitoring and proactive maintenance planning may be warranted after treatment cessation.",
+   "source": "42673571",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Early monitoring and proactive maintenance planning may be warranted after treatment cessation,\" which matches the claim exactly.",
+   "confidence": 1.0
+  }
+ ]
+}

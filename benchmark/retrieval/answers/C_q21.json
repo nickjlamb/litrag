@@ -1,0 +1,85 @@
+{
+ "system": "C",
+ "question_id": "q21",
+ "pmids": [
+  "42567173",
+  "39455729",
+  "38785209",
+  "38796653"
+ ],
+ "answer": "Yes, semaglutide slows the decline of kidney function in diabetic kidney disease. Evidence from the FLOW trial, which specifically enrolled patients with type 2 diabetes and chronic kidney disease, demonstrated that semaglutide significantly reduced the risk of major kidney disease events, slowed the annual eGFR decline, and reduced cardiovascular and all-cause mortality compared to placebo. A pooled analysis across three large trials further confirmed these kidney-protective benefits in a broad cardio-kidney-metabolic population.",
+ "verdicts": [
+  {
+   "claim": "In the FLOW trial, semaglutide reduced the risk of a primary kidney outcome event (kidney failure, ≥50% eGFR reduction, or death from kidney-related or cardiovascular causes) by 24% compared to placebo in patients with type 2 diabetes and CKD.",
+   "cited_quote": "The risk of a primary-outcome event was 24% lower in the semaglutide group than in the placebo group (331 vs. 410 first events; hazard ratio, 0.76; 95% confidence interval [CI], 0.66 to 0.88; P = 0.0003).",
+   "source": "38785209",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The risk of a primary-outcome event was 24% lower in the semaglutide group than in the placebo group (331 vs. 410 first events; hazard ratio, 0.76; 95% confidence interval [CI], 0.66 to 0.88; P = 0.0003),\" and the primary outcome is defined as \"a composite of the onset of kidney failure (dialysis, transplantation, or an eGFR of <15 ml per minute per 1.73 m2), at least a 50% reduction in the eGFR from baseline, or death from kidney-related or cardiovascular causes.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide slowed the annual eGFR decline by 1.16 ml/min/1.73 m² compared to placebo in patients with type 2 diabetes and CKD.",
+   "cited_quote": "the mean annual eGFR slope was less steep (indicating a slower decrease) by 1.16 ml per minute per 1.73 m2 in the semaglutide group (P<0.001)",
+   "source": "38785209",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the mean annual eGFR slope was less steep (indicating a slower decrease) by 1.16 ml per minute per 1.73 m2 in the semaglutide group (P<0.001)\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide also reduced the risk of major cardiovascular events by 18% and all-cause mortality by 20% in patients with type 2 diabetes and CKD.",
+   "cited_quote": "the risk of major cardiovascular events 18% lower (hazard ratio, 0.82; 95% CI, 0.68 to 0.98; P = 0.029), and the risk of death from any cause 20% lower (hazard ratio, 0.80; 95% CI, 0.67 to 0.95, P = 0.01)",
+   "source": "38785209",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"the risk of major cardiovascular events 18% lower (hazard ratio, 0.82; 95% CI, 0.68 to 0.98; P = 0.029), and the risk of death from any cause 20% lower (hazard ratio, 0.80; 95% CI, 0.67 to 0.95, P = 0.01)\" in patients with type 2 diabetes and chronic kidney disease.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Serious adverse events were less common with semaglutide than placebo in the FLOW trial.",
+   "cited_quote": "Serious adverse events were reported in a lower percentage of participants in the semaglutide group than in the placebo group (49.6% vs. 53.8%).",
+   "source": "38785209",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Serious adverse events were reported in a lower percentage of participants in the semaglutide group than in the placebo group (49.6% vs. 53.8%).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A pooled analysis of the SELECT, FLOW, and SOUL trials confirmed that semaglutide reduced the risk of a primary kidney composite outcome (HR 0.84) across a broad population with cardio-kidney-metabolic disease.",
+   "cited_quote": "Among participants assigned to semaglutide, 973 first events of the primary kidney composite occurred compared with 1134 first events for placebo (hazard ratio [HR] 0·84 [95% CI 0·77-0·91]).",
+   "source": "42567173",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Among participants assigned to semaglutide, 973 first events of the primary kidney composite occurred compared with 1134 first events for placebo (hazard ratio [HR] 0·84 [95% CI 0·77-0·91])\" and the interpretation confirms this applies to \"a broad population with cardio-kidney-metabolic disease.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The pooled analysis suggested that the kidney benefit of semaglutide may not be explained solely by its glycaemic or weight-management effects.",
+   "cited_quote": "This pooled analysis adds evidence for the benefit of GLP-1 receptor agonists in general, and semaglutide in particular, in a broad population of people with cardio-kidney-metabolic disease, suggesting that the benefit of semaglutide might not be explained only by its glycaemic effects, weight-management effects, or both.",
+   "source": "42567173",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"suggesting that the benefit of semaglutide might not be explained only by its glycaemic effects, weight-management effects, or both.\"",
+   "confidence": 0.99
+  }
+ ]
+}

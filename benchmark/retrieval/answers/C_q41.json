@@ -1,0 +1,133 @@
+{
+ "system": "C",
+ "question_id": "q41",
+ "pmids": [
+  "36274410",
+  "39672540",
+  "41200927",
+  "34370970"
+ ],
+ "answer": "Tirzepatide consistently demonstrates superior body weight reduction and a lower risk of hypoglycaemia compared to basal insulin in patients with type 2 diabetes, as shown across multiple systematic reviews, meta-analyses, and a phase 3 clinical trial.\n\n**Body Weight:**\nTirzepatide produces significant, dose-dependent reductions in body weight versus basal insulin. In the SURPASS-3 trial, all three tirzepatide doses decreased bodyweight (−7.5 kg to −12.9 kg) while insulin degludec actually increased bodyweight by 2.3 kg, with estimated treatment differences ranging from −9.8 kg to −15.2 kg. Network meta-analyses confirm dose-dependent weight reductions versus insulin of up to −14.5 kg for the 15 mg dose. Meta-analyses also show greater body weight reductions with tirzepatide than with basal insulins across all doses.\n\n**Hypoglycaemia:**\nTirzepatide is associated with a markedly lower incidence of hypoglycaemia compared to basal insulin. In SURPASS-3, hypoglycaemia occurred in only 1–2% of tirzepatide-treated participants versus 7% on insulin degludec. Network meta-analyses report relative risks of 0.44–0.50 for hypoglycaemia with tirzepatide versus insulin, and meta-analyses confirm hypoglycaemia is less frequent with tirzepatide.\n\n**Gastrointestinal adverse events:**\nThe main trade-off is that tirzepatide is associated with more gastrointestinal adverse events (e.g., nausea, diarrhoea, vomiting) than basal insulin, though serious adverse events are comparable between the two groups.",
+ "verdicts": [
+  {
+   "claim": "In the SURPASS-3 trial, all three tirzepatide doses decreased bodyweight (−7.5 kg to −12.9 kg), whereas insulin degludec increased bodyweight by 2.3 kg.",
+   "cited_quote": "all three tirzepatide doses decreased bodyweight (-7·5 kg to -12·9 kg), whereas insulin degludec increased bodyweight by 2·3 kg.",
+   "source": "34370970",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"all three tirzepatide doses decreased bodyweight (-7·5 kg to -12·9 kg), whereas insulin degludec increased bodyweight by 2·3 kg.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The estimated treatment difference in bodyweight versus insulin degludec ranged from −9.8 kg to −15.2 kg for tirzepatide in SURPASS-3.",
+   "cited_quote": "The ETD versus insulin degludec ranged from -9·8 kg to -15·2 kg for tirzepatide (p<0·0001 for all tirzepatide doses).",
+   "source": "34370970",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The ETD versus insulin degludec ranged from -9·8 kg to -15·2 kg for tirzepatide (p<0·0001 for all tirzepatide doses).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A network meta-analysis found tirzepatide produced dose-dependent weight reductions versus insulin of up to −14.5 kg for the 15 mg dose.",
+   "cited_quote": "Tirzepatide produced dose-dependent weight reductions versus insulin (MD -14.5 kg for 15 mg; -12.5 kg for 10 mg; -10.2 kg for 5 mg; all p < 0.0001).",
+   "source": "41200927",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Tirzepatide produced dose-dependent weight reductions versus insulin (MD -14.5 kg for 15 mg; -12.5 kg for 10 mg; -10.2 kg for 5 mg; all p < 0.0001),\" confirming both the dose-dependent nature and the -14.5 kg figure for the 15 mg dose in a network meta-analysis.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A meta-analysis comparing tirzepatide to basal insulins confirmed greater body weight reductions with tirzepatide than with basal insulins.",
+   "cited_quote": "Greater body weight and blood pressure reductions were observed with tirzepatide than with basal insulins.",
+   "source": "39672540",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Greater body weight and blood pressure reductions were observed with tirzepatide than with basal insulins,\" confirming the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A systematic review and meta-analysis also confirmed dose-dependent superiority of tirzepatide in bodyweight reduction compared with basal insulin.",
+   "cited_quote": "The dose-dependent superiority of tirzepatide was also seen in the bodyweight reduction effect with all comparators.",
+   "source": "36274410",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"The dose-dependent superiority of tirzepatide was also seen in the bodyweight reduction effect with all comparators,\" and basal insulin is explicitly listed as one of the comparators used in the pooled analysis.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In SURPASS-3, hypoglycaemia occurred in only 1–2% of tirzepatide-treated participants versus 7% on insulin degludec.",
+   "cited_quote": "Hypoglycaemia (<54 mg/dL or severe) was reported in five (1%), four (1%), and eight (2%) participants on tirzepatide 5, 10, and 15 mg, respectively, versus 26 (7%) on insulin degludec.",
+   "source": "34370970",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Hypoglycaemia (<54 mg/dL or severe) was reported in five (1%), four (1%), and eight (2%) participants on tirzepatide 5, 10, and 15 mg, respectively, versus 26 (7%) on insulin degludec.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A network meta-analysis reported fewer hypoglycaemia events with tirzepatide versus insulin, with relative risks of 0.44–0.50.",
+   "cited_quote": "Safety analyses showed fewer serious adverse events (RR 0.71-0.77) and hypoglycemia (RR 0.44-0.50) than insulin, but more gastrointestinal events.",
+   "source": "41200927",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"hypoglycemia (RR 0.44-0.50) than insulin,\" confirming fewer hypoglycemia events with tirzepatide versus insulin at those exact relative risk values, within the context of a network meta-analysis.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A meta-analysis of tirzepatide versus basal insulins confirmed that hypoglycaemia was less frequent with tirzepatide.",
+   "cited_quote": "Hypoglycemia was less frequent with tirzepatide.",
+   "source": "39672540",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Hypoglycemia was less frequent with tirzepatide\" in the results section of this meta-analysis comparing tirzepatide versus basal insulins.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Tirzepatide's superiority over comparators including basal insulin was not accompanied by increased odds of hypoglycaemia, but gastrointestinal adverse events were increased.",
+   "cited_quote": "These superiorities were not accompanied by increased odds of hypoglycemia, but there is an increase in gastrointestinal adverse events incidence.",
+   "source": "36274410",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"These superiorities were not accompanied by increased odds of hypoglycemia, but there is an increase in gastrointestinal adverse events incidence,\" and the comparators explicitly include basal insulin.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Gastrointestinal adverse events were more frequent with tirzepatide than basal insulin, although serious adverse events were comparable between the two groups.",
+   "cited_quote": "Gastrointestinal adverse events (AEs) were more frequent with tirzepatide (all doses) than basal insulin, although serious AEs were comparable between the 2 groups.",
+   "source": "39672540",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Gastrointestinal adverse events (AEs) were more frequent with tirzepatide (all doses) than basal insulin, although serious AEs were comparable between the 2 groups.\"",
+   "confidence": 1.0
+  }
+ ]
+}

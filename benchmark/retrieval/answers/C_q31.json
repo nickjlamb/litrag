@@ -1,0 +1,73 @@
+{
+ "system": "C",
+ "question_id": "q31",
+ "pmids": [
+  "39476339",
+  "38016699",
+  "38599612",
+  "41419187"
+ ],
+ "answer": "Yes, semaglutide has been shown to significantly relieve knee pain from osteoarthritis. A 68-week, double-blind, randomized, placebo-controlled trial (STEP 9) found that once-weekly injectable semaglutide (2.4 mg) resulted in significantly greater reductions in both body weight and knee osteoarthritis-related pain compared to placebo in participants with obesity and moderate-to-severe knee osteoarthritis pain. Physical function also improved significantly with semaglutide. Additionally, a broader systematic review and meta-analysis confirmed semaglutide's multisystem benefits, including better quality of life.",
+ "verdicts": [
+  {
+   "claim": "The STEP 9 trial was a 68-week, double-blind, randomized, placebo-controlled trial involving participants with obesity and moderate knee osteoarthritis with at least moderate pain.",
+   "cited_quote": "We conducted a 68-week, double-blind, randomized, placebo-controlled trial at 61 sites in 11 countries. Participants with obesity (a body-mass index [BMI; the weight in kilograms divided by the square of the height in meters] of ≥30) and a clinical and radiologic diagnosis of moderate knee osteoarthritis with at least moderate pain were randomly assigned, in a 2:1 ratio, to receive once-weekly subcutaneous semaglutide (2.4 mg) or placebo",
+   "source": "39476339",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"We conducted a 68-week, double-blind, randomized, placebo-controlled trial\" and that participants had \"obesity...and a clinical and radiologic diagnosis of moderate knee osteoarthritis with at least moderate pain.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Semaglutide produced a significantly greater reduction in WOMAC pain scores compared to placebo (-41.7 points vs. -27.5 points).",
+   "cited_quote": "The mean change in the WOMAC pain score at week 68 was -41.7 points with semaglutide and -27.5 points with placebo (P<0.001).",
+   "source": "39476339",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean change in the WOMAC pain score at week 68 was -41.7 points with semaglutide and -27.5 points with placebo (P<0.001),\" confirming the claim exactly.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Participants on semaglutide also had greater improvement in physical function (SF-36 score) compared to placebo.",
+   "cited_quote": "Participants in the semaglutide group had a greater improvement in SF-36 physical-function score than those in the placebo group (mean change, 12.0 points vs. 6.5 points; P<0.001).",
+   "source": "39476339",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Participants in the semaglutide group had a greater improvement in SF-36 physical-function score than those in the placebo group (mean change, 12.0 points vs. 6.5 points; P<0.001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The trial concluded that semaglutide resulted in significantly greater reductions in body weight and pain related to knee osteoarthritis than placebo.",
+   "cited_quote": "Among participants with obesity and knee osteoarthritis with moderate-to-severe pain, treatment with once-weekly injectable semaglutide resulted in significantly greater reductions in body weight and pain related to knee osteoarthritis than placebo.",
+   "source": "39476339",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion section of the passage directly states: \"treatment with once-weekly injectable semaglutide resulted in significantly greater reductions in body weight and pain related to knee osteoarthritis than placebo.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A broader systematic review and meta-analysis also found that semaglutide improved quality of life, as measured by SF-36 scores.",
+   "cited_quote": "better quality of life (+3.8 SF-36 points)",
+   "source": "41419187",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"better quality of life (+3.8 SF-36 points)\" as one of the non-glycemic benefits found in this systematic review and meta-analysis of semaglutide.",
+   "confidence": 0.99
+  }
+ ]
+}

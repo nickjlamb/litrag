@@ -1,0 +1,157 @@
+{
+ "system": "B",
+ "question_id": "q34",
+ "pmids": [
+  "29480848",
+  "40037282",
+  "42189538",
+  "33831213"
+ ],
+ "answer": "The evidence from clinical trials suggests that GLP-1 receptor agonists (GLP-1RAs) show promise for smoking cessation, though results are mixed and larger trials are needed to confirm efficacy.\n\n1. **Exenatide**: A pilot randomized controlled trial found that exenatide (combined with nicotine replacement therapy) increased smoking abstinence rates (46.3% vs. 26.8% for placebo), reduced craving and withdrawal symptoms, and lowered post-cessation weight gain. These findings were considered promising but preliminary.\n\n2. **Semaglutide**: A phase 2a randomized clinical trial found that semaglutide did not significantly increase laboratory smoking resistance or reduce weekly cigarettes per day as primary outcomes, but it did significantly reduce nicotine craving and body weight. Supplementary analyses suggested greater reductions in laboratory smoking in the semaglutide group.\n\n3. **Dulaglutide**: A trial of dulaglutide during smoking cessation showed it mitigated post-cessation weight gain, and a secondary analysis found it initially reduced blood pressure and body weight, though these effects were not sustained at 52 weeks.\n\nOverall, GLP-1RAs appear to reduce craving, withdrawal symptoms, and post-cessation weight gain, with some evidence of improved abstinence rates. However, larger, longer-duration studies are needed to confirm these effects.",
+ "verdicts": [
+  {
+   "claim": "Exenatide increased the risk for smoking abstinence compared to placebo (46.3% vs. 26.8%).",
+   "cited_quote": "Exenatide increased the risk for smoking abstinence compared to placebo (46.3% and 26.8%, respectively), (risk ratio [RR] = 1.70; 95% credible interval = [0.96, 3.27]; PP = 96.5%).",
+   "source": "33831213",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Exenatide increased the risk for smoking abstinence compared to placebo (46.3% and 26.8%, respectively), (risk ratio [RR] = 1.70; 95% credible interval = [0.96, 3.27]; PP = 96.5%).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Exenatide reduced end-of-treatment craving and withdrawal symptoms among abstainers.",
+   "cited_quote": "Exenatide reduced end-of-treatment craving in the overall sample and withdrawal among abstainers.",
+   "source": "33831213",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage states \"Exenatide reduced end-of-treatment craving in the overall sample and withdrawal among abstainers,\" indicating that craving reduction was in the overall sample (not specifically among abstainers), while withdrawal reduction was specifically among abstainers. The claim conflates these two distinct findings by stating both craving and withdrawal were reduced \"among abstainers.\"",
+   "confidence": 0.9
+  },
+  {
+   "claim": "Post-cessation body weight was significantly lower in the exenatide group compared to placebo.",
+   "cited_quote": "Post-cessation body weight was 5.6 pounds lower in the exenatide group compared to placebo (PP = 97.4%).",
+   "source": "33831213",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage states \"Post-cessation body weight was 5.6 pounds lower in the exenatide group compared to placebo (PP = 97.4%)\", which supports the direction of the claim, but uses a Bayesian posterior probability rather than traditional statistical significance (p-value), so \"significantly lower\" in the frequentist sense is not directly established.",
+   "confidence": 0.75
+  },
+  {
+   "claim": "The exenatide pilot study authors concluded that the GLP-1R agonist strategy is worthy of further research in larger, longer duration studies.",
+   "cited_quote": "Findings suggest that the GLP-1R agonist strategy is worthy of further research in larger, longer duration studies.",
+   "source": "33831213",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the conclusions: \"Findings suggest that the GLP-1R agonist strategy is worthy of further research in larger, longer duration studies.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Semaglutide did not significantly increase laboratory smoking resistance or reduce weekly cigarettes per day as primary outcomes.",
+   "cited_quote": "In this phase 2a randomized clinical trial, semaglutide monotherapy did not significantly increase laboratory smoking resistance or reduce weekly cigarettes per day",
+   "source": "42189538",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"semaglutide monotherapy did not significantly increase laboratory smoking resistance or reduce weekly cigarettes per day,\" and the primary outcome p-values confirm non-significance (P = .16 and P = .30).",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide significantly reduced cigarette craving and body weight over the treatment period.",
+   "cited_quote": "Semaglutide reduced cigarette craving (treatment-by-time interaction: β = -0.11 [95% CI, -0.20 to -0.03]; P = .01) and body weight (β = -0.04 [95% CI, -0.05 to -0.03]; P < .001) over treatment weeks.",
+   "source": "42189538",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide reduced cigarette craving (treatment-by-time interaction: β = -0.11 [95% CI, -0.20 to -0.03]; P = .01) and body weight (β = -0.04 [95% CI, -0.05 to -0.03]; P < .001) over treatment weeks,\" with statistically significant p-values for both outcomes.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Supplementary analyses indicated significantly greater reductions in laboratory smoking in the semaglutide group vs. placebo.",
+   "cited_quote": "Supplementary change score analyses indicated significantly greater reductions in laboratory smoking (β = -0.69 [95% CI, -1.26 to -0.13]; P = .02; d = 0.67) in the semaglutide group vs. the placebo group after treatment.",
+   "source": "42189538",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 99.5,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Supplementary change score analyses indicated significantly greater reductions in laboratory smoking (β = -0.69 [95% CI, -1.26 to -0.13]; P = .02; d = 0.67) in the semaglutide group vs the placebo group after treatment.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The semaglutide trial authors called for larger trials to evaluate GLP-1RA effects on cessation and cardiometabolic outcomes.",
+   "cited_quote": "Larger trials should evaluate effects of GLP-1RA therapies on cessation, postcessation weight gain, and cardiometabolic outcomes in people who smoke.",
+   "source": "42189538",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Larger trials should evaluate effects of GLP-1RA therapies on cessation, postcessation weight gain, and cardiometabolic outcomes in people who smoke.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Dulaglutide was shown to mitigate weight gain after smoking cessation.",
+   "cited_quote": "We previously showed that the glucagon like peptide-1 analogue dulaglutide mitigates weight gain after smoking cessation.",
+   "source": "40037282",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"We previously showed that the glucagon like peptide-1 analogue dulaglutide mitigates weight gain after smoking cessation.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Dulaglutide treatment initially reduced body weight and blood pressure, but was followed by a weight rebound and blood pressure increase at Week 52.",
+   "cited_quote": "Dulaglutide treatment reduced body weight and blood pressure initially, followed by a weight rebound and a blood pressure increase of +7.5 mmHg (-1, 15) at Week 52.",
+   "source": "40037282",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Dulaglutide treatment reduced body weight and blood pressure initially, followed by a weight rebound and a blood pressure increase of +7.5 mmHg (-1, 15) at Week 52.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "GLP-1 agonists reduce alcohol and drug use in preclinical studies, motivating their investigation for smoking cessation.",
+   "cited_quote": "A novel approach might use glucagon-like peptide-1 (GLP-1) agonists, which reduce alcohol and drug use in preclinical studies.",
+   "source": "29480848",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"A novel approach might use glucagon-like peptide-1 (GLP-1) agonists, which reduce alcohol and drug use in preclinical studies,\" directly establishing both that GLP-1 agonists reduce alcohol and drug use in preclinical studies and that this motivates their investigation as a novel approach for smoking cessation.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "Approved pharmacological treatments for smoking cessation are only modestly effective, underscoring the need for improved pharmacotherapies.",
+   "cited_quote": "Approved pharmacological treatments for smoking cessation are modestly effective, underscoring the need for improved pharmacotherapies.",
+   "source": "33831213",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Approved pharmacological treatments for smoking cessation are modestly effective, underscoring the need for improved pharmacotherapies.\"",
+   "confidence": 1.0
+  }
+ ]
+}

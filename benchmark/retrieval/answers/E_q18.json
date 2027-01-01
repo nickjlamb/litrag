@@ -1,0 +1,73 @@
+{
+ "system": "E",
+ "question_id": "q18",
+ "pmids": [
+  "26630143",
+  "25965710",
+  "24476092",
+  "24650952"
+ ],
+ "answer": "Based on the ELIXA trial (NCT01147250), lixisenatide demonstrated cardiovascular safety in patients with type 2 diabetes and a recent acute coronary syndrome. Key findings include:\n\n1. **Non-inferiority to placebo**: Lixisenatide was shown to be non-inferior to placebo for the primary composite cardiovascular endpoint (CV death, myocardial infarction, stroke, or hospitalization for unstable angina), but did not demonstrate superiority.\n\n2. **Primary endpoint event rates were similar**: 13.4% in the lixisenatide group vs. 13.2% in the placebo group (hazard ratio 1.02; 95% CI, 0.89 to 1.17).\n\n3. **No significant difference in heart failure hospitalization or death**: There were no significant between-group differences in hospitalization for heart failure or overall mortality.\n\n4. **No increase in serious adverse events**: Lixisenatide was not associated with higher rates of serious adverse events, severe hypoglycemia, pancreatitis, pancreatic neoplasms, or allergic reactions compared to placebo.\n\nIn summary, lixisenatide neither increased nor decreased major cardiovascular events in this high-risk population, establishing its cardiovascular safety profile.",
+ "verdicts": [
+  {
+   "claim": "The ELIXA trial was designed to evaluate the effects of lixisenatide on cardiovascular morbidity and mortality in patients with type 2 diabetes and a recent acute coronary syndrome.",
+   "cited_quote": "ELIXA (www.clinicaltrials.gov no. NCT01147250) is a randomized, double-blind, placebo-controlled, parallel-group, multicenter study of lixisenatide in patients with T2DM and a recent ACS event. The primary aim is to evaluate the effects of lixisenatide on CV morbidity and mortality in a population at high CV risk.",
+   "source": "25965710",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"ELIXA...is a randomized, double-blind, placebo-controlled, parallel-group, multicenter study of lixisenatide in patients with T2DM and a recent ACS event. The primary aim is to evaluate the effects of lixisenatide on CV morbidity and mortality in a population at high CV risk.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Lixisenatide was shown to be non-inferior but not superior to placebo for the primary composite cardiovascular endpoint.",
+   "cited_quote": "A primary end-point event occurred in 406 patients (13.4%) in the lixisenatide group and in 399 (13.2%) in the placebo group (hazard ratio, 1.02; 95% confidence interval [CI], 0.89 to 1.17), which showed the noninferiority of lixisenatide to placebo (P<0.001) but did not show superiority (P=0.81).",
+   "source": "26630143",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"which showed the noninferiority of lixisenatide to placebo (P<0.001) but did not show superiority (P=0.81)\" for the primary composite end point of cardiovascular death, myocardial infarction, stroke, or hospitalization for unstable angina.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "There were no significant between-group differences in the rate of hospitalization for heart failure.",
+   "cited_quote": "There were no significant between-group differences in the rate of hospitalization for heart failure (hazard ratio in the lixisenatide group, 0.96; 95% CI, 0.75 to 1.23) or the rate of death (hazard ratio, 0.94; 95% CI, 0.78 to 1.13).",
+   "source": "26630143",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"There were no significant between-group differences in the rate of hospitalization for heart failure (hazard ratio in the lixisenatide group, 0.96; 95% CI, 0.75 to 1.23).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Lixisenatide was not associated with higher rates of serious adverse events, severe hypoglycemia, pancreatitis, pancreatic neoplasms, or allergic reactions compared to placebo.",
+   "cited_quote": "Lixisenatide was not associated with a higher rate of serious adverse events or severe hypoglycemia, pancreatitis, pancreatic neoplasms, or allergic reactions than was placebo.",
+   "source": "26630143",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Lixisenatide was not associated with a higher rate of serious adverse events or severe hypoglycemia, pancreatitis, pancreatic neoplasms, or allergic reactions than was placebo.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The addition of lixisenatide to usual care did not significantly alter the rate of major cardiovascular events or other serious adverse events in patients with type 2 diabetes and a recent acute coronary syndrome.",
+   "cited_quote": "In patients with type 2 diabetes and a recent acute coronary syndrome, the addition of lixisenatide to usual care did not significantly alter the rate of major cardiovascular events or other serious adverse events.",
+   "source": "26630143",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion of the passage states directly: \"In patients with type 2 diabetes and a recent acute coronary syndrome, the addition of lixisenatide to usual care did not significantly alter the rate of major cardiovascular events or other serious adverse events.\"",
+   "confidence": 1.0
+  }
+ ]
+}

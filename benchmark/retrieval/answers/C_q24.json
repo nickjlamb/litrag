@@ -1,0 +1,85 @@
+{
+ "system": "C",
+ "question_id": "q24",
+ "pmids": [
+  "27299675",
+  "38061371",
+  "30412655",
+  "39453837"
+ ],
+ "answer": "Yes, empagliflozin appears to benefit patients with chronic kidney disease (CKD) even in those with low or no albuminuria. Evidence from the EMPA-KIDNEY trial shows that empagliflozin slowed the rate of CKD progression across all subgroups, including those with little or no albuminuria. Notably, patients with lower baseline urinary albumin-to-creatinine ratio (uACR) actually showed a larger *relative* reduction in the chronic eGFR slope compared to those with higher uACR, even though the absolute benefit was smaller. The authors concluded that albuminuria alone should not be used to determine whether to treat with an SGLT2 inhibitor.",
+ "verdicts": [
+  {
+   "claim": "Empagliflozin slowed the rate of progression of chronic kidney disease among all types of participants in the EMPA-KIDNEY trial, including those with little albuminuria.",
+   "cited_quote": "Empagliflozin slowed the rate of progression of chronic kidney disease among all types of participant in the EMPA-KIDNEY trial, including those with little albuminuria.",
+   "source": "38061371",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The interpretation section states directly: \"Empagliflozin slowed the rate of progression of chronic kidney disease among all types of participant in the EMPA-KIDNEY trial, including those with little albuminuria.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The absolute benefit of empagliflozin on the chronic eGFR slope was lower in patients with lower baseline uACR, but this translated to a larger relative difference in chronic slopes in this group.",
+   "cited_quote": "the absolute difference in chronic slopes was lower in patients with lower baseline uACR, but because this group progressed more slowly than those with higher uACR, this translated to a larger relative difference in chronic slopes in this group",
+   "source": "38061371",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the absolute difference in chronic slopes was lower in patients with lower baseline uACR, but because this group progressed more slowly than those with higher uACR, this translated to a larger relative difference in chronic slopes in this group.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Among patients with a baseline uACR of less than 30 mg/g, empagliflozin reduced the chronic eGFR slope by 86%, compared to a 29% reduction for those with a baseline uACR of 2000 mg/g or higher.",
+   "cited_quote": "86% [36-136] reduction in the chronic slope among those with baseline uACR <30 mg/g compared with a 29% [19-38] reduction for those with baseline uACR ≥2000 mg/g",
+   "source": "38061371",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"86% [36-136] reduction in the chronic slope among those with baseline uACR <30 mg/g compared with a 29% [19-38] reduction for those with baseline uACR ≥2000 mg/g\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The authors concluded that albuminuria alone should not be used to determine whether to treat with an SGLT2 inhibitor.",
+   "cited_quote": "Albuminuria alone should not be used to determine whether to treat with an SGLT2 inhibitor.",
+   "source": "38061371",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the INTERPRETATION section: \"Albuminuria alone should not be used to determine whether to treat with an SGLT2 inhibitor.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The EMPA-KIDNEY trial included participants with a uACR of less than 30 mg/g, representing about 20% of the trial population.",
+   "cited_quote": "Prespecified subgroups of uACR included 1328 (20·1%) with a uACR of less than 30 mg/g",
+   "source": "38061371",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Prespecified subgroups of uACR included 1328 (20·1%) with a uACR of less than 30 mg/g,\" confirming both the inclusion of participants with uACR <30 mg/g and that they represented approximately 20% of the trial population.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Overall, empagliflozin halved the chronic eGFR slope from -2.75 to -1.37 mL/min per 1.73 m² per year, a relative difference of 50%.",
+   "cited_quote": "it halved the chronic slope from -2·75 to -1·37 mL/min per 1·73 m2 per year (relative difference 50%, 95% CI 42-58)",
+   "source": "38061371",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"it halved the chronic slope from -2·75 to -1·37 mL/min per 1·73 m2 per year (relative difference 50%, 95% CI 42-58).\"",
+   "confidence": 1.0
+  }
+ ]
+}

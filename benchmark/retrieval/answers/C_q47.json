@@ -1,0 +1,85 @@
+{
+ "system": "C",
+ "question_id": "q47",
+ "pmids": [
+  "30868176",
+  "28605608",
+  "26580237",
+  "35172198"
+ ],
+ "answer": "Yes, canagliflozin is associated with an increased risk of lower-limb amputation. Evidence from the CANVAS Program consistently shows that canagliflozin approximately doubles the risk of lower extremity amputation compared to placebo. The amputations were primarily minor (e.g., at the level of the toe or metatarsal), and the increased risk was observed regardless of canagliflozin dose (100 mg or 300 mg) or aetiology (ischaemic or infective). While established risk factors such as prior amputation, peripheral vascular disease, and neuropathy were identified, no specific aetiological mechanism or at-risk subgroup for canagliflozin was pinpointed.",
+ "verdicts": [
+  {
+   "claim": "In the CANVAS Program, canagliflozin was associated with an increased risk of major or minor lower extremity amputation.",
+   "cited_quote": "rates were 6.30 vs 3.37 per 1000 participant-years with canagliflozin vs placebo (HR 1.97 [95% CI 1.41, 2.75])",
+   "source": "30868176",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"canagliflozin to have a beneficial effect on cardiovascular and renal outcomes...but also an unexpected increased risk of major or minor lower extremity amputation\" and further confirms \"canagliflozin increased the risk of amputation (mainly minor) in this study population.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The amputations observed in the CANVAS Program were primarily minor, accounting for 71% of all amputations.",
+   "cited_quote": "There were 187 (1.8%) participants with atraumatic lower extremity amputations (minor 71%, major 29%)",
+   "source": "30868176",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"There were 187 (1.8%) participants with atraumatic lower extremity amputations (minor 71%, major 29%)\" confirming that minor amputations accounted for 71% of all amputations observed.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The increased amputation risk with canagliflozin was similar for both the 100 mg and 300 mg doses, and for both ischaemic and infective aetiologies.",
+   "cited_quote": "Risk was similar for ischaemic and infective aetiologies and for 100 mg and 300 mg doses.",
+   "source": "30868176",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Risk was similar for ischaemic and infective aetiologies and for 100 mg and 300 mg doses.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Prior history of amputation was the strongest baseline risk factor for amputation in the CANVAS Program.",
+   "cited_quote": "Overall amputation risk was strongly associated with baseline history of prior amputation (major or minor) (HR 21.31 [95% CI 15.40, 29.49]) and other established risk factors.",
+   "source": "30868176",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"Overall amputation risk was strongly associated with baseline history of prior amputation (major or minor) (HR 21.31 [95% CI 15.40, 29.49]) and other established risk factors,\" with a hazard ratio of 21.31 being the highest reported, indicating it was the strongest baseline risk factor identified.",
+   "confidence": 0.9
+  },
+  {
+   "claim": "No specific aetiological mechanism or at-risk subgroup for canagliflozin-related amputation was identified.",
+   "cited_quote": "no specific aetiological mechanism or at-risk subgroup for canagliflozin was identified.",
+   "source": "30868176",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"no specific aetiological mechanism or at-risk subgroup for canagliflozin was identified,\" which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The CANVAS Program primary analysis confirmed an increased risk of amputation with canagliflozin, primarily at the level of the toe or metatarsal.",
+   "cited_quote": "an increased risk of amputation (6.3 vs. 3.4 participants per 1000 patient-years; hazard ratio, 1.97; 95% CI, 1.41 to 2.75); amputations were primarily at the level of the toe or metatarsal.",
+   "source": "28605608",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"an increased risk of amputation (6.3 vs. 3.4 participants per 1000 patient-years; hazard ratio, 1.97; 95% CI, 1.41 to 2.75); amputations were primarily at the level of the toe or metatarsal,\" confirming both the increased risk and the primary location of amputations.",
+   "confidence": 0.97
+  }
+ ]
+}

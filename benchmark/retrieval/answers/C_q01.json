@@ -1,0 +1,85 @@
+{
+ "system": "C",
+ "question_id": "q01",
+ "pmids": [
+  "36121652",
+  "41429002",
+  "36216945",
+  "38679221"
+ ],
+ "answer": "Based on the provided passages, the exact weight loss figure at 68 weeks specifically is not directly reported. However, the available evidence from long-term trials and meta-analyses provides strong insight into the weight loss achieved with once-weekly semaglutide 2.4 mg in adults with overweight or obesity without diabetes:\n\n1. A systematic review and meta-analysis of randomized controlled trials (with follow-up of at least 68 weeks) found that semaglutide was associated with a weighted mean difference of -12.1% in relative body weight and -12.3 kg in absolute body weight compared to placebo. Additionally, 33.4% of participants on semaglutide achieved ≥20% weight loss at the longest follow-up.\n\n2. The STEP 5 trial, which ran for 104 weeks, reported a mean body weight change of -15.2% with semaglutide 2.4 mg versus -2.6% with placebo, with 77.1% of semaglutide participants achieving ≥5% weight loss.\n\nIn summary, once-weekly semaglutide 2.4 mg produces substantial and sustained weight loss of approximately 12% or more in body weight in adults with overweight or obesity without diabetes over the long term (≥68 weeks).",
+ "verdicts": [
+  {
+   "claim": "A meta-analysis of RCTs with at least 68 weeks of follow-up found semaglutide was associated with a weighted mean difference of -12.1% in relative body weight compared to placebo in patients with overweight/obesity without diabetes.",
+   "cited_quote": "Compared with placebo, the use of semaglutide was associated with substantial decreases in long-term relative (WMD -12.1%, 95% CI -13.5 to -10.7) and absolute body weight (WMD -12.3 kg, 95% CI -13.6 to -11.0).",
+   "source": "38679221",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"randomized controlled trials that randomized participants with overweight/obesity and without diabetes to once-weekly 2.4 mg subcutaneous semaglutide versus placebo, with a follow-up of at least 68 weeks\" and \"the use of semaglutide was associated with substantial decreases in long-term relative (WMD -12.1%, 95% CI -13.5 to -10.7)...body weight,\" confirming all elements of the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "At the longest follow-up in the meta-analysis, 33.4% of participants on semaglutide achieved ≥20% weight loss compared with only 2.2% with placebo.",
+   "cited_quote": "At the longest follow-up, 33.4% of participants randomized to semaglutide achieved ≥20% weight loss compared with 2.2% with placebo (RR 15.08, 95% CI 9.31 to 24.43).",
+   "source": "38679221",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"At the longest follow-up, 33.4% of participants randomized to semaglutide achieved ≥20% weight loss compared with 2.2% with placebo (RR 15.08, 95% CI 9.31 to 24.43).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The meta-analysis included 4 randomized controlled trials with a total of 3,087 participants, all requiring at least 68 weeks of follow-up.",
+   "cited_quote": "MEDLINE, EMBASE, and the Cochrane Libraries were systematically searched to identify randomized controlled trials that randomized participants with overweight/obesity and without diabetes to once-weekly 2.4 mg subcutaneous semaglutide versus placebo, with a follow-up of at least 68 weeks.",
+   "source": "38679221",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A total of 4 randomized controlled trials (n = 3,087) were included\" and the inclusion criteria specified \"a follow-up of at least 68 weeks,\" confirming both the number of trials, total participants, and minimum follow-up requirement.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The STEP 5 trial (104 weeks) showed a mean body weight change of -15.2% with semaglutide 2.4 mg versus -2.6% with placebo, for an estimated treatment difference of -12.6 percentage points.",
+   "cited_quote": "The mean change in body weight from baseline to week 104 was -15.2% in the semaglutide group (n = 152) versus -2.6% with placebo (n = 152), for an estimated treatment difference of -12.6 %-points (95% confidence interval, -15.3 to -9.8; P < 0.0001).",
+   "source": "36216945",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The mean change in body weight from baseline to week 104 was -15.2% in the semaglutide group (n = 152) versus -2.6% with placebo (n = 152), for an estimated treatment difference of -12.6 %-points.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the STEP 5 trial, 77.1% of semaglutide participants achieved ≥5% weight loss from baseline at week 104, compared to 34.4% with placebo.",
+   "cited_quote": "More participants in the semaglutide group than in the placebo group achieved weight loss ≥5% from baseline at week 104 (77.1% versus 34.4%; P < 0.0001).",
+   "source": "36216945",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"More participants in the semaglutide group than in the placebo group achieved weight loss ≥5% from baseline at week 104 (77.1% versus 34.4%; P < 0.0001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The meta-analysis concluded that semaglutide is efficacious for sustained weight loss in patients with overweight/obesity and without diabetes.",
+   "cited_quote": "In conclusion, semaglutide is efficacious for sustained weight loss in patients with overweight/obesity and without diabetes.",
+   "source": "38679221",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In conclusion, semaglutide is efficacious for sustained weight loss in patients with overweight/obesity and without diabetes.\"",
+   "confidence": 1.0
+  }
+ ]
+}

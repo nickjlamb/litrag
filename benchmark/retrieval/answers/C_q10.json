@@ -1,0 +1,12 @@
+{
+ "system": "C",
+ "question_id": "q10",
+ "pmids": [
+  "25287751",
+  "41824845",
+  "26121478",
+  "42034831"
+ ],
+ "answer": "The provided passages do not contain information about once-daily oral non-peptide GLP-1 receptor agonists. The passages discuss injectable GLP-1 receptor agonists (such as liraglutide, semaglutide, exenatide, and tirzepatide) in the context of weight loss, but none of them address oral non-peptide formulations specifically. Therefore, this question cannot be answered based on the available passages.",
+ "verdicts": []
+}

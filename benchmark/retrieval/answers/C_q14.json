@@ -1,0 +1,61 @@
+{
+ "system": "C",
+ "question_id": "q14",
+ "pmids": [
+  "31725627",
+  "27440110",
+  "27830456",
+  "31610701"
+ ],
+ "answer": "Yes, liraglutide was associated with a reduction in cardiovascular mortality in adults with type 2 diabetes. A systematic review and meta-analysis found that patients treated with liraglutide had a significantly lower risk of cardiovascular death compared to comparator groups. Additionally, liraglutide reduced major cardiovascular events (MACE), acute myocardial infarction, and all-cause death, though it did not significantly reduce the incidence of stroke.",
+ "verdicts": [
+  {
+   "claim": "Liraglutide treatment was associated with a lower risk of cardiovascular death compared to all comparator groups.",
+   "cited_quote": "patients in the liraglutide group had a lower risk of major cardiovascular events (MACE) (RR = 0.89, 95% CI: 0.82-0.96, P = .002), acute myocardial infarction (AMI) (RR = 0.85, 95% CI: 0.74-0.99, P = .036), all-cause death (RR = 0.84, 95% CI: 0.74-0.96, P = .009), and cardiovascular death (RR = 0.77, 95% CI: 0.65-0.91, P = .002) than all comparator groups.",
+   "source": "31725627",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states that \"patients in the liraglutide group had a lower risk of... cardiovascular death (RR = 0.77, 95% CI: 0.65-0.91, P = .002) than all comparator groups.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Liraglutide treatment did not significantly reduce the incidence of stroke.",
+   "cited_quote": "liraglutide treatment did not decrease incidence of stroke (RR = 0.86, 95% CI: 0.70-1.04, P = .124)",
+   "source": "31725627",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states \"liraglutide treatment did not decrease incidence of stroke (RR = 0.86, 95% CI: 0.70-1.04, P = .124),\" directly confirming the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The significant reduction in MACE with liraglutide was only observed in placebo-controlled trials, not in studies with other comparators.",
+   "cited_quote": "a significant reduction of MACE with liraglutide was only observed in placebo-controlled trials (RR = 0.89, 95% CI: 0.83-0.96, P = .004) but not in studies concerning other comparators (RR = 0.58, 95% CI: 0.29-1.16, P = .122)",
+   "source": "31725627",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"a significant reduction of MACE with liraglutide was only observed in placebo-controlled trials (RR = 0.89, 95% CI: 0.83-0.96, P = .004) but not in studies concerning other comparators (RR = 0.58, 95% CI: 0.29-1.16, P = .122).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The meta-analysis concluded that liraglutide decreases the risk of MACE, AMI, all-cause death, and cardiovascular death in patients with type 2 diabetes.",
+   "cited_quote": "our results suggest that liraglutide treatment decreases the risk of MACE, AMI, all-cause death and cardiovascular death among patients with type 2 diabetes.",
+   "source": "31725627",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the conclusions: \"our results suggest that liraglutide treatment decreases the risk of MACE, AMI, all-cause death and cardiovascular death among patients with type 2 diabetes.\"",
+   "confidence": 1.0
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "system": "B",
+ "question_id": "q46",
+ "pmids": [
+  "27451030",
+  "28543352",
+  "28244632",
+  "40189856"
+ ],
+ "answer": "Yes, GLP-1 receptor agonists (GLP-1 RAs) are associated with an increased risk of gallbladder and biliary disease, particularly cholelithiasis (gallstones), and they also impair gallbladder emptying. Here is a summary of the evidence:\n\n1. **Increased cholelithiasis risk**: A meta-analysis of randomized controlled trials found a statistically significant increased risk of cholelithiasis with GLP-1 RAs compared to comparators.\n\n2. **Impaired gallbladder emptying**: Multiple GLP-1 RAs (exenatide, lixisenatide, and albiglutide) have been shown to reduce cholecystokinin (CCK)-induced gallbladder emptying in healthy subjects, which could predispose to gallstone formation.\n\n3. **Semaglutide specifically**: In obese individuals without diabetes, semaglutide significantly increased gallbladder-related disorders, particularly cholelithiasis, by over 2.6 times compared to placebo, while tirzepatide did not show a significant biliary risk.\n\n4. **Bile acid changes**: Liraglutide altered bile acid profiles (increasing deoxycholic acid), suggesting changes in the intestinal microbiome, while neither liraglutide nor sitagliptin affected gallbladder volume or ejection fraction in a 12-week trial.\n\nOverall, the evidence points to a real but incompletely understood biliary risk with GLP-1 RAs, particularly for cholelithiasis, warranting clinical monitoring.",
+ "verdicts": [
+  {
+   "claim": "A meta-analysis of GLP-1 RA randomized controlled trials found a significantly increased risk of cholelithiasis compared to comparator arms.",
+   "cited_quote": "a significantly increased risk of cholelithiasis (MH-OR [95% CI] 1.30 [1.01-1.68], P = .041) was detected.",
+   "source": "28244632",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"a significantly increased risk of cholelithiasis (MH-OR [95% CI] 1.30 [1.01-1.68], P = .041) was detected\" in the results of this meta-analysis of GLP-1 RA randomized controlled trials.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The meta-analysis confirmed that GLP-1 RAs are associated with an increased risk of cholelithiasis that deserves further investigation.",
+   "cited_quote": "therapy with those drugs is associated with an increased risk of cholelithiasis, which deserves further investigation.",
+   "source": "28244632",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"a significantly increased risk of cholelithiasis (MH-OR [95% CI] 1.30 [1.01-1.68], P = .041) was detected\" and concludes \"therapy with those drugs is associated with an increased risk of cholelithiasis, which deserves further investigation.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Albiglutide decreased CCK-induced gallbladder emptying compared with placebo in healthy individuals, similar to other GLP-1 RAs.",
+   "cited_quote": "similar to other GLP-1 RAs, albiglutide decreased CCK-induced gallbladder emptying compared with placebo in healthy individuals.",
+   "source": "28543352",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"similar to other GLP-1 RAs, albiglutide decreased CCK-induced gallbladder emptying compared with placebo in healthy individuals.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The GLP-1 RAs exenatide and lixisenatide have also been shown to reduce CCK-induced gallbladder emptying in healthy subjects.",
+   "cited_quote": "The glucagon-like peptide-1 (GLP-1) receptor agonists (RAs) exenatide and lixisenatide reduce cholecystokinin (CCK)-induced gallbladder emptying in healthy subjects.",
+   "source": "28543352",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The glucagon-like peptide-1 (GLP-1) receptor agonists (RAs) exenatide and lixisenatide reduce cholecystokinin (CCK)-induced gallbladder emptying in healthy subjects.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "With albiglutide, gallbladder volume was significantly greater and the gallbladder ejection fraction was significantly lower compared to placebo during CCK infusion.",
+   "cited_quote": "Gallbladder volume was significantly greater in the albiglutide vs placebo groups before, during, and after CCK infusion... Starting at the 30-minute CCK infusion time point, the gallbladder ejection fraction was significantly lower with albiglutide than placebo.",
+   "source": "28543352",
+   "label": "hallucinated_quote",
+   "faithful": false,
+   "located": false,
+   "locate_score": 76.8,
+   "support": "not_found",
+   "rationale": "Cited quote not found in the retrieved source.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Semaglutide increased gallbladder-related disorders, particularly cholelithiasis, by over 2.6 times compared to placebo in obese individuals without diabetes.",
+   "cited_quote": "Semaglutide increased gallbladder-related disorders, particularly cholelithiasis, by over 2.6 times (95% CI=1.40, 4.82)",
+   "source": "40189856",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide increased gallbladder-related disorders, particularly cholelithiasis, by over 2.6 times (95% CI=1.40, 4.82)\" in the context of RCTs involving \"obese participants without diabetes\" compared to placebo.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Tirzepatide did not show a significant biliary risk in obese individuals without diabetes.",
+   "cited_quote": "tirzepatide showed no significant biliary risk.",
+   "source": "40189856",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"tirzepatide showed no significant biliary risk\" in the results section of the study involving obese participants without diabetes.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Liraglutide increased serum and fecal levels of deoxycholic acid, suggesting alterations in the intestinal microbiome.",
+   "cited_quote": "Liraglutide increased serum levels of deoxycholic acid in the fasting state [0.20 µmol/L (95% CI 0.027-0.376), p = 0.024]... Observed changes in bile acids with liraglutide suggest alterations in the intestinal microbiome",
+   "source": "27451030",
+   "label": "hallucinated_quote",
+   "faithful": false,
+   "located": false,
+   "locate_score": 68.3,
+   "support": "not_found",
+   "rationale": "Cited quote not found in the retrieved source.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Neither liraglutide nor sitagliptin had an effect on gallbladder fasting volume or ejection fraction in a 12-week trial.",
+   "cited_quote": "Neither liraglutide nor sitagliptin had an effect on gallbladder fasting volume and ejection fraction (p > .05).",
+   "source": "27451030",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Neither liraglutide nor sitagliptin had an effect on gallbladder fasting volume and ejection fraction (p > .05)\" and reaffirms in the conclusions: \"Neither liraglutide nor sitagliptin has an effect on gallbladder volume.\"",
+   "confidence": 1.0
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "system": "E",
+ "question_id": "q15",
+ "pmids": [
+  "26912057",
+  "31189511",
+  "33239067",
+  "36073143"
+ ],
+ "answer": "Yes, dulaglutide reduces cardiovascular events in adults with type 2 diabetes, including in a population that included many participants without established cardiovascular disease. The REWIND trial, which enrolled participants with type 2 diabetes who had either previous cardiovascular disease or only cardiovascular risk factors (meaning a substantial proportion did not have established CVD), demonstrated that dulaglutide significantly reduced the primary composite outcome of non-fatal myocardial infarction, non-fatal stroke, or death from cardiovascular causes compared to placebo. Notably, only about 31% of REWIND participants had previous cardiovascular disease, meaning the majority were enrolled based on risk factors alone. A post-hoc analysis of REWIND further confirmed that dulaglutide reduced the total burden of cardiovascular or fatal events. An earlier pre-specified meta-analysis also suggested dulaglutide does not increase CV risk, though it was not powered to show superiority. Dulaglutide did not, however, significantly reduce all-cause mortality or heart failure events.",
+ "verdicts": [
+  {
+   "claim": "The REWIND trial enrolled participants with type 2 diabetes who had either a previous cardiovascular event or only cardiovascular risk factors, meaning many participants did not have established cardiovascular disease.",
+   "cited_quote": "Men and women aged at least 50 years with type 2 diabetes who had either a previous cardiovascular event or cardiovascular risk factors were randomly assigned (1:1) to either weekly subcutaneous injection of dulaglutide (1·5 mg) or placebo.",
+   "source": "31189511",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states participants \"had either a previous cardiovascular event or cardiovascular risk factors,\" and the interpretation confirms the trial included people \"with either previous cardiovascular disease or cardiovascular risk factors,\" directly establishing that many participants had only risk factors rather than established cardiovascular disease.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "Only about 31% of REWIND participants had previous cardiovascular disease, so the majority were enrolled based on risk factors alone.",
+   "cited_quote": "Participants had a mean age of 66.2 years, 46.3% were women and 31% had previous cardiovascular disease.",
+   "source": "33239067",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"31% had previous cardiovascular disease\" in a trial that enrolled persons with \"either chronic cardiovascular disease or risk factors,\" directly confirming that the majority (69%) were enrolled based on risk factors alone.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In the REWIND trial, dulaglutide significantly reduced the primary composite outcome of non-fatal myocardial infarction, non-fatal stroke, or death from cardiovascular causes compared to placebo.",
+   "cited_quote": "the primary composite outcome occurred in 594 (12·0%) participants at an incidence rate of 2·4 per 100 person-years in the dulaglutide group and in 663 (13·4%) participants at an incidence rate of 2·7 per 100 person-years in the placebo group (hazard ratio [HR] 0·88, 95% CI 0·79-0·99; p=0·026).",
+   "source": "31189511",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states the primary composite outcome occurred in 12.0% of the dulaglutide group vs 13.4% in the placebo group (HR 0·88, 95% CI 0·79–0·99; p=0·026), confirming a statistically significant reduction in \"non-fatal myocardial infarction, non-fatal stroke, or death from cardiovascular causes.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Based on the REWIND findings, dulaglutide could be considered for glycaemic management in middle-aged and older people with type 2 diabetes with either previous cardiovascular disease or cardiovascular risk factors.",
+   "cited_quote": "Dulaglutide could be considered for the management of glycaemic control in middle-aged and older people with type 2 diabetes with either previous cardiovascular disease or cardiovascular risk factors.",
+   "source": "31189511",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage's interpretation section states directly: \"Dulaglutide could be considered for the management of glycaemic control in middle-aged and older people with type 2 diabetes with either previous cardiovascular disease or cardiovascular risk factors.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A post-hoc analysis of REWIND confirmed that dulaglutide reduced the total incidence of MACE or non-cardiovascular deaths compared to placebo.",
+   "cited_quote": "The incidence of total MACE or non-cardiovascular deaths in the dulaglutide and placebo groups was 35.8 and 40.3 per 1000 person-years, respectively [absolute reduction = 4.5 per 1000 person-years; conditional time gap HR 0.90 (95% CI, 0.82-0.98) p = 0.020",
+   "source": "33239067",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The incidence of total MACE or non-cardiovascular deaths in the dulaglutide and placebo groups was 35.8 and 40.3 per 1000 person-years, respectively [absolute reduction = 4.5 per 1000 person-years; conditional time gap HR 0.90 (95% CI, 0.82-0.98) p = 0.020],\" confirming that dulaglutide reduced total incidence of MACE or non-cardiovascular deaths compared to placebo.",
+   "confidence": 0.9
+  },
+  {
+   "claim": "The post-hoc REWIND analysis concluded that dulaglutide reduced total cardiovascular or fatal event burden in people with type 2 diabetes at moderate cardiovascular risk.",
+   "cited_quote": "These findings suggest that weekly subcutaneous dulaglutide reduced total cardiovascular or fatal event burden in people with type 2 diabetes at moderate cardiovascular risk.",
+   "source": "33239067",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusions section directly states: \"These findings suggest that weekly subcutaneous dulaglutide reduced total cardiovascular or fatal event burden in people with type 2 diabetes at moderate cardiovascular risk.\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "All-cause mortality did not significantly differ between the dulaglutide and placebo groups in the REWIND trial.",
+   "cited_quote": "All-cause mortality did not differ between groups (536 [10·8%] in the dulaglutide group vs 592 [12·0%] in the placebo group; HR 0·90, 95% CI 0·80-1·01; p=0·067).",
+   "source": "31189511",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"All-cause mortality did not differ between groups (536 [10·8%] in the dulaglutide group vs 592 [12·0%] in the placebo group; HR 0·90, 95% CI 0·80-1·01; p=0·067),\" confirming no statistically significant difference.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Dulaglutide was not associated with a significant reduction in heart failure events in patients with type 2 diabetes.",
+   "cited_quote": "Dulaglutide was not associated with a reduction in HF events in patients with type 2 diabetes regardless of baseline HF status over 5.4 years of follow-up.",
+   "source": "36073143",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Dulaglutide was not associated with a reduction in HF events in patients with type 2 diabetes regardless of baseline HF status over 5.4 years of follow-up,\" and the hazard ratio of 0.93 (95% CI 0.77-1.12; p = 0.456) confirms the lack of statistical significance.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "An earlier pre-specified meta-analysis of 9 randomized trials suggested that dulaglutide does not increase the risk of major cardiovascular events in type 2 diabetes patients.",
+   "cited_quote": "These results suggest that dulaglutide does not increase the risk of major CV events in T2D patients.",
+   "source": "26912057",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"This meta-analysis evaluates the CV risk in patients with T2D treated with dulaglutide in 9 randomized safety and efficacy trials\" and concludes \"These results suggest that dulaglutide does not increase the risk of major CV events in T2D patients.\"",
+   "confidence": 0.95
+  }
+ ]
+}

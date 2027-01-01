@@ -1,0 +1,85 @@
+{
+ "system": "C",
+ "question_id": "q29",
+ "pmids": [
+  "42273973",
+  "40305708",
+  "41928037",
+  "36934740"
+ ],
+ "answer": "Yes, semaglutide has been shown to achieve resolution of steatohepatitis without worsening of liver fibrosis, particularly in patients with non-cirrhotic MASH. Evidence from a Phase 3 trial and a meta-analysis both support this finding, though results in cirrhotic patients are less favorable.\n\nIn the Phase 3 MASH trial (PMID: 40305708), semaglutide 2.4 mg once weekly significantly outperformed placebo in resolving steatohepatitis without worsening fibrosis (62.9% vs. 34.3%). The meta-analysis (PMID: 42273973) confirmed this benefit with a pooled odds ratio of 3.48, though it noted that fibrosis improvement itself was not statistically significant overall, and that anti-fibrotic efficacy appears stage- and time-dependent. In cirrhotic patients specifically (PMID: 36934740), semaglutide did not significantly improve fibrosis or achieve NASH resolution versus placebo.",
+ "verdicts": [
+  {
+   "claim": "In the Phase 3 trial, resolution of steatohepatitis without worsening of fibrosis occurred in 62.9% of patients in the semaglutide group compared to 34.3% in the placebo group.",
+   "cited_quote": "Resolution of steatohepatitis without worsening of fibrosis occurred in 62.9% of the 534 patients in the semaglutide group and in 34.3% of the 266 patients in the placebo group (estimated difference, 28.7 percentage points; 95% confidence interval [CI], 21.1 to 36.2; P<0.001).",
+   "source": "40305708",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Resolution of steatohepatitis without worsening of fibrosis occurred in 62.9% of the 534 patients in the semaglutide group and in 34.3% of the 266 patients in the placebo group.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The Phase 3 trial also showed that a reduction in liver fibrosis without worsening of steatohepatitis was significantly more common with semaglutide than placebo.",
+   "cited_quote": "A reduction in liver fibrosis without worsening of steatohepatitis was reported in 36.8% of the patients in the semaglutide group and in 22.4% of those in the placebo group (estimated difference, 14.4 percentage points; 95% CI, 7.5 to 21.3; P<0.001).",
+   "source": "40305708",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A reduction in liver fibrosis without worsening of steatohepatitis was reported in 36.8% of the patients in the semaglutide group and in 22.4% of those in the placebo group (estimated difference, 14.4 percentage points; 95% CI, 7.5 to 21.3; P<0.001),\" confirming the result was statistically significant and more common with semaglutide.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The meta-analysis found that semaglutide significantly improved MASH resolution without worsening fibrosis, with an odds ratio of 3.48.",
+   "cited_quote": "Semaglutide significantly improved MASH resolution without worsening fibrosis (OR 3.48; 95% CI: 2.68-4.53; p < .00001).",
+   "source": "42273973",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide significantly improved MASH resolution without worsening fibrosis (OR 3.48; 95% CI: 2.68-4.53; p < .00001),\" which exactly matches the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "However, pooled fibrosis improvement of at least one stage was not statistically significant in the meta-analysis.",
+   "cited_quote": "pooled fibrosis improvement (≥1 stage) was not statistically significant (OR 1.17; 95% CI: 0.49-2.80; p = .72).",
+   "source": "42273973",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"pooled fibrosis improvement (≥1 stage) was not statistically significant (OR 1.17; 95% CI: 0.49-2.80; p = .72).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The meta-analysis concluded that semaglutide's anti-fibrotic efficacy appears to be stage-dependent and time-dependent, with significant histological reversal primarily in non-cirrhotic stages.",
+   "cited_quote": "its anti-fibrotic efficacy appears stage-dependent and time-dependent, with significant histological reversal primarily observed in non-cirrhotic stages within current trial durations.",
+   "source": "42273973",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"its anti-fibrotic efficacy appears stage-dependent and time-dependent, with significant histological reversal primarily observed in non-cirrhotic stages within current trial durations.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In patients with NASH-related compensated cirrhosis, semaglutide did not significantly improve fibrosis or achieve NASH resolution versus placebo.",
+   "cited_quote": "In patients with NASH and compensated cirrhosis, semaglutide did not significantly improve fibrosis or achievement of NASH resolution versus placebo.",
+   "source": "36934740",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In patients with NASH and compensated cirrhosis, semaglutide did not significantly improve fibrosis or achievement of NASH resolution versus placebo.\"",
+   "confidence": 1.0
+  }
+ ]
+}

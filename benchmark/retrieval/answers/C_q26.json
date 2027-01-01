@@ -1,0 +1,12 @@
+{
+ "system": "C",
+ "question_id": "q26",
+ "pmids": [
+  "33736819",
+  "38864970",
+  "33404637",
+  "33459776"
+ ],
+ "answer": "The provided passages do not contain information about SGLT2 inhibitors in heart failure with ejection fraction greater than 40%. All four passages focus exclusively on heart failure with reduced ejection fraction (HFrEF), defined as ejection fraction ≤40%. Therefore, based solely on the provided passages, this question cannot be answered.",
+ "verdicts": []
+}

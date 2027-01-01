@@ -1,0 +1,133 @@
+{
+ "system": "E",
+ "question_id": "q45",
+ "pmids": [
+  "24485345",
+  "23010561",
+  "24736555",
+  "28244632"
+ ],
+ "answer": "Based on multiple meta-analyses of randomized controlled trials and observational studies, GLP-1 receptor agonists (GLP-1 RAs) do not appear to be associated with a significantly increased risk of acute pancreatitis. All four meta-analyses consistently found no statistically significant increase in pancreatitis risk with GLP-1 RA use. However, the authors of these studies uniformly caution that the evidence is not definitive, the number of observed pancreatitis cases is small, confidence intervals are wide, and further well-designed studies are needed. One case-control study did suggest a possible increased risk, but this finding was not replicated across the broader body of evidence.",
+ "verdicts": [
+  {
+   "claim": "A meta-analysis of 41 randomized trials found no significant difference in pancreatitis risk between GLP-1 RA and comparators.",
+   "cited_quote": "The overall risk of pancreatitis was not different between GLP-1RA and comparators (MH-OR: 1.01[0.37; 2.76]; p = 0.99).",
+   "source": "24485345",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"The remaining 41 trials enrolled 14,972 patients\" and \"The overall risk of pancreatitis was not different between GLP-1RA and comparators (MH-OR: 1.01[0.37; 2.76]; p = 0.99),\" directly establishing that 41 trials found no significant difference in pancreatitis risk.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "The meta-analysis cautioned that the number of pancreatitis cases was very small and confidence intervals were wide.",
+   "cited_quote": "it should be recognized that the number of observed cases of incident pancreatitis is very small and the confidence intervals of risk estimates are wide.",
+   "source": "24485345",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"it should be recognized that the number of observed cases of incident pancreatitis is very small and the confidence intervals of risk estimates are wide.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Neither exenatide nor liraglutide was associated with an increased risk of acute pancreatitis in a separate meta-analysis.",
+   "cited_quote": "Neither exenatide (OR 0.84 [95% CI 0.58-1.22], I(2) = 30%) nor liraglutide (OR 0.97 [95% CI 0.21-4.39], I(2) = 0%) were associated with an increased risk of AP, independent of baseline comparator.",
+   "source": "23010561",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Neither exenatide (OR 0.84 [95% CI 0.58-1.22]) nor liraglutide (OR 0.97 [95% CI 0.21-4.39]) were associated with an increased risk of AP, independent of baseline comparator.\"",
+   "confidence": 0.95
+  },
+  {
+   "claim": "Current published evidence was deemed insufficient to support an increased risk of acute pancreatitis with GLP-1 agonists.",
+   "cited_quote": "Current available published evidence is insufficient to support an increased risk of AP or cancer associated with GLP-1 agonists.",
+   "source": "23010561",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Current available published evidence is insufficient to support an increased risk of AP or cancer associated with GLP-1 agonists,\" which directly establishes the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A systematic review and meta-analysis of 55 randomized controlled trials found no increased risk of pancreatitis with incretin-based treatments including GLP-1 agonists.",
+   "cited_quote": "Pooled estimates of 55 randomised controlled trials (at low or moderate risk of bias involving 37 pancreatitis events, raw event rate 0.11%) did not suggest an increased risk of pancreatitis with incretins versus control (odds ratio 1.11, 95% confidence interval 0.57 to 2.17).",
+   "source": "24736555",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"Pooled estimates of 55 randomised controlled trials...did not suggest an increased risk of pancreatitis with incretins versus control (odds ratio 1.11, 95% confidence interval 0.57 to 2.17)\" and specifically notes \"1.05 (0.37 to 2.94) for GLP-1 agonists v control,\" directly supporting the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Subgroup analysis by type of incretin also showed no increased pancreatitis risk for GLP-1 agonists specifically.",
+   "cited_quote": "Estimates by type of incretin suggested similar results (1.05 (0.37 to 2.94) for GLP-1 agonists v control; 1.06 (0.46 to 2.45) for DPP-4 inhibitors v control).",
+   "source": "24736555",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"Estimates by type of incretin suggested similar results (1.05 (0.37 to 2.94) for GLP-1 agonists v control,\" indicating no statistically significant increased risk of pancreatitis for GLP-1 agonists specifically.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "One case-control study did suggest a significantly increased risk of acute pancreatitis with exenatide or sitagliptin use.",
+   "cited_quote": "Another case-control study (1269 cases, 1269 controls) at moderate risk of bias, however, suggested that the use of either exenatide or sitagliptin was associated with significantly increased odds of acute pancreatitis (use within two years v no use, adjusted odds ratio 2.07, 1.36 to 3.13).",
+   "source": "24736555",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states: \"Another case-control study (1269 cases, 1269 controls) at moderate risk of bias, however, suggested that the use of either exenatide or sitagliptin was associated with significantly increased odds of acute pancreatitis (use within two years v no use, adjusted odds ratio 2.07, 1.36 to 3.13).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The overall conclusion of the systematic review was that incretins do not increase the risk of pancreatitis, but current evidence is not definitive.",
+   "cited_quote": "The available evidence suggests that the incidence of pancreatitis among patients using incretins is low and that the drugs do not increase the risk of pancreatitis. Current evidence, however, is not definitive, and more carefully designed and conducted observational studies are warranted to definitively establish the extent, if any, of increased risk.",
+   "source": "24736555",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The available evidence suggests that the incidence of pancreatitis among patients using incretins is low and that the drugs do not increase the risk of pancreatitis. Current evidence, however, is not definitive, and more carefully designed and conducted observational studies are warranted to definitively establish the extent, if any, of increased risk.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A more recent meta-analysis including cardiovascular outcome trials also confirmed no significant increase in pancreatitis risk with GLP-1 RAs.",
+   "cited_quote": "The incidence of pancreatitis and pancreatic cancer with GLP1-RA was not significantly different from that observed in comparator arms (MH-OR [95% CI] 0.93 [0.65-1.34], P = .71, and 0.94 [0.52-1.70], P = .84, respectively)",
+   "source": "28244632",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states \"The incidence of pancreatitis...with GLP1-RA was not significantly different from that observed in comparator arms (MH-OR [95% CI] 0.93 [0.65-1.34], P = .71)\" and concludes \"Presently available data confirm the safety of GLP-1 receptor agonists for pancreatitis,\" while also noting this meta-analysis included the \"recently published cardiovascular outcome trials (CVOT) with GLP1-RA.\"",
+   "confidence": 0.98
+  },
+  {
+   "claim": "This most recent meta-analysis confirmed the safety of GLP-1 receptor agonists with respect to pancreatitis, but did find a significantly increased risk of cholelithiasis.",
+   "cited_quote": "Presently available data confirm the safety of GLP-1 receptor agonists for pancreatitis. Conversely, therapy with those drugs is associated with an increased risk of cholelithiasis, which deserves further investigation.",
+   "source": "28244632",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Presently available data confirm the safety of GLP-1 receptor agonists for pancreatitis. Conversely, therapy with those drugs is associated with an increased risk of cholelithiasis,\" which directly establishes both parts of the claim.",
+   "confidence": 0.99
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "system": "B",
+ "question_id": "q22",
+ "pmids": [
+  "32970396",
+  "33338413",
+  "36662635",
+  "34619106"
+ ],
+ "answer": "Yes, dapagliflozin slows chronic kidney disease (CKD) progression in patients without diabetes. Evidence from the DAPA-CKD trial and its prespecified analyses demonstrates that dapagliflozin significantly reduces the risk of major adverse kidney events, cardiovascular events, and all-cause mortality in non-diabetic CKD patients, with effects consistent with those seen in patients with type 2 diabetes. Additionally, dapagliflozin significantly reduced albuminuria in non-diabetic CKD patients, though the relative reduction was smaller than in those with type 2 diabetes.",
+ "verdicts": [
+  {
+   "claim": "In the DAPA-CKD trial, the effects of dapagliflozin on the primary composite outcome were similar in participants with type 2 diabetes and in those without type 2 diabetes.",
+   "cited_quote": "The effects of dapagliflozin were similar in participants with type 2 diabetes and in those without type 2 diabetes.",
+   "source": "32970396",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The effects of dapagliflozin were similar in participants with type 2 diabetes and in those without type 2 diabetes.\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "Among patients with CKD without diabetes, dapagliflozin reduced the risk of the primary composite outcome (sustained ≥50% eGFR decline, end-stage kidney disease, or kidney-related or cardiovascular death) with a hazard ratio of 0.50 (95% CI 0.35–0.72).",
+   "cited_quote": "The relative risk reduction for the primary composite outcome with dapagliflozin was consistent in participants with type 2 diabetes (hazard ratio [HR] 0·64, 95% CI 0·52-0·79) and those without diabetes (0·50, 0·35-0·72; pinteraction=0·24).",
+   "source": "33338413",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The relative risk reduction for the primary composite outcome with dapagliflozin was consistent in participants with type 2 diabetes (hazard ratio [HR] 0·64, 95% CI 0·52-0·79) and those without diabetes (0·50, 0·35-0·72; pinteraction=0·24).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Dapagliflozin reduced the risks of major adverse kidney and cardiovascular events and all-cause mortality in patients with non-diabetic chronic kidney disease.",
+   "cited_quote": "Dapagliflozin reduces the risks of major adverse kidney and cardiovascular events and all-cause mortality in patients with diabetic and non-diabetic chronic kidney disease.",
+   "source": "33338413",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage's interpretation directly states: \"Dapagliflozin reduces the risks of major adverse kidney and cardiovascular events and all-cause mortality in patients with diabetic and non-diabetic chronic kidney disease,\" which explicitly includes non-diabetic chronic kidney disease patients.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The kidney-specific composite outcome was also reduced in non-diabetic CKD patients (HR 0.51, 95% CI 0.34–0.75), consistent with the effect seen in diabetic patients.",
+   "cited_quote": "Similar findings were seen for the secondary outcomes: kidney-specific composite outcome (0·57 [0·45-0·73] vs 0·51 [0·34-0·75]; Pinteraction=0·57)",
+   "source": "33338413",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"kidney-specific composite outcome (0·57 [0·45-0·73] vs 0·51 [0·34-0·75]; Pinteraction=0·57)\" where the first value refers to type 2 diabetes patients and the second (0·51, 0·34-0·75) refers to those without diabetes, confirming both the HR and CI for non-diabetic patients and the consistency with diabetic patients.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "All-cause mortality was also reduced in non-diabetic CKD patients treated with dapagliflozin (HR 0.52, 95% CI 0.29–0.93).",
+   "cited_quote": "all-cause mortality (0·74 [0·56-0·98] vs 0·52 [0·29-0·93]; Pinteraction=0·25)",
+   "source": "33338413",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states for all-cause mortality in those without diabetes: \"all-cause mortality (0·74 [0·56-0·98] vs 0·52 [0·29-0·93]; Pinteraction=0·25)\", where 0·52 (0·29-0·93) corresponds to the non-diabetic group.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Dapagliflozin significantly reduced albuminuria in patients with CKD without type 2 diabetes, with a geometric mean percentage change of -14.8% relative to placebo.",
+   "cited_quote": "relative to placebo, treatment with dapagliflozin resulted in a geometric mean percentage change of -35·1% (95% CI -39·4 to -30·6; p<0·0001) in patients with type 2 diabetes and -14·8% (-22·9 to -5·9; p=0·0016) in patients without type 2 diabetes over the follow-up visits",
+   "source": "34619106",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"relative to placebo, treatment with dapagliflozin resulted in a geometric mean percentage change of...−14·8% (−22·9 to −5·9; p=0·0016) in patients without type 2 diabetes.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The similar effects of dapagliflozin on clinical outcomes in patients with or without type 2 diabetes, despite different effects on albuminuria, suggest that part of dapagliflozin's protective effect in CKD may be mediated through pathways unrelated to albuminuria reduction.",
+   "cited_quote": "The similar effects of dapagliflozin on clinical outcomes in patients with or without type 2 diabetes, but different effects on UACR, suggest that part of the protective effect of dapagliflozin in patients with chronic kidney disease might be mediated through pathways unrelated to reduction in albuminuria.",
+   "source": "34619106",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The similar effects of dapagliflozin on clinical outcomes in patients with or without type 2 diabetes, but different effects on UACR, suggest that part of the protective effect of dapagliflozin in patients with chronic kidney disease might be mediated through pathways unrelated to reduction in albuminuria.\"",
+   "confidence": 1.0
+  }
+ ]
+}

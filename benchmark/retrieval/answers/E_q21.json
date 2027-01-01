@@ -1,0 +1,121 @@
+{
+ "system": "E",
+ "question_id": "q21",
+ "pmids": [
+  "38785209",
+  "32971040",
+  "41380027",
+  "39188242"
+ ],
+ "answer": "Yes, evidence from multiple studies suggests that semaglutide slows the decline of kidney function in patients with type 2 diabetes and diabetic kidney disease. The FLOW trial demonstrated a significantly less steep annual eGFR slope with subcutaneous semaglutide compared to placebo in patients with chronic kidney disease. The SOUL trial showed that oral semaglutide also slowed eGFR decline compared to placebo, though it did not significantly reduce composite kidney outcome events. Post-hoc analyses of the SUSTAIN trials showed initial eGFR reductions that plateaued, along with marked reductions in urinary albumin-to-creatinine ratio (UACR), and semaglutide also reduced the risk of developing new diabetic kidney disease. Overall, the body of evidence supports a kidney-protective effect of semaglutide, particularly in slowing eGFR decline and reducing albuminuria.",
+ "verdicts": [
+  {
+   "claim": "In the FLOW trial, semaglutide reduced the risk of major kidney disease events by 24% compared to placebo in patients with type 2 diabetes and chronic kidney disease.",
+   "cited_quote": "The risk of a primary-outcome event was 24% lower in the semaglutide group than in the placebo group (331 vs. 410 first events; hazard ratio, 0.76; 95% confidence interval [CI], 0.66 to 0.88; P = 0.0003).",
+   "source": "38785209",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The risk of a primary-outcome event was 24% lower in the semaglutide group than in the placebo group (331 vs. 410 first events; hazard ratio, 0.76; 95% confidence interval [CI], 0.66 to 0.88; P = 0.0003),\" where the primary outcome was defined as \"major kidney disease events.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the FLOW trial, the mean annual eGFR slope was less steep with semaglutide, indicating a slower decrease in kidney function.",
+   "cited_quote": "the mean annual eGFR slope was less steep (indicating a slower decrease) by 1.16 ml per minute per 1.73 m2 in the semaglutide group (P<0.001)",
+   "source": "38785209",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the mean annual eGFR slope was less steep (indicating a slower decrease) by 1.16 ml per minute per 1.73 m2 in the semaglutide group (P<0.001),\" which directly establishes the claim.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The FLOW trial concluded that semaglutide reduced the risk of clinically important kidney outcomes and death from cardiovascular causes in patients with type 2 diabetes and chronic kidney disease.",
+   "cited_quote": "Semaglutide reduced the risk of clinically important kidney outcomes and death from cardiovascular causes in patients with type 2 diabetes and chronic kidney disease.",
+   "source": "38785209",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion section of the passage states directly: \"Semaglutide reduced the risk of clinically important kidney outcomes and death from cardiovascular causes in patients with type 2 diabetes and chronic kidney disease.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the SOUL trial, oral semaglutide slowed the annual decline in eGFR compared to placebo.",
+   "cited_quote": "Mean annual eGFR decline was less with oral semaglutide than placebo (-1.67 vs. -2.06 mL/min/1.73 m2; estimated treatment difference 0.40 [95% CI 0.27, 0.53; P < 0.0001).",
+   "source": "41380027",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Mean annual eGFR decline was less with oral semaglutide than placebo (-1.67 vs. -2.06 mL/min/1.73 m2; estimated treatment difference 0.40 [95% CI 0.27, 0.53; P < 0.0001)\" and the conclusion confirms \"orally administered semaglutide, compared with placebo...did slow the decline in eGFR.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "However, in the SOUL trial, oral semaglutide did not significantly reduce composite adverse kidney outcome events in patients with mostly preserved eGFR.",
+   "cited_quote": "orally administered semaglutide, compared with placebo, did not significantly reduce adverse kidney outcomes but did slow the decline in eGFR.",
+   "source": "41380027",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"orally administered semaglutide, compared with placebo, did not significantly reduce adverse kidney outcomes\" in people with \"overall mostly preserved eGFR,\" and the five-point composite outcome showed HR 0.91 (95% CI 0.80, 1.05; P = 0.19), confirming no statistically significant reduction.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Across the SUSTAIN 1–7 trials, semaglutide was associated with initial reductions in eGFR that plateaued, and marked reductions in UACR.",
+   "cited_quote": "Across the SUSTAIN 1-7 trials, semaglutide was associated with initial reductions in eGFR that plateaued, and marked reductions in UACR.",
+   "source": "32971040",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the INTERPRETATION section: \"Across the SUSTAIN 1-7 trials, semaglutide was associated with initial reductions in eGFR that plateaued, and marked reductions in UACR.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the SUSTAIN trials, semaglutide produced greater reductions in UACR compared to placebo, particularly in patients with pre-existing microalbuminuria or macroalbuminuria.",
+   "cited_quote": "UACR decreased in patients with pre-existing microalbuminuria or macroalbuminuria at baseline; it did not change or increased in those with normoalbuminuria at baseline.",
+   "source": "32971040",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"greater reductions in UACR were observed with semaglutide versus placebo\" in both SUSTAIN 1-5 and SUSTAIN 6, and further specifies that \"UACR decreased in patients with pre-existing microalbuminuria or macroalbuminuria at baseline; it did not change or increased in those with normoalbuminuria at baseline.\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "A post-hoc analysis of SUSTAIN 6 found that semaglutide significantly reduced the risk of developing new diabetic kidney disease compared to placebo.",
+   "cited_quote": "Semaglutide significantly reduced the risk of developing DKD in both the total [odds ratio 0.56 (95% confidence interval: 0.42; 0.74; p < 0.0001)], and high DKD risk population [odds ratio 0.51 (95% confidence interval: 0.38; 0.69; p < 0.0001)] and significantly delayed DKD development versus placebo.",
+   "source": "39188242",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide significantly reduced the risk of developing DKD in both the total [odds ratio 0.56 (95% confidence interval: 0.42; 0.74; p < 0.0001)]\" in a \"post hoc\" analysis of the SUSTAIN 6 trial, among participants \"without DKD at baseline.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The beneficial effects of semaglutide on primary diabetic kidney disease prevention were largely driven by UACR changes.",
+   "cited_quote": "The beneficial effects of semaglutide were largely driven by UACR changes.",
+   "source": "39188242",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states: \"The beneficial effects of semaglutide were largely driven by UACR changes.\"",
+   "confidence": 1.0
+  }
+ ]
+}

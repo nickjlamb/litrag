@@ -1,0 +1,133 @@
+{
+ "system": "E",
+ "question_id": "q26",
+ "pmids": [
+  "36027570",
+  "36522606",
+  "34449189",
+  "31535829"
+ ],
+ "answer": "Yes, SGLT2 inhibitors improve outcomes in heart failure with ejection fraction >40%. Evidence from two large randomized controlled trials — DELIVER (dapagliflozin) and EMPEROR-Preserved (empagliflozin) — demonstrates significant reductions in the composite of cardiovascular death or worsening/hospitalization for heart failure in this population, regardless of the presence or absence of diabetes. Additionally, a prespecified subgroup analysis of DELIVER showed benefit even in patients with \"improved\" ejection fraction (HFimpEF), who had previously had EF ≤40% but improved to >40%.",
+ "verdicts": [
+  {
+   "claim": "In the DELIVER trial, dapagliflozin significantly reduced the primary composite outcome of worsening heart failure or cardiovascular death in patients with heart failure and an ejection fraction >40%.",
+   "cited_quote": "the primary outcome occurred in 512 of 3131 patients (16.4%) in the dapagliflozin group and in 610 of 3132 patients (19.5%) in the placebo group (hazard ratio, 0.82; 95% confidence interval [CI], 0.73 to 0.92; P<0.001)",
+   "source": "36027570",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the primary outcome occurred in 512 of 3131 patients (16.4%) in the dapagliflozin group and in 610 of 3132 patients (19.5%) in the placebo group (hazard ratio, 0.82; 95% confidence interval [CI], 0.73 to 0.92; P<0.001)\" in patients \"with heart failure and a left ventricular ejection fraction of more than 40%,\" confirming a statistically significant reduction in the primary composite outcome.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The benefit of dapagliflozin in DELIVER was observed regardless of whether patients had diabetes or not.",
+   "cited_quote": "results were similar in prespecified subgroups, including patients with or without diabetes",
+   "source": "36027570",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states \"results were similar in prespecified subgroups, including patients with or without diabetes,\" directly confirming the benefit was observed regardless of diabetes status.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Dapagliflozin reduced worsening heart failure events in the DELIVER trial.",
+   "cited_quote": "Worsening heart failure occurred in 368 patients (11.8%) in the dapagliflozin group and in 455 patients (14.5%) in the placebo group (hazard ratio, 0.79; 95% CI, 0.69 to 0.91)",
+   "source": "36027570",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Worsening heart failure occurred in 368 patients (11.8%) in the dapagliflozin group and in 455 patients (14.5%) in the placebo group (hazard ratio, 0.79; 95% CI, 0.69 to 0.91),\" confirming that dapagliflozin reduced worsening heart failure events in the DELIVER trial.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The DELIVER trial concluded that dapagliflozin reduced the combined risk of worsening heart failure or cardiovascular death in patients with mildly reduced or preserved ejection fraction.",
+   "cited_quote": "Dapagliflozin reduced the combined risk of worsening heart failure or cardiovascular death among patients with heart failure and a mildly reduced or preserved ejection fraction.",
+   "source": "36027570",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion of the passage states directly: \"Dapagliflozin reduced the combined risk of worsening heart failure or cardiovascular death among patients with heart failure and a mildly reduced or preserved ejection fraction.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the EMPEROR-Preserved trial, empagliflozin significantly reduced the composite of cardiovascular death or hospitalization for heart failure in patients with ejection fraction >40%.",
+   "cited_quote": "a primary outcome event occurred in 415 of 2997 patients (13.8%) in the empagliflozin group and in 511 of 2991 patients (17.1%) in the placebo group (hazard ratio, 0.79; 95% confidence interval [CI], 0.69 to 0.90; P<0.001)",
+   "source": "34449189",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"a primary outcome event occurred in 415 of 2997 patients (13.8%) in the empagliflozin group and in 511 of 2991 patients (17.1%) in the placebo group (hazard ratio, 0.79; 95% CI, 0.69 to 0.90; P<0.001)\" in patients with \"an ejection fraction of more than 40%,\" confirming a statistically significant reduction in the composite of cardiovascular death or hospitalization for heart failure.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The benefit of empagliflozin in EMPEROR-Preserved was mainly driven by a reduction in heart failure hospitalizations.",
+   "cited_quote": "This effect was mainly related to a lower risk of hospitalization for heart failure in the empagliflozin group.",
+   "source": "34449189",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states \"This effect was mainly related to a lower risk of hospitalization for heart failure in the empagliflozin group,\" directly confirming the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Empagliflozin's benefit in EMPEROR-Preserved was consistent regardless of diabetes status.",
+   "cited_quote": "Empagliflozin reduced the combined risk of cardiovascular death or hospitalization for heart failure in patients with heart failure and a preserved ejection fraction, regardless of the presence or absence of diabetes.",
+   "source": "34449189",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states \"The effects of empagliflozin appeared consistent in patients with or without diabetes,\" directly establishing that the benefit was consistent regardless of diabetes status.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In a prespecified analysis of DELIVER, patients with heart failure with improved ejection fraction (HFimpEF) — those whose EF improved from ≤40% to >40% — also benefited from dapagliflozin.",
+   "cited_quote": "In participants with HFimpEF, dapagliflozin reduced the primary composite outcome (hazard ratio (HR) = 0.74, 95% confidence interval (CI) = 0.56-0.97)",
+   "source": "36522606",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"In a prespecified analysis of the DELIVER trial... 1,151 (18%) had HFimpEF, defined as patients whose EF improved from ≤40% to >40%... dapagliflozin reduced the primary composite outcome (hazard ratio (HR) = 0.74, 95% confidence interval (CI) = 0.56-0.97),\" confirming that HFimpEF patients benefited from dapagliflozin in a prespecified DELIVER analysis.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Patients with HFimpEF had similar event rates to those with consistently preserved ejection fraction, highlighting the importance of treating this group.",
+   "cited_quote": "Participants with HFimpEF had similar event rates to those with an EF consistently >40%.",
+   "source": "36522606",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage states \"Participants with HFimpEF had similar event rates to those with an EF consistently >40%,\" which supports the first part of the claim. However, the passage refers to \"consistently >40%\" (not specifically \"preserved ejection fraction\"), and while it does suggest treating this group, the framing in the claim about \"highlighting the importance of treating this group\" is an interpretive extension not directly stated in those terms.",
+   "confidence": 0.75
+  },
+  {
+   "claim": "The DELIVER HFimpEF analysis suggests that adding an SGLT2 inhibitor to guideline-directed medical therapy may further reduce morbidity and mortality in symptomatic HFimpEF patients.",
+   "cited_quote": "patients with HFimpEF who are symptomatic may benefit from the addition of a sodium/glucose cotransporter 2 inhibitor to previously instituted guideline-directed medical therapy to further reduce morbidity and mortality.",
+   "source": "36522606",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"patients with HFimpEF who are symptomatic may benefit from the addition of a sodium/glucose cotransporter 2 inhibitor to previously instituted guideline-directed medical therapy to further reduce morbidity and mortality.\"",
+   "confidence": 0.99
+  }
+ ]
+}

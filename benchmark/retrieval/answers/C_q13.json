@@ -1,0 +1,133 @@
+{
+ "system": "C",
+ "question_id": "q13",
+ "pmids": [
+  "40752805",
+  "39396098",
+  "41272444",
+  "31185157"
+ ],
+ "answer": "Yes, evidence from meta-analyses and randomized controlled trials suggests that oral semaglutide reduces cardiovascular events in adults with type 2 diabetes, though the magnitude and breadth of benefit vary across studies.\n\n1. **Overall cardiovascular events**: A meta-analysis of 5 RCTs (13,875 patients) found a statistically significant reduction in cardiovascular events with oral semaglutide compared to placebo (RR 0.86, 95% CI: 0.78–0.95; p = 0.0029), with no heterogeneity (I² = 0%).\n\n2. **MACE (Major Adverse Cardiovascular Events)**: A separate meta-analysis of 4 RCTs (27,617 individuals) demonstrated a significant reduction in MACE with semaglutide (RR: 0.81, 95% CI: 0.74–0.88, p < 0.001).\n\n3. **Cardiovascular death**: The PIONEER 6 trial showed a numerically lower rate of death from cardiovascular causes in the oral semaglutide group (0.9%) vs. placebo (1.9%), with a hazard ratio of 0.49 (95% CI: 0.27–0.92). All-cause mortality was also significantly lower (HR 0.51, 95% CI: 0.31–0.84).\n\n4. **Noninferiority**: The PIONEER 6 trial confirmed that oral semaglutide was not inferior to placebo in terms of cardiovascular risk profile.\n\n5. **Limitations**: No significant differences were found for nonfatal stroke, all-cause mortality, death from cardiovascular causes, or nonfatal myocardial infarction in the oral semaglutide-specific meta-analysis, underscoring the need for further research. Additionally, oral semaglutide was associated with higher rates of gastrointestinal adverse events and treatment discontinuation.",
+ "verdicts": [
+  {
+   "claim": "A meta-analysis of 5 RCTs found a statistically significant reduction in cardiovascular events with oral semaglutide compared to placebo, with a risk ratio of 0.86 (95% CI: 0.78–0.95; p = 0.0029; I² = 0%).",
+   "cited_quote": "A significant difference was observed for cardiovascular events with a risk ratio (RR) of 0.86 (95 % CI: 0.78-0.95; p = 0.0029; I2 = 0 %) and hazard ratio (HR) of 0.85 (95 % CI: 0.77-0.95), respectively.",
+   "source": "40752805",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A significant difference was observed for cardiovascular events with a risk ratio (RR) of 0.86 (95 % CI: 0.78-0.95; p = 0.0029; I2 = 0 %)\" from \"5 eligible studies,\" confirming all specific values in the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The meta-analysis concluded that oral semaglutide was cardioprotective in T2DM patients with consistent reductions in cardiovascular event risk.",
+   "cited_quote": "The meta-analysis revealed that oral semaglutide was cardioprotective in T2DM patients with consistent reductions in cardiovascular event risk.",
+   "source": "40752805",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion section of the passage states directly: \"The meta-analysis revealed that oral semaglutide was cardioprotective in T2DM patients with consistent reductions in cardiovascular event risk.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "No significant difference was found for nonfatal stroke, all-cause mortality, death from cardiovascular causes, or nonfatal myocardial infarction in the oral semaglutide meta-analysis.",
+   "cited_quote": "In contrast, no significant difference was found for nonfatal stroke, all-cause mortality, death from cardiovascular causes, and nonfatal myocardial infarction.",
+   "source": "40752805",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"no significant difference was found for nonfatal stroke, all-cause mortality, death from cardiovascular causes, and nonfatal myocardial infarction.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A broader meta-analysis of 4 RCTs involving 27,617 individuals showed a significant reduction in MACE with semaglutide (RR: 0.81, 95% CI: 0.74–0.88, p < 0.001).",
+   "cited_quote": "There was a significant reduction in the risk of major adverse cardiovascular events (MACE) after administration of semaglutide (RR: 0.81, 95% CI: 0.74-0.88, p < 0.001, I2: 0.00%).",
+   "source": "41272444",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"There were four RCTs involving 27,617 individuals\" and \"There was a significant reduction in the risk of major adverse cardiovascular events (MACE) after administration of semaglutide (RR: 0.81, 95% CI: 0.74-0.88, p < 0.001,\" which exactly matches the claim's figures.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide also led to fewer serious adverse events overall, though it was linked to a higher rate of treatment discontinuation.",
+   "cited_quote": "The treatment also led to fewer serious adverse events (RR: 0.91, 95% CI: 0.88-0.94, p < 0.001, I2: 0.01%), though it was linked to a higher rate of treatment discontinuation (RR: 1.67, 95% CI: 1.27-2.21, p < 0.001, I2: 91.09%).",
+   "source": "41272444",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 99.6,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The treatment also led to fewer serious adverse events (RR: 0.91, 95% CI: 0.88-0.94, p < 0.001)...though it was linked to a higher rate of treatment discontinuation (RR: 1.67, 95% CI: 1.27-2.21, p < 0.001).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the PIONEER 6 trial, major adverse cardiovascular events occurred in 3.8% of the oral semaglutide group vs. 4.8% in the placebo group (HR 0.79; 95% CI: 0.57–1.11), meeting noninferiority criteria.",
+   "cited_quote": "Major adverse cardiovascular events occurred in 61 of 1591 patients (3.8%) in the oral semaglutide group and 76 of 1592 (4.8%) in the placebo group (hazard ratio, 0.79; 95% confidence interval [CI], 0.57 to 1.11; P<0.001 for noninferiority).",
+   "source": "31185157",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Major adverse cardiovascular events occurred in 61 of 1591 patients (3.8%) in the oral semaglutide group and 76 of 1592 (4.8%) in the placebo group (hazard ratio, 0.79; 95% confidence interval [CI], 0.57 to 1.11; P<0.001 for noninferiority),\" confirming all figures in the claim and that noninferiority was met.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the PIONEER 6 trial, death from cardiovascular causes was lower in the oral semaglutide group (0.9%) vs. placebo (1.9%), with a hazard ratio of 0.49 (95% CI: 0.27–0.92).",
+   "cited_quote": "death from cardiovascular causes, 15 of 1591 patients (0.9%) in the oral semaglutide group and 30 of 1592 (1.9%) in the placebo group (hazard ratio, 0.49; 95% CI, 0.27 to 0.92)",
+   "source": "31185157",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"death from cardiovascular causes, 15 of 1591 patients (0.9%) in the oral semaglutide group and 30 of 1592 (1.9%) in the placebo group (hazard ratio, 0.49; 95% CI, 0.27 to 0.92)\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "All-cause mortality was significantly lower in the oral semaglutide group in the PIONEER 6 trial (HR 0.51; 95% CI: 0.31–0.84).",
+   "cited_quote": "Death from any cause occurred in 23 of 1591 patients (1.4%) in the oral semaglutide group and 45 of 1592 (2.8%) in the placebo group (hazard ratio, 0.51; 95% CI, 0.31 to 0.84).",
+   "source": "31185157",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Death from any cause occurred in 23 of 1591 patients (1.4%) in the oral semaglutide group and 45 of 1592 (2.8%) in the placebo group (hazard ratio, 0.51; 95% CI, 0.31 to 0.84),\" which matches the claim exactly.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Gastrointestinal adverse events leading to discontinuation were more common with oral semaglutide in the PIONEER 6 trial.",
+   "cited_quote": "Gastrointestinal adverse events leading to discontinuation of oral semaglutide or placebo were more common with oral semaglutide.",
+   "source": "31185157",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Gastrointestinal adverse events leading to discontinuation of oral semaglutide or placebo were more common with oral semaglutide.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The PIONEER 6 trial concluded that the cardiovascular risk profile of oral semaglutide was not inferior to that of placebo.",
+   "cited_quote": "In this trial involving patients with type 2 diabetes, the cardiovascular risk profile of oral semaglutide was not inferior to that of placebo.",
+   "source": "31185157",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion section of the passage directly states: \"In this trial involving patients with type 2 diabetes, the cardiovascular risk profile of oral semaglutide was not inferior to that of placebo.\"",
+   "confidence": 1.0
+  }
+ ]
+}

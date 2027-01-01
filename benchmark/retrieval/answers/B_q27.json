@@ -1,0 +1,109 @@
+{
+ "system": "B",
+ "question_id": "q27",
+ "pmids": [
+  "39181597",
+  "38944224",
+  "39217567",
+  "38913003"
+ ],
+ "answer": "Yes, semaglutide improves symptoms in patients with obesity and heart failure with preserved ejection fraction (HFpEF). Evidence from multiple studies demonstrates that once-weekly subcutaneous semaglutide 2.4 mg significantly improves HF-related symptoms, physical limitations, exercise capacity, and cardiac structure in this population, with benefits observed regardless of sex or diabetes status.",
+ "verdicts": [
+  {
+   "claim": "Semaglutide 2.4 mg weekly has been shown to yield significant improvement in symptomatology, physical limitations, and exercise capacity in obese HFpEF patients compared to placebo.",
+   "cited_quote": "The administration of a weekly subcutaneous dose of 2.4 mg Semaglutide has been observed to yield significant amelioration in symptomatology, physical limitations, and exercise capacity, alongside a reduction in inflammatory markers and a more pronounced reduction in body weight when compared to a placebo in the study's obese HFpEF cohort.",
+   "source": "38944224",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The administration of a weekly subcutaneous dose of 2.4 mg Semaglutide has been observed to yield significant amelioration in symptomatology, physical limitations, and exercise capacity...when compared to a placebo in the study's obese HFpEF cohort.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide improved KCCQ Clinical Summary Score (a measure of HF symptoms and physical limitations) similarly in both women and men with obesity-related HFpEF.",
+   "cited_quote": "Semaglutide improved KCCQ-CSS regardless of sex (mean difference in women +7.6 points [95% CI: 4.5-10.7 points]; men +7.5 points [95% CI: 4.3-10.6 points]; P interaction = 0.94)",
+   "source": "38913003",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Semaglutide improved KCCQ-CSS regardless of sex (mean difference in women +7.6 points [95% CI: 4.5-10.7 points]; men +7.5 points [95% CI: 4.3-10.6 points]; P interaction = 0.94)\" and the conclusion confirms \"produced similar improvements in HF-related symptoms, physical limitations...regardless of sex.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide improved 6-minute walking distance and a hierarchical composite endpoint in both sexes among patients with obesity-related HFpEF.",
+   "cited_quote": "Semaglutide improved 6MWD (P interaction = 0.21) and the hierarchical composite endpoint (P interaction = 0.66) in both sexes.",
+   "source": "38913003",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide improved 6MWD (P interaction = 0.21) and the hierarchical composite endpoint (P interaction = 0.66) in both sexes,\" confirming the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide reduced body weight more in women than men with obesity-related HFpEF.",
+   "cited_quote": "reduced body weight more in women (mean difference in women -9.6% [95% CI: -10.9% to -8.4%]; men -7.2% [95% CI: -8.4% to -6.0%]; P interaction = 0.006)",
+   "source": "38913003",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"semaglutide 2.4 mg reduced body weight to a greater extent in women\" and provides specific data: \"mean difference in women -9.6% [95% CI: -10.9% to -8.4%]; men -7.2% [95% CI: -8.4% to -6.0%]; P interaction = 0.006.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the SELECT trial, semaglutide reduced MACE and composite heart failure endpoints in patients with and without clinical heart failure, regardless of heart failure subtype (including HFpEF).",
+   "cited_quote": "treatment with semaglutide 2·4 mg reduced MACE and composite heart failure endpoints compared with placebo in those with and without clinical heart failure, regardless of heart failure subtype.",
+   "source": "39181597",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"treatment with semaglutide 2·4 mg reduced MACE and composite heart failure endpoints compared with placebo in those with and without clinical heart failure, regardless of heart failure subtype,\" and further specifies results in \"heart failure with preserved ejection fraction groups (0·69, 0·51-0·91 for MACE; 0·75, 0·52-1·07 for the composite heart failure endpoint).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide improved outcomes in the HFpEF group, with a hazard ratio of 0.69 for MACE and 0.75 for the composite heart failure endpoint.",
+   "cited_quote": "heart failure with preserved ejection fraction groups (0·69, 0·51-0·91 for MACE; 0·75, 0·52-1·07 for the composite heart failure endpoint)",
+   "source": "39181597",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"heart failure with preserved ejection fraction groups (0·69, 0·51-0·91 for MACE; 0·75, 0·52-1·07 for the composite heart failure endpoint)\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide attenuated adverse cardiac remodeling in obesity-related HFpEF, including reducing left atrial volume and right ventricular enlargement, and improving diastolic function parameters.",
+   "cited_quote": "semaglutide attenuated progression of LA remodeling (estimated mean difference [EMD] in LA volume, -6.13 mL; 95% CI: -9.85 to -2.41 mL; P = 0.0013) and right ventricular (RV) enlargement (EMD in RV end-diastolic area: -1.99 cm2; 95% CI: -3.60 to -0.38 cm2; P = 0.016; EMD in RV end-systolic area: -1.41 cm2; 95% CI: -2.42 to -0.40] cm2; P = 0.0064) compared with placebo.",
+   "source": "39217567",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"semaglutide attenuated progression of LA remodeling (EMD in LA volume, -6.13 mL... P = 0.0013) and right ventricular (RV) enlargement\" and \"Semaglutide additionally improved E-wave velocity... E/A ratio... and E/e' average,\" confirming all three components of the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Semaglutide's cardiac structural and functional improvements in HFpEF were not modified by diabetes or atrial fibrillation status.",
+   "cited_quote": "These associations were not modified by diabetes or atrial fibrillation status.",
+   "source": "39217567",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states: \"These associations were not modified by diabetes or atrial fibrillation status,\" directly confirming the claim.",
+   "confidence": 0.99
+  }
+ ]
+}

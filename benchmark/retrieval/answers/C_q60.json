@@ -1,0 +1,12 @@
+{
+ "system": "C",
+ "question_id": "q60",
+ "pmids": [
+  "41200927",
+  "41015578",
+  "39891527",
+  "43195834"
+ ],
+ "answer": "The provided passages do not contain any information about tirzepatide's effects on weight loss in adolescents with obesity without diabetes. All four passages focus exclusively on adult populations (adults with type 2 diabetes and/or overweight/obesity). Therefore, this question cannot be answered based on the available evidence.",
+ "verdicts": []
+}

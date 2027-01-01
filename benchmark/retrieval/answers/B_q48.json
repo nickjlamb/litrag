@@ -1,0 +1,121 @@
+{
+ "system": "B",
+ "question_id": "q48",
+ "pmids": [
+  "30259621",
+  "38770818",
+  "40083075",
+  "26989182"
+ ],
+ "answer": "SGLT2 inhibitors are associated with an increased risk of diabetic ketoacidosis (DKA), particularly in patients with type 1 diabetes. Here is a summary of the key findings from the provided passages:\n\n1. **Increased ketone concentrations**: SGLT2 inhibitors raise plasma and blood ketone levels. Dapagliflozin caused a four-fold increase in fasting plasma ketone concentration in insulin-treated T2DM patients. In type 1 diabetes, dapagliflozin treatment during supervised insulin withdrawal was associated with significantly greater blood (β-hydroxybutyrate) and breath acetone concentrations compared to usual care.\n\n2. **DKA risk in Type 1 Diabetes**: Canagliflozin, when used as an add-on to insulin in adults with type 1 diabetes, was associated with a notably increased incidence of serious DKA adverse events — 4.3% with the 100 mg dose and 6.0% with the 300 mg dose, compared to 0% in the placebo group. All serious DKA events occurred in the presence of known DKA-precipitating circumstances (e.g., infection, insulin pump failure).\n\n3. **Euglycemic DKA risk**: Dapagliflozin in type 1 diabetes was associated with greater ketone concentrations even in the absence of significant hyperglycemia, highlighting the risk of euglycemic DKA.\n\n4. **Mitigation strategies**: Adding pioglitazone to dapagliflozin in insulin-treated T2DM patients was shown to prevent the increase in plasma ketone concentration associated with SGLT2 inhibitor therapy.\n\n5. **Hypoglycemia vs. DKA trade-off**: Reducing insulin doses when initiating SGLT2 inhibitors (to avoid hypoglycemia) can paradoxically increase the risk of ketoacidosis.",
+ "verdicts": [
+  {
+   "claim": "SGLT2 inhibitors are associated with increased plasma ketone concentrations, which can develop into diabetic ketoacidosis under certain clinical conditions.",
+   "cited_quote": "Increased plasma ketone concentration has been reported in association with SGLT2i initiation, which, under certain clinical conditions, has developed into diabetic ketoacidosis.",
+   "source": "30259621",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Increased plasma ketone concentration has been reported in association with SGLT2i initiation, which, under certain clinical conditions, has developed into diabetic ketoacidosis.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Dapagliflozin caused a four-fold increase in fasting plasma ketone concentration in insulin-treated T2DM patients.",
+   "cited_quote": "Dapagliflozin caused a four-fold increase in fasting plasma ketone concentration",
+   "source": "30259621",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage states \"Dapagliflozin caused a four-fold increase in fasting plasma ketone concentration,\" but this finding was observed in the non-insulin-treated T2DM group (10 patients who received dapagliflozin alone), not in the insulin-treated group. The claim incorrectly attributes this finding to insulin-treated T2DM patients.",
+   "confidence": 0.8
+  },
+  {
+   "claim": "Reducing insulin dose when initiating SGLT2 inhibitor therapy to avoid hypoglycaemia can increase the risk of ketoacidosis.",
+   "cited_quote": "reduction of insulin dose can increase the risk of ketoacidosis",
+   "source": "30259621",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The daily insulin dose often is reduced at the time of initiating SGLT2i therapy in insulin-treated patients to avoid hypoglycaemia. However, reduction of insulin dose can increase the risk of ketoacidosis.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Canagliflozin was associated with an increased incidence of serious DKA adverse events in type 1 diabetes patients — 4.3% with 100 mg and 6.0% with 300 mg, versus 0% in the placebo group.",
+   "cited_quote": "The incidence of serious AEs of DKA was 4.3% (n = 5 of 117) with canagliflozin 100 mg and 6.0% (n = 7 of 117) with canagliflozin 300 mg; all serious events occurred in the presence of circumstances that are known to potentially precipitate DKA (e.g., infection, insulin pump failure).",
+   "source": "26989182",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The incidence of serious AEs of DKA was 4.3% (n = 5 of 117) with canagliflozin 100 mg and 6.0% (n = 7 of 117) with canagliflozin 300 mg\" and \"no patients in the placebo group experienced a ketone-related AE,\" confirming the 0% placebo rate and the conclusion that \"Canagliflozin was associated with an increased incidence of serious AEs of DKA in patients with type 1 diabetes.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "No patients in the placebo group experienced a ketone-related adverse event in the canagliflozin trial.",
+   "cited_quote": "no patients in the placebo group experienced a ketone-related AE",
+   "source": "26989182",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"no patients in the placebo group experienced a ketone-related AE.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Canagliflozin was associated with an increased incidence of serious DKA in type 1 diabetes patients inadequately controlled with insulin, and mitigation strategies are needed.",
+   "cited_quote": "Canagliflozin was associated with an increased incidence of serious AEs of DKA in patients with type 1 diabetes inadequately controlled with insulin. Mitigation strategies are needed for use in future clinical trials to reduce the risk of DKA with canagliflozin treatment in patients with type 1 diabetes.",
+   "source": "26989182",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Canagliflozin was associated with an increased incidence of serious AEs of DKA in patients with type 1 diabetes inadequately controlled with insulin. Mitigation strategies are needed for use in future clinical trials to reduce the risk of DKA with canagliflozin treatment in patients with type 1 diabetes.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In adults with type 1 diabetes undergoing supervised insulin withdrawal, dapagliflozin was associated with greater blood and breath ketone concentrations even without significant hyperglycaemia, highlighting the risk of euglycemic DKA.",
+   "cited_quote": "In adults with type 1 diabetes undergoing supervised insulin withdrawal, dapagliflozin treatment compared to usual care was associated with greater blood and breath ketone concentrations in the absence of significant hyperglycaemia.",
+   "source": "40083075",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"dapagliflozin treatment compared to usual care was associated with greater blood and breath ketone concentrations in the absence of significant hyperglycaemia,\" and notes that \"Blood glucose reached a lower peak in the dapagliflozin arm,\" which supports the euglycemic DKA risk highlighted in the claim.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "The proportions of type 1 diabetes participants reaching clinically significant ketone thresholds were greater with dapagliflozin than with usual care.",
+   "cited_quote": "The proportions of participants reaching BOHB >1.5 mmol/L and >2.5 mmol/L during supervised insulin withdrawal were greater in the dapagliflozin arm.",
+   "source": "40083075",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The proportions of participants reaching BOHB >1.5 mmol/L and >2.5 mmol/L during supervised insulin withdrawal were greater in the dapagliflozin arm,\" confirming that clinically significant ketone thresholds were reached by more participants on dapagliflozin than usual care.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Adding pioglitazone to dapagliflozin prevents the increase in plasma ketone concentration associated with SGLT2 inhibitor therapy.",
+   "cited_quote": "the addition of pioglitazone to dapagliflozin prevents the increase in plasma ketone concentration associated with SGLT2i therapy",
+   "source": "30259621",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the addition of pioglitazone to dapagliflozin prevents the increase in plasma ketone concentration associated with SGLT2i therapy,\" which exactly matches the claim.",
+   "confidence": 1.0
+  }
+ ]
+}

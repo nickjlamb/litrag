@@ -1,0 +1,133 @@
+{
+ "system": "B",
+ "question_id": "q37",
+ "pmids": [
+  "28479118",
+  "37653215",
+  "39178623",
+  "36060969"
+ ],
+ "answer": "Yes, GLP-1 receptor agonists (GLP-1 RAs) appear to improve both menstrual regularity and androgen levels in women with polycystic ovary syndrome (PCOS), based on evidence from multiple randomized controlled trials and a meta-analysis.\n\n**Menstrual Regularity:**\nLiraglutide improved bleeding patterns in women with PCOS compared to placebo. Both GLP-1 RA + metformin and CPA/EE + metformin improved menstrual cycles in overweight PCOS women. Similarly, metformin plus liraglutide improved menstrual cycles in overweight PCOS patients.\n\n**Androgen Levels:**\nLiraglutide increased SHBG and decreased free testosterone in PCOS women. A meta-analysis found that GLP-1 RAs significantly reduced total testosterone levels compared to placebo. Metformin plus liraglutide improved hyperandrogenemia markers including total testosterone, SHBG, and free androgen index more effectively than metformin alone.\n\nHowever, some nuance exists: one trial found that CPA/EE + metformin was more effective than GLP-1 RA + metformin in reducing hyperandrogenemia (total testosterone, LH, LH/FSH, SHBG, and FAI), with GLP-1 RA + metformin only improving LH among androgen-related markers in that comparison.",
+ "verdicts": [
+  {
+   "claim": "Liraglutide improved bleeding ratio (menstrual regularity) compared to placebo in women with PCOS.",
+   "cited_quote": "Bleeding ratio improved with liraglutide: 0.28 (95% CI 0.20 to 0.36, P < 0.001); placebo: 0.14 (95% CI 0.02 to 0.26, P < 0.05); between-group difference: 0.14 (95% CI 0.03 to 0.24, P < 0.05).",
+   "source": "28479118",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Bleeding ratio improved with liraglutide: 0.28 (95% CI 0.20 to 0.36, P < 0.001); placebo: 0.14 (95% CI 0.02 to 0.26, P < 0.05); between-group difference: 0.14 (95% CI 0.03 to 0.24, P < 0.05),\" confirming that liraglutide showed a statistically significant improvement in bleeding ratio compared to placebo.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Liraglutide increased SHBG and decreased free testosterone in overweight women with PCOS.",
+   "cited_quote": "In the liraglutide group, SHBG increased by 7.4 nmol/L (95% CI 4.1 to 10.7) and free testosterone decreased by 0.005 nmol/L (95% CI -0.009 to -0.001).",
+   "source": "28479118",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In the liraglutide group, SHBG increased by 7.4 nmol/L (95% CI 4.1 to 10.7) and free testosterone decreased by 0.005 nmol/L (95% CI -0.009 to -0.001),\" confirming both effects in overweight women with PCOS.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Liraglutide improved markers of ovarian function in overweight women with PCOS.",
+   "cited_quote": "Liraglutide improved markers of ovarian function in overweight women with PCOS, and might be a possible intervention.",
+   "source": "28479118",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Liraglutide improved markers of ovarian function in overweight women with PCOS, and might be a possible intervention.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Both GLP-1 RA + metformin and CPA/EE + metformin improved menstrual cycle in overweight PCOS women after 12 weeks of treatment.",
+   "cited_quote": "Both interventions improved menstrual cycle, polycystic ovaries, LH(luteinizing hormone) and HbA1c(hemoglobin A1c) levels after the 12-week treatment.",
+   "source": "37653215",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Both interventions improved menstrual cycle, polycystic ovaries, LH(luteinizing hormone) and HbA1c(hemoglobin A1c) levels after the 12-week treatment,\" confirming that both GLP-1RA + Met and CPA/EE + Met improved menstrual cycle in overweight PCOS women after 12 weeks.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "GLP-1 RA + metformin was more effective than CPA/EE + metformin in improving ovulation in overweight women with PCOS.",
+   "cited_quote": "GLP-1RA + Met was more effective than CPA/EE + Met in reducing body weight, BMI (Body Mass Index), and waist circumference, FBG(fasting blood glucose), AUCI(area under curve of insulin),TC (Total Cholesterol), IL-6(Interleukin-6) and improving insulin sensitivity, and ovulation in overweight women with PCOS, with acceptable short-term side effects.",
+   "source": "37653215",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states \"GLP-1RA + Met was more effective than CPA/EE + Met in reducing body weight, BMI (Body Mass Index), and waist circumference, FBG(fasting blood glucose), AUCI(area under curve of insulin),TC (Total Cholesterol), IL-6(Interleukin-6) and improving insulin sensitivity, and ovulation in overweight women with PCOS.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "CPA/EE + metformin was more effective than GLP-1 RA + metformin in improving hyperandrogenemia markers including total testosterone, LH, LH/FSH, SHBG, and FAI.",
+   "cited_quote": "CPA/EE + Met was more effective in improving hyperandrogenemia, including T(total testosterone), LH, LH/FSH(Luteinizing hormone/follicle-stimulating hormone), SHBG(sex hormone-binding globulin) and FAI (free androgen index). By contract, GLP-1RA+Met group only improved LH.",
+   "source": "37653215",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage states \"CPA/EE + Met was more effective in improving hyperandrogenemia, including T(total testosterone), LH, LH/FSH(Luteinizing hormone/follicle-stimulating hormone), SHBG(sex hormone-binding globulin) and FAI (free androgen index),\" which supports the claim. However, the passage also notes \"By contrast, GLP-1RA+Met group only improved LH,\" meaning LH was improved by both treatments, making CPA/EE+Met's superiority on LH specifically less clear-cut, which slightly undermines the claim that CPA/EE+Met was more effective across all listed markers including LH.",
+   "confidence": 0.75
+  },
+  {
+   "claim": "A meta-analysis of RCTs found that GLP-1 RAs significantly reduced total testosterone levels in PCOS women living with obesity compared to placebo.",
+   "cited_quote": "GLP1-RAs use was associated with a significant reduction in waist circumference (MD: -5.16 cm; 95 % CI: -6.11 to -4.21; p ˂ 0.00001), body mass index (BMI) (MD: -2.42; 95 % CI: -3.10 to -1.74; p ˂ 0.00001), serum triglycerides (MD: -0.20; 95 % CI: -0.30 to -0.11; p ˂ 0.00001) and total testosterone levels (MD: -1.33; 95 % CI: -2.55 to -0.12; p = 0.03) when compared to placebo.",
+   "source": "39178623",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"GLP1-RAs use was associated with a significant reduction in...total testosterone levels (MD: -1.33; 95 % CI: -2.55 to -0.12; p = 0.03) when compared to placebo,\" based on a meta-analysis of four RCTs involving PCOS women living with obesity.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Metformin plus liraglutide improved hyperandrogenemia including total testosterone, SHBG, and free androgen index, whereas metformin monotherapy only improved SHBG and FAI.",
+   "cited_quote": "MET plus LIRA therapy improved hyperandrogenemia, including TT (total testosterone), SHBG (sex hormone binding globulin) and FAI (free androgen index), whereas MET monotherapy only improved SHBG and FAI when compared with baseline.",
+   "source": "36060969",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"MET plus LIRA therapy improved hyperandrogenemia, including TT (total testosterone), SHBG (sex hormone binding globulin) and FAI (free androgen index), whereas MET monotherapy only improved SHBG and FAI when compared with baseline.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Both metformin monotherapy and metformin plus liraglutide improved menstrual cycles in overweight PCOS patients.",
+   "cited_quote": "Both MET and COM improved menstrual cycles, anthropometric parameters, and glucose metabolism after the 12-week treatment.",
+   "source": "36060969",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 99.2,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Both MET and COM improved menstrual cycles, anthropometric parameters, and glucose metabolism after the 12-week treatment.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Metformin plus liraglutide was more effective than metformin monotherapy in improving reproductive abnormalities and hyperandrogenemia, potentially by modulating the hypothalamic-pituitary-ovarian axis.",
+   "cited_quote": "MET plus LIRA therapy was more effective than MET monotherapy in improving reproductive abnormalities and hyperandrogenemia, potentially by modulating the hypothalamic-pituitary-ovarian axis.",
+   "source": "36060969",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"MET plus LIRA therapy was more effective than MET monotherapy in improving reproductive abnormalities and hyperandrogenemia, potentially by modulating the hypothalamic-pituitary-ovarian axis.\"",
+   "confidence": 1.0
+  }
+ ]
+}

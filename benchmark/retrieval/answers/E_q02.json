@@ -1,0 +1,145 @@
+{
+ "system": "E",
+ "question_id": "q02",
+ "pmids": [
+  "35441470",
+  "42673571",
+  "40186344",
+  "33755728"
+ ],
+ "answer": "After discontinuing once-weekly semaglutide, patients experience significant and rapid weight regain. Key findings across multiple studies include:\n\n1. **Magnitude of regain**: In the STEP 1 trial extension, participants regained approximately two-thirds of their prior weight loss within one year of stopping semaglutide, with cardiometabolic improvements also reverting toward baseline.\n\n2. **Rate of regain**: Meta-analytic data suggest weight regain after discontinuation occurs at roughly 1 kg/month, with 50% of lost weight projected to return within ~7.5 months and full return to baseline weight by ~15 months.\n\n3. **Comparison to placebo**: In the STEP 4 trial, switching from semaglutide to placebo after a 20-week run-in resulted in a +6.9% weight change, compared to a continued -7.9% loss with ongoing semaglutide — a difference of nearly 15 percentage points.\n\n4. **Pooled weight regain**: A systematic review and meta-analysis found that participants taking semaglutide/tirzepatide regained an average of 9.69 kg after discontinuation.\n\n5. **Chronic therapy implication**: These findings consistently suggest that obesity requires ongoing treatment, and that semaglutide should be considered a chronic therapy to prevent weight regain.",
+ "verdicts": [
+  {
+   "claim": "One year after stopping semaglutide 2.4 mg, participants regained two-thirds of their prior weight loss.",
+   "cited_quote": "One year after withdrawal of once-weekly subcutaneous semaglutide 2.4 mg and lifestyle intervention, participants regained two-thirds of their prior weight loss, with similar changes in cardiometabolic variables.",
+   "source": "35441470",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"One year after withdrawal of once-weekly subcutaneous semaglutide 2.4 mg and lifestyle intervention, participants regained two-thirds of their prior weight loss.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Cardiometabolic improvements seen during semaglutide treatment reverted towards baseline one year after withdrawal.",
+   "cited_quote": "Cardiometabolic improvements seen from week 0 to week 68 with semaglutide reverted towards baseline at week 120 for most variables.",
+   "source": "35441470",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Cardiometabolic improvements seen from week 0 to week 68 with semaglutide reverted towards baseline at week 120 for most variables,\" and week 120 is one year after treatment withdrawal at week 68.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "From week 0 to week 68, mean weight loss was 17.3% with semaglutide, but following treatment withdrawal, semaglutide participants regained 11.6 percentage points of lost weight by week 120.",
+   "cited_quote": "From week 0 to week 68, mean weight loss was 17.3% (SD: 9.3%) with semaglutide and 2.0% (SD: 6.1%) with placebo. Following treatment withdrawal, semaglutide and placebo participants regained 11.6 (SD: 7.7) and 1.9 (SD: 4.8) percentage points of lost weight, respectively, by week 120",
+   "source": "35441470",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"From week 0 to week 68, mean weight loss was 17.3% (SD: 9.3%) with semaglutide\" and \"Following treatment withdrawal, semaglutide and placebo participants regained 11.6 (SD: 7.7) and 1.9 (SD: 4.8) percentage points of lost weight, respectively, by week 120.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Weight regain after discontinuation of semaglutide or tirzepatide was rapid, at approximately 1.04 kg per month.",
+   "cited_quote": "Estimated weight loss at cessation was 15.35 kg (95% credible interval [CrI] 11.18-19.60), followed by regain of 1.04 kg/month (95% CrI 0.80-1.29).",
+   "source": "42673571",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"regain of 1.04 kg/month (95% CrI 0.80-1.29)\" and concludes that \"Weight regain after discontinuation of semaglutide or tirzepatide was rapid and clinically meaningful.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Based on a linear model, 50% of initial weight loss was projected to be regained by 7.5 months after discontinuation, with return to baseline weight by 15 months.",
+   "cited_quote": "50% of initial weight loss was projected to be regained by 7.50 months (95% CrI 5.05-10.57), with return to baseline weight by 15.00 months (95% CrI 10.10-21.13).",
+   "source": "42673571",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"50% of initial weight loss was projected to be regained by 7.50 months (95% CrI 5.05-10.57), with return to baseline weight by 15.00 months (95% CrI 10.10-21.13)\" and explicitly notes this is \"Based on the linear model.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Weight regain after discontinuation of semaglutide or tirzepatide was described as rapid and clinically meaningful.",
+   "cited_quote": "Weight regain after discontinuation of semaglutide or tirzepatide was rapid and clinically meaningful.",
+   "source": "42673571",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the conclusions: \"Weight regain after discontinuation of semaglutide or tirzepatide was rapid and clinically meaningful.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In a systematic review and meta-analysis, participants taking semaglutide/tirzepatide regained an average of 9.69 kg after discontinuation.",
+   "cited_quote": "participants taking semaglutide/tirzepatide regained 9.69 kg (95% CI 5.78 to 13.60, P < 0.00001).",
+   "source": "40186344",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"participants taking semaglutide/tirzepatide regained 9.69 kg (95% CI 5.78 to 13.60, P < 0.00001)\" after discontinuing GLP-1RA therapy, which is confirmed again in the Practitioner Points section.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Weight regain after stopping GLP-1RA therapy was proportional to the original weight loss.",
+   "cited_quote": "After discontinuing GLP-1RA therapy, weight regain was proportional to the original weight loss.",
+   "source": "40186344",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"After discontinuing GLP-1RA therapy, weight regain was proportional to the original weight loss,\" and reiterates this in the Findings section: \"The proportion of weight regained was proportional to the amount originally lost.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "GLP-1RA discontinuation leads to weight regain regardless of lifestyle interventions, supporting its use as a chronic therapy.",
+   "cited_quote": "Discontinuation of GLP-1RA treatment leads to weight regain, regardless of lifestyle interventions, and should therefore be considered a chronic therapy to prevent weight regain and associated undesirable outcomes related to obesity.",
+   "source": "40186344",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Discontinuation of GLP-1RA treatment leads to weight regain, regardless of lifestyle interventions, and should therefore be considered a chronic therapy to prevent weight regain and associated undesirable outcomes related to obesity.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the STEP 4 trial, switching from semaglutide to placebo after a 20-week run-in resulted in a +6.9% weight change, versus a continued -7.9% loss with ongoing semaglutide.",
+   "cited_quote": "With continued semaglutide, mean body weight change from week 20 to week 68 was -7.9% vs +6.9% with the switch to placebo (difference, -14.8 [95% CI, -16.0 to -13.5] percentage points; P < .001).",
+   "source": "33755728",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"mean body weight change from week 20 to week 68 was -7.9% vs +6.9% with the switch to placebo (difference, -14.8 [95% CI, -16.0 to -13.5] percentage points; P < .001),\" which exactly matches the claim's figures for both the semaglutide continuation and placebo switch groups.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The findings from the STEP 1 extension confirm the chronicity of obesity and suggest ongoing treatment is required to maintain weight and health improvements.",
+   "cited_quote": "Findings confirm the chronicity of obesity and suggest ongoing treatment is required to maintain improvements in weight and health.",
+   "source": "35441470",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Findings confirm the chronicity of obesity and suggest ongoing treatment is required to maintain improvements in weight and health.\"",
+   "confidence": 1.0
+  }
+ ]
+}

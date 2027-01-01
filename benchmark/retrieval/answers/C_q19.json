@@ -1,0 +1,73 @@
+{
+ "system": "C",
+ "question_id": "q19",
+ "pmids": [
+  "26378978",
+  "32865377",
+  "36763159",
+  "41223492"
+ ],
+ "answer": "Yes, empagliflozin reduces both all-cause mortality and cardiovascular mortality in adults with type 2 diabetes at high cardiovascular risk. The EMPA-REG OUTCOME trial demonstrated that, compared to placebo, empagliflozin significantly lowered the rate of death from cardiovascular causes (38% relative risk reduction) and death from any cause (32% relative risk reduction), in addition to reducing the primary composite cardiovascular outcome. These benefits were observed on top of standard care over a median follow-up of 3.1 years.",
+ "verdicts": [
+  {
+   "claim": "Empagliflozin significantly reduced the primary composite cardiovascular outcome (cardiovascular death, nonfatal MI, or nonfatal stroke) compared to placebo in patients with type 2 diabetes at high cardiovascular risk.",
+   "cited_quote": "The primary outcome occurred in 490 of 4687 patients (10.5%) in the pooled empagliflozin group and in 282 of 2333 patients (12.1%) in the placebo group (hazard ratio in the empagliflozin group, 0.86; 95.02% confidence interval, 0.74 to 0.99; P=0.04 for superiority).",
+   "source": "26378978",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The primary outcome occurred in 490 of 4687 patients (10.5%) in the pooled empagliflozin group and in 282 of 2333 patients (12.1%) in the placebo group (hazard ratio in the empagliflozin group, 0.86; 95.02% confidence interval, 0.74 to 0.99; P=0.04 for superiority),\" confirming a statistically significant reduction in the primary composite outcome (cardiovascular death, nonfatal MI, or nonfatal stroke) with empagliflozin versus placebo.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Empagliflozin significantly reduced the rate of death from cardiovascular causes, with a 38% relative risk reduction compared to placebo.",
+   "cited_quote": "in the empagliflozin group there were significantly lower rates of death from cardiovascular causes (3.7%, vs. 5.9% in the placebo group; 38% relative risk reduction)",
+   "source": "26378978",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"significantly lower rates of death from cardiovascular causes (3.7%, vs. 5.9% in the placebo group; 38% relative risk reduction)\" in the empagliflozin group.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Empagliflozin significantly reduced the rate of death from any cause, with a 32% relative risk reduction compared to placebo.",
+   "cited_quote": "death from any cause (5.7% and 8.3%, respectively; 32% relative risk reduction)",
+   "source": "26378978",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"death from any cause (5.7% and 8.3%, respectively; 32% relative risk reduction)\" in the empagliflozin group compared to placebo, confirming both the 32% relative risk reduction and the comparison to placebo.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "These mortality benefits were observed when empagliflozin was added to standard care over a median observation period of 3.1 years.",
+   "cited_quote": "A total of 7020 patients were treated (median observation time, 3.1 years).",
+   "source": "26378978",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"median observation time, 3.1 years\" and confirms mortality benefits (e.g., \"death from any cause (5.7% and 8.3%, respectively; 32% relative risk reduction)\") when \"the study drug was added to standard care.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The trial concluded that patients with type 2 diabetes at high cardiovascular risk who received empagliflozin had a lower rate of death from any cause compared to placebo.",
+   "cited_quote": "Patients with type 2 diabetes at high risk for cardiovascular events who received empagliflozin, as compared with placebo, had a lower rate of the primary composite cardiovascular outcome and of death from any cause when the study drug was added to standard care.",
+   "source": "26378978",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states in the conclusions: \"Patients with type 2 diabetes at high risk for cardiovascular events who received empagliflozin, as compared with placebo, had a lower rate of the primary composite cardiovascular outcome and of death from any cause when the study drug was added to standard care.\"",
+   "confidence": 1.0
+  }
+ ]
+}

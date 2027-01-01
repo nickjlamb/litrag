@@ -1,0 +1,73 @@
+{
+ "system": "B",
+ "question_id": "q17",
+ "pmids": [
+  "41406444",
+  "37700437",
+  "41100405",
+  "40550133"
+ ],
+ "answer": "In the SURPASS-CVOT trial, tirzepatide was compared head-to-head with dulaglutide in patients with type 2 diabetes and atherosclerotic cardiovascular disease. The trial was designed as an active-comparator-controlled, double-blind, noninferiority study. Tirzepatide was found to be noninferior to dulaglutide for the primary composite endpoint of death from cardiovascular causes, myocardial infarction, or stroke, but did not achieve superiority. Specifically, primary endpoint events occurred in 12.2% of the tirzepatide group versus 13.1% of the dulaglutide group (hazard ratio 0.92; 95.3% CI, 0.83 to 1.01; P = 0.003 for noninferiority; P = 0.09 for superiority). Adverse events were broadly similar between groups, though gastrointestinal adverse events were more common with tirzepatide.",
+ "verdicts": [
+  {
+   "claim": "The SURPASS-CVOT trial was an active-comparator-controlled, double-blind, noninferiority trial comparing tirzepatide to dulaglutide in patients with type 2 diabetes and atherosclerotic cardiovascular disease.",
+   "cited_quote": "We conducted an active-comparator-controlled, double-blind, noninferiority trial in which patients with type 2 diabetes and atherosclerotic cardiovascular disease were randomly assigned in a 1:1 ratio to receive a weekly subcutaneous injection of tirzepatide (up to 15 mg) or dulaglutide (1.5 mg)",
+   "source": "41406444",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"We conducted an active-comparator-controlled, double-blind, noninferiority trial in which patients with type 2 diabetes and atherosclerotic cardiovascular disease were randomly assigned in a 1:1 ratio to receive a weekly subcutaneous injection of tirzepatide (up to 15 mg) or dulaglutide (1.5 mg),\" and confirms the trial name as \"SURPASS-CVOT.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The primary endpoint was a composite of death from cardiovascular causes, myocardial infarction, or stroke, tested for noninferiority with a margin of 1.05 for the upper limit of the 95.3% confidence interval.",
+   "cited_quote": "The primary end point was a composite of death from cardiovascular causes, myocardial infarction, or stroke and was tested for noninferiority of tirzepatide to dulaglutide with a margin of 1.05 for the upper limit of the 95.3% confidence interval for the hazard ratio.",
+   "source": "41406444",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The primary end point was a composite of death from cardiovascular causes, myocardial infarction, or stroke and was tested for noninferiority of tirzepatide to dulaglutide with a margin of 1.05 for the upper limit of the 95.3% confidence interval for the hazard ratio.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A primary endpoint event occurred in 12.2% of tirzepatide patients and 13.1% of dulaglutide patients, with a hazard ratio of 0.92.",
+   "cited_quote": "A primary end-point event occurred in 801 patients (12.2%) in the tirzepatide group and 862 (13.1%) in the dulaglutide group (hazard ratio, 0.92; 95.3% confidence interval, 0.83 to 1.01; P = 0.003 for noninferiority; P = 0.09 for superiority).",
+   "source": "41406444",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"A primary end-point event occurred in 801 patients (12.2%) in the tirzepatide group and 862 (13.1%) in the dulaglutide group (hazard ratio, 0.92; 95.3% confidence interval, 0.83 to 1.01...\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide was noninferior but not superior to dulaglutide for the composite cardiovascular outcome.",
+   "cited_quote": "Among patients with type 2 diabetes and atherosclerotic cardiovascular disease, tirzepatide was noninferior to dulaglutide with respect to a composite of death from cardiovascular causes, myocardial infarction, or stroke.",
+   "source": "41406444",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"tirzepatide was noninferior to dulaglutide with respect to a composite of death from cardiovascular causes, myocardial infarction, or stroke\" and reports \"P = 0.003 for noninferiority; P = 0.09 for superiority,\" directly confirming noninferiority was achieved but superiority was not.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The incidence of adverse events was similar between the two groups, but gastrointestinal adverse events were more common with tirzepatide.",
+   "cited_quote": "The incidence of adverse events appeared to be similar in the two groups, although more gastrointestinal adverse events were observed in the tirzepatide group.",
+   "source": "41406444",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The incidence of adverse events appeared to be similar in the two groups, although more gastrointestinal adverse events were observed in the tirzepatide group.\"",
+   "confidence": 0.99
+  }
+ ]
+}

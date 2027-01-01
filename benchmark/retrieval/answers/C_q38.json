@@ -1,0 +1,97 @@
+{
+ "system": "C",
+ "question_id": "q38",
+ "pmids": [
+  "36181471",
+  "19853906",
+  "21844879",
+  "34139800"
+ ],
+ "answer": "Based on the available evidence, liraglutide does not appear to be clearly effective for weight management in patients with Prader-Willi syndrome (PWS). A dedicated multicenter, placebo-controlled trial in children and adolescents with PWS and obesity failed to meet its primary endpoints (change in BMI SDS at 16 and 52 weeks), with no significant differences between liraglutide and placebo/no treatment in either age group. However, a potential benefit was observed in adolescents with respect to hyperphagia scores, warranting further investigation.\n\nThis contrasts with the broader non-PWS obese population, where liraglutide has demonstrated significant and sustained weight loss, reductions in BMI and waist circumference, and improvements in cardiometabolic risk factors across multiple randomized controlled trials.",
+ "verdicts": [
+  {
+   "claim": "A multicenter, 52-week, placebo-controlled trial was conducted in children and adolescents with Prader-Willi syndrome and obesity to assess liraglutide for weight management.",
+   "cited_quote": "This was a multicenter, 52-week, placebo-controlled trial with a 16-week double-blinded period. Adolescents (n = 31, aged 12-17 years; Tanner stage 2-5) and children (n = 24, aged 6-11 years; Tanner stage <2) with PWS and obesity were included.",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"This was a multicenter, 52-week, placebo-controlled trial\" involving \"Adolescents (n = 31, aged 12-17 years)\" and \"children (n = 24, aged 6-11 years)\" with \"PWS and obesity,\" with the objective \"To determine whether liraglutide treatment for weight management is superior to placebo/no treatment.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The primary endpoints of the trial — change in BMI SDS at 16 and 52 weeks — were not significantly different between liraglutide and placebo/no treatment in either adolescents or children with PWS.",
+   "cited_quote": "Change in BMI SDS from baseline to weeks 16 and 52 was not significantly different between treatments in adolescents (estimated treatment difference: -0.07 at week 16 and -0.14 at week 52) and children (-0.06 and -0.07, respectively).",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Change in BMI SDS from baseline to weeks 16 and 52 was not significantly different between treatments in adolescents (estimated treatment difference: -0.07 at week 16 and -0.14 at week 52) and children (-0.06 and -0.07, respectively),\" and confirms \"the coprimary endpoints were not met.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Changes in other weight-related parameters between treatments were also not significant in the PWS trial.",
+   "cited_quote": "Changes in other weight-related parameters between treatments were not significant.",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Changes in other weight-related parameters between treatments were not significant.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Despite failing the primary endpoints, liraglutide did reduce hyperphagia total and drive scores in adolescents with PWS, suggesting a potential area for further study.",
+   "cited_quote": "At week 52, hyperphagia total and drive scores were lower in adolescents treated with liraglutide vs no treatment. The most common adverse events with liraglutide were gastrointestinal disorders.",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Although the coprimary endpoints were not met, changes in hyperphagia total and drive scores in adolescents warrant further studies on liraglutide in this population,\" and also notes \"hyperphagia total and drive scores were lower in adolescents treated with liraglutide vs no treatment.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The authors concluded that although the primary endpoints were not met, the hyperphagia findings in adolescents warrant further studies on liraglutide in this population.",
+   "cited_quote": "Although the coprimary endpoints were not met, changes in hyperphagia total and drive scores in adolescents warrant further studies on liraglutide in this population.",
+   "source": "36181471",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The conclusion states directly: \"Although the coprimary endpoints were not met, changes in hyperphagia total and drive scores in adolescents warrant further studies on liraglutide in this population.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In contrast, in the general obese population without PWS, liraglutide produced significantly greater weight loss than placebo across multiple doses.",
+   "cited_quote": "Participants on liraglutide lost significantly more weight than did those on placebo (p=0.003 for liraglutide 1.2 mg and p<0.0001 for liraglutide 1.8-3.0 mg) and orlistat (p=0.003 for liraglutide 2.4 mg and p<0.0001 for liraglutide 3.0 mg).",
+   "source": "19853906",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Participants on liraglutide lost significantly more weight than did those on placebo (p=0.003 for liraglutide 1.2 mg and p<0.0001 for liraglutide 1.8-3.0 mg)\" in a trial of \"obese individuals without type 2 diabetes,\" confirming significantly greater weight loss than placebo across multiple doses in the general obese population.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "A meta-analysis of 31 randomized controlled trials confirmed that liraglutide is effective for weight control in overweight and obese people generally, with significant reductions in body weight, BMI, and waist circumference.",
+   "cited_quote": "The mean difference (MD) between the liraglutide group and the placebo group was -4.19 kg (95% confidence interval [CI], -4.84 to -3.55), with a -4.16% change from the baseline (95% CI, -4.90 to -3.43). Liraglutide treatment correlated with a significantly reduced body mass index (MD: -1.55; 95% CI, -1.76 to -1.34) and waist circumference (MD: -3.11 cm; 95% CI, -3.59 to -2.62)",
+   "source": "34139800",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"We included 31 studies with 8,060 participants for this meta-analysis\" and confirms significant reductions in body weight (MD: -4.19 kg), BMI (MD: -1.55), and waist circumference (MD: -3.11 cm), concluding that \"Liraglutide is effective for weight control...in overweight and obese people.\"",
+   "confidence": 0.98
+  }
+ ]
+}

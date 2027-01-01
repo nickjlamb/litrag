@@ -1,0 +1,109 @@
+{
+ "system": "E",
+ "question_id": "q41",
+ "pmids": [
+  "37786396",
+  "34370970",
+  "39672540",
+  "36157450"
+ ],
+ "answer": "Across multiple randomized controlled trials and meta-analyses, tirzepatide consistently demonstrates superior body weight reduction and a significantly lower risk of hypoglycemia compared to basal insulin in patients with type 2 diabetes.\n\n**Body Weight:**\n- In SURPASS-6, tirzepatide (pooled) reduced body weight by 9.0 kg, while insulin lispro added to basal insulin increased it by 3.2 kg, yielding an estimated treatment difference of -12.2 kg.\n- In SURPASS-3, all three tirzepatide doses decreased bodyweight (-7.5 kg to -12.9 kg) versus an increase of 2.3 kg with insulin degludec, with estimated treatment differences ranging from -9.8 kg to -15.2 kg.\n- A meta-analysis confirmed greater body weight reductions with tirzepatide than with basal insulins across all doses.\n\n**Hypoglycemia Risk:**\n- In SURPASS-6, hypoglycemia event rates were 0.4 events per patient-year with tirzepatide (pooled) versus 4.4 events per patient-year with insulin lispro.\n- In SURPASS-3, hypoglycemia was reported in only 1–2% of tirzepatide-treated participants versus 7% on insulin degludec.\n- The meta-analysis confirmed that hypoglycemia was less frequent with tirzepatide than with basal insulins.\n- A rapid review and meta-analysis also found that incretin-based therapy (including tirzepatide) added to basal insulin did not increase the risk of hypoglycemia compared to basal insulin alone.",
+ "verdicts": [
+  {
+   "claim": "In SURPASS-6, tirzepatide (pooled) reduced body weight by 9.0 kg while insulin lispro increased it by 3.2 kg, with an estimated treatment difference of -12.2 kg.",
+   "cited_quote": "Estimated mean change from baseline in body weight was -9.0 kg with tirzepatide and 3.2 kg with insulin lispro (estimated treatment difference, -12.2 kg [95% CI, -13.4 to -10.9]).",
+   "source": "37786396",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Estimated mean change from baseline in body weight was -9.0 kg with tirzepatide and 3.2 kg with insulin lispro (estimated treatment difference, -12.2 kg [95% CI, -13.4 to -10.9]).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In SURPASS-3, all three tirzepatide doses decreased bodyweight (-7.5 kg to -12.9 kg), whereas insulin degludec increased bodyweight by 2.3 kg, with estimated treatment differences ranging from -9.8 kg to -15.2 kg.",
+   "cited_quote": "At week 52, from a baseline of 94·3 kg (SD 20·1), all three tirzepatide doses decreased bodyweight (-7·5 kg to -12·9 kg), whereas insulin degludec increased bodyweight by 2·3 kg. The ETD versus insulin degludec ranged from -9·8 kg to -15·2 kg for tirzepatide (p<0·0001 for all tirzepatide doses).",
+   "source": "34370970",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"all three tirzepatide doses decreased bodyweight (-7·5 kg to -12·9 kg), whereas insulin degludec increased bodyweight by 2·3 kg. The ETD versus insulin degludec ranged from -9·8 kg to -15·2 kg for tirzepatide (p<0·0001 for all tirzepatide doses).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A meta-analysis confirmed that greater body weight reductions were observed with tirzepatide than with basal insulins.",
+   "cited_quote": "Greater body weight and blood pressure reductions were observed with tirzepatide than with basal insulins.",
+   "source": "39672540",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Greater body weight and blood pressure reductions were observed with tirzepatide than with basal insulins,\" and this finding comes from a meta-analysis of three randomized controlled trials.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In SURPASS-6, hypoglycemia event rates were 0.4 events per patient-year with tirzepatide (pooled) versus 4.4 events per patient-year with insulin lispro.",
+   "cited_quote": "Hypoglycemia event rates (blood glucose level <54 mg/dL or severe hypoglycemia) were 0.4 events per patient-year with tirzepatide (pooled) and 4.4 events per patient-year with insulin lispro.",
+   "source": "37786396",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Hypoglycemia event rates (blood glucose level <54 mg/dL or severe hypoglycemia) were 0.4 events per patient-year with tirzepatide (pooled) and 4.4 events per patient-year with insulin lispro.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In SURPASS-3, hypoglycemia was reported in only 1–2% of tirzepatide-treated participants versus 7% on insulin degludec.",
+   "cited_quote": "Hypoglycaemia (<54 mg/dL or severe) was reported in five (1%), four (1%), and eight (2%) participants on tirzepatide 5, 10, and 15 mg, respectively, versus 26 (7%) on insulin degludec.",
+   "source": "34370970",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Hypoglycaemia (<54 mg/dL or severe) was reported in five (1%), four (1%), and eight (2%) participants on tirzepatide 5, 10, and 15 mg, respectively, versus 26 (7%) on insulin degludec.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The meta-analysis confirmed that hypoglycemia was less frequent with tirzepatide than with basal insulins.",
+   "cited_quote": "Hypoglycemia was less frequent with tirzepatide.",
+   "source": "39672540",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Hypoglycemia was less frequent with tirzepatide\" compared to basal insulins in the results section of this meta-analysis.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A rapid review and meta-analysis found that incretin-based therapy (including tirzepatide) added to basal insulin did not increase the risk of hypoglycemia compared to rigorously titrated basal insulin.",
+   "cited_quote": "GLP-1 receptor agonists (GLP-1RAs) or Tirzepatide added to basal insulin than rigorously titrated basal insulin significantly ameliorates glucose control... reduces body weight (Δ = -3.95 kg, 95% CI -5.1, -2.79, I2 96%) without increasing the risk of hypoglycemia (RR = 1.01, 95% CI 0.86; 1.18, I2 7.7%).",
+   "source": "36157450",
+   "label": "hallucinated_quote",
+   "faithful": false,
+   "located": false,
+   "locate_score": 72.0,
+   "support": "not_found",
+   "rationale": "Cited quote not found in the retrieved source.",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Tirzepatide provides greater weight loss than GLP-1 receptor agonists, making it particularly promising for managing 'diabesity' in patients previously treated with basal insulin.",
+   "cited_quote": "Tirzepatide provides an impressive weight loss exceeding that observed with GLP-1RAs. Injectable incretin-based therapy plus basal insulin remains a potent and safe therapeutic approach in uncontrolled type 2 diabetes patients previously treated with basal insulin alone.",
+   "source": "36157450",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Tirzepatide provides an impressive weight loss exceeding that observed with GLP-1RAs\" and further notes that \"Tirzepatide is expected to ameliorate the management of 'diabesity' in this usually difficult-to-treat cluster of patients\" (referring to patients previously treated with basal insulin alone).",
+   "confidence": 0.97
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "system": "E",
+ "question_id": "q46",
+ "pmids": [
+  "39569606",
+  "31399438",
+  "37908750",
+  "40189856"
+ ],
+ "answer": "Yes, GLP-1 receptor agonists (GLP-1 RAs) are associated with an increased risk of gallbladder or biliary disease, based on evidence from multiple meta-analyses and randomized controlled trials. This has been demonstrated for liraglutide, semaglutide, and tirzepatide (a dual GIP/GLP-1 RA):\n\n1. **Liraglutide**: The LEADER trial showed a significantly increased risk of acute gallbladder or biliary disease with liraglutide versus placebo, consistent across four categories of events.\n\n2. **Tirzepatide**: Multiple meta-analyses found tirzepatide to be significantly associated with gallbladder/biliary diseases and cholelithiasis compared to placebo or basal insulin, though one analysis in obese individuals without diabetes found no significant biliary risk for tirzepatide specifically.\n\n3. **Semaglutide**: In obese individuals without diabetes, semaglutide significantly increased gallbladder-related disorders, particularly cholelithiasis.\n\nOverall, the evidence suggests that GLP-1 RAs as a class carry an elevated risk of biliary events, though the magnitude varies by agent and population studied.",
+ "verdicts": [
+  {
+   "claim": "Liraglutide was associated with an increased risk of acute gallbladder or biliary disease compared to placebo in the LEADER trial.",
+   "cited_quote": "There was an increased risk of acute gallbladder or biliary disease with liraglutide versus placebo (n = 141 of 4,668 vs. n = 88 of 4,672 patients, respectively; hazard ratio [HR] 1.60; 95% CI 1.23, 2.09; P < 0.001).",
+   "source": "31399438",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"There was an increased risk of acute gallbladder or biliary disease with liraglutide versus placebo (n = 141 of 4,668 vs. n = 88 of 4,672 patients, respectively; hazard ratio [HR] 1.60; 95% CI 1.23, 2.09; P < 0.001).\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "The increased risk of gallbladder or biliary disease with liraglutide appeared consistent across four categories of events.",
+   "cited_quote": "Similar trends were observed for each of the four categories of gallbladder- or biliary tract-related events.",
+   "source": "31399438",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the trial showed an increased risk of gallbladder- or biliary tract-related events with liraglutide versus placebo, which appeared to be consistent across four categories of these events.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Cholecystectomy was performed more frequently in liraglutide-treated patients than in placebo-treated patients.",
+   "cited_quote": "Cholecystectomy was performed more frequently in liraglutide-treated patients (HR 1.56; 95% CI 1.10, 2.20; P = 0.013)",
+   "source": "31399438",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Cholecystectomy was performed more frequently in liraglutide-treated patients (HR 1.56; 95% CI 1.10, 2.20; P = 0.013)\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "A meta-analysis found tirzepatide was significantly associated with gallbladder/biliary diseases and cholelithiasis.",
+   "cited_quote": "tirzepatide was associated with gallbladder/biliary diseases (RR = 1.52; 95%CI: 1.17-1.98; I2 = 0%, P = 0.76) and cholelithiasis (RR = 1.67; 95%CI: 1.14-2.44; I2 = 0%, P = 0.95).",
+   "source": "39569606",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"tirzepatide was associated with gallbladder/biliary diseases (RR = 1.52; 95%CI: 1.17-1.98) and cholelithiasis (RR = 1.67; 95%CI: 1.14-2.44)\" from a meta-analysis of 12 RCTs, with confidence intervals that exclude 1.0, indicating statistical significance.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "No dose-response relationship was found between different doses of tirzepatide and the risk of gallbladder/biliary diseases or cholelithiasis.",
+   "cited_quote": "Subgroup analysis based on the dose of tirzepatide found no dose-response relationship between different doses of tirzepatide and the risk of gallbladder/biliary diseases and cholelithiasis.",
+   "source": "39569606",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage explicitly states: \"Subgroup analysis based on the dose of tirzepatide found no dose-response relationship between different doses of tirzepatide and the risk of gallbladder/biliary diseases and cholelithiasis.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Another systematic review and meta-analysis found the composite of gallbladder or biliary disease was significantly associated with tirzepatide compared with placebo or basal insulin.",
+   "cited_quote": "the composite of gallbladder or biliary disease was significantly associated with tirzepatide compared with placebo or basal insulin (RR 1.97, [95% CI] 1.14 to 3.42; I2 = 0.0%, p = 0.558)",
+   "source": "37908750",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"the composite of gallbladder or biliary disease was significantly associated with tirzepatide compared with placebo or basal insulin (RR 1.97, [95% CI] 1.14 to 3.42; I2 = 0.0%, p = 0.558).\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "Tirzepatide did not significantly increase the risk of pancreatitis compared to control groups.",
+   "cited_quote": "an increased risk of pancreatitis was not found to be significantly associated with tirzepatide (RR 1.46, [95% CI] 0.59 to 3.61; I2 = 0.0%, p = 0.436).",
+   "source": "37908750",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"an increased risk of pancreatitis was not found to be significantly associated with tirzepatide (RR 1.46, [95% CI] 0.59 to 3.61; I2 = 0.0%, p = 0.436)\" when compared to all control groups.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In obese individuals without diabetes, semaglutide significantly increased gallbladder-related disorders, particularly cholelithiasis, by over 2.6 times.",
+   "cited_quote": "Semaglutide increased gallbladder-related disorders, particularly cholelithiasis, by over 2.6 times (95% CI=1.40, 4.82), while tirzepatide showed no significant biliary risk.",
+   "source": "40189856",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide increased gallbladder-related disorders, particularly cholelithiasis, by over 2.6 times (95% CI=1.40, 4.82)\" in a study of \"obese participants without diabetes.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Overall GI adverse events were significantly higher with both semaglutide and tirzepatide compared to placebo in obese individuals without diabetes.",
+   "cited_quote": "Overall GI adverse events were 1.86 times higher with *both* agents (95% CI=1.56, 2.21), with tirzepatide showing a greater risk (RR 2.94, 95% CI=2.61, 3.32) than semaglutide (RR 1.68, 95% CI=1.46, 1.94).",
+   "source": "40189856",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"Overall GI adverse events were 1.86 times higher with *both* agents (95% CI=1.56, 2.21)\" and the conclusion confirms \"both Semaglutide and tirzepatide are associated with increased GI adverse outcomes\" compared to placebo in obese participants without diabetes.",
+   "confidence": 0.99
+  }
+ ]
+}

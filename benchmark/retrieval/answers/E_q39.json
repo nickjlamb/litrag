@@ -1,0 +1,97 @@
+{
+ "system": "E",
+ "question_id": "q39",
+ "pmids": [
+  "34922383",
+  "29397376",
+  "37646192",
+  "30026333"
+ ],
+ "answer": "Across multiple studies, semaglutide consistently lowers HbA1c more than dulaglutide in patients with type 2 diabetes.\n\n1. **SUSTAIN 7 (head-to-head RCT):** Semaglutide at both low (0.5 mg) and high (1.0 mg) doses was superior to dulaglutide (0.75 mg and 1.5 mg, respectively) in reducing HbA1c, with statistically significant estimated treatment differences.\n\n2. **Indirect Treatment Comparison (ITC) of higher doses:** Semaglutide 2.0 mg significantly reduced HbA1c compared to both dulaglutide 3.0 mg and 4.5 mg.\n\n3. **COMING Study (Japanese patients):** HbA1c was significantly lower in the semaglutide group compared to the dulaglutide group at 24 weeks, and the achievement rate of HbA1c <7% was also higher with semaglutide.\n\nHowever, it is worth noting that semaglutide is associated with a higher frequency of gastrointestinal side effects compared to dulaglutide.",
+ "verdicts": [
+  {
+   "claim": "In the SUSTAIN 7 head-to-head trial, semaglutide 0.5 mg reduced HbA1c by 1.5 percentage points versus 1.1 percentage points with dulaglutide 0.75 mg, a statistically significant difference.",
+   "cited_quote": "mean percentage HbA1c was reduced by 1·5 (SE 0·06) percentage points with semaglutide 0·5 mg versus 1·1 (0·05) percentage points with dulaglutide 0·75 mg (estimated treatment difference [ETD] -0·40 percentage points [95% CI -0·55 to -0·25]; p<0·0001)",
+   "source": "29397376",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"mean percentage HbA1c was reduced by 1·5 (SE 0·06) percentage points with semaglutide 0·5 mg versus 1·1 (0·05) percentage points with dulaglutide 0·75 mg (estimated treatment difference [ETD] -0·40 percentage points [95% CI -0·55 to -0·25]; p<0·0001),\" confirming both the specific reductions and statistical significance.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "In the SUSTAIN 7 trial, semaglutide 1.0 mg reduced HbA1c by 1.8 percentage points versus 1.4 percentage points with dulaglutide 1.5 mg, also a statistically significant difference.",
+   "cited_quote": "by 1·8 (0·06) percentage points with semaglutide 1·0 mg versus 1·4 (0·06) percentage points with dulaglutide 1·5 mg (ETD -0·41 percentage points [-0·57 to -0·25]; p<0·0001)",
+   "source": "29397376",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"by 1·8 (0·06) percentage points with semaglutide 1·0 mg versus 1·4 (0·06) percentage points with dulaglutide 1·5 mg (ETD -0·41 percentage points [-0·57 to -0·25]; p<0·0001),\" confirming both the HbA1c reductions and statistical significance.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The SUSTAIN 7 trial concluded that at both low and high doses, semaglutide was superior to dulaglutide in improving glycaemic control.",
+   "cited_quote": "At low and high doses, semaglutide was superior to dulaglutide in improving glycaemic control and reducing bodyweight, enabling a significantly greater number of patients with type 2 diabetes to achieve clinically meaningful glycaemic targets and weight loss, with a similar safety profile.",
+   "source": "29397376",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage's interpretation section directly states: \"At low and high doses, semaglutide was superior to dulaglutide in improving glycaemic control and reducing bodyweight,\" which directly establishes the claim.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "An indirect treatment comparison showed that semaglutide 2.0 mg significantly reduced HbA1c versus dulaglutide 3.0 mg with an ETD of -0.44 percentage points.",
+   "cited_quote": "Semaglutide 2.0 mg significantly reduced HbA1c vs dulaglutide 3.0 mg and 4.5 mg, with estimated treatment differences (ETDs) of -0.44% points (95% credible interval [CrI], -0.68 to -0.19) and -0.28% points (95% CrI, -0.52 to -0.03), respectively.",
+   "source": "34922383",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Semaglutide 2.0 mg significantly reduced HbA1c vs dulaglutide 3.0 mg and 4.5 mg, with estimated treatment differences (ETDs) of -0.44% points (95% credible interval [CrI], -0.68 to -0.19)\" for dulaglutide 3.0 mg, conducted via an indirect treatment comparison (ITC).",
+   "confidence": 1.0
+  },
+  {
+   "claim": "In the COMING study of Japanese patients, HbA1c at 24 weeks was significantly lower in the semaglutide group compared with the dulaglutide group.",
+   "cited_quote": "HbA1c level at 24 weeks was significantly lower in the semaglutide group (7.9 ± 0.5%-6.7 ± 0.5%) compared with the dulaglutide group (8.1 ± 0.6%-7.4 ± 0.8%) (p < .0001)",
+   "source": "37646192",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"HbA1c level at 24 weeks was significantly lower in the semaglutide group (7.9 ± 0.5%-6.7 ± 0.5%) compared with the dulaglutide group (8.1 ± 0.6%-7.4 ± 0.8%) (p < .0001).\"",
+   "confidence": 0.95
+  },
+  {
+   "claim": "In the COMING study, the achievement rate of HbA1c <7% was higher in the semaglutide group.",
+   "cited_quote": "The achievement rate of HbA1c <7% was higher in the semaglutide group (p < .0001).",
+   "source": "37646192",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"The achievement rate of HbA1c <7% was higher in the semaglutide group (p < .0001).\"",
+   "confidence": 0.95
+  },
+  {
+   "claim": "Despite semaglutide's greater HbA1c-lowering effect, the COMING study found that gastrointestinal symptoms were more common with semaglutide than dulaglutide.",
+   "cited_quote": "gastrointestinal symptoms were observed in 13.2% of dulaglutide and 46.3% of semaglutide group (p < .01)",
+   "source": "37646192",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly confirms both parts of the claim: semaglutide showed greater HbA1c reduction (\"HbA1c level at 24 weeks was significantly lower in the semaglutide group\"), and \"gastrointestinal symptoms were observed in 13.2% of dulaglutide and 46.3% of semaglutide group (p < .01),\" confirming GI symptoms were more common with semaglutide.",
+   "confidence": 0.92
+  }
+ ]
+}

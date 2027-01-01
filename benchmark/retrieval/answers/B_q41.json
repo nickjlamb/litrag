@@ -1,0 +1,85 @@
+{
+ "system": "B",
+ "question_id": "q41",
+ "pmids": [
+  "41536268",
+  "36274410",
+  "37786396",
+  "39210008"
+ ],
+ "answer": "Tirzepatide demonstrates substantially greater body weight reduction and a significantly lower risk of hypoglycemia compared with basal (long-acting) insulin in type 2 diabetes, as shown by both individual clinical trials and meta-analyses.\n\n**Body Weight:**\n- In the SURPASS-6 trial, tirzepatide led to a mean body weight reduction of 9.0 kg, while insulin lispro (added to basal insulin) caused a weight *gain* of 3.2 kg, yielding an estimated treatment difference of −12.2 kg in favor of tirzepatide.\n- A meta-analysis of SURPASS-3, SURPASS-4, and SURPASS-AP-Combo found that once-weekly tirzepatide significantly decreased body weight by a weighted mean difference of −10.61 kg compared with daily insulin glargine and degludec.\n\n**Hypoglycemia Risk:**\n- In SURPASS-6, hypoglycemia event rates (blood glucose <54 mg/dL or severe hypoglycemia) were 0.4 events per patient-year with tirzepatide versus 4.4 events per patient-year with insulin lispro — more than a 10-fold difference.\n- The meta-analysis of three phase 3 RCTs confirmed a lower risk of hypoglycemia (defined as blood glucose ≤70 mg/dL) with tirzepatide versus long-acting insulin (RR 0.46, 95% CI 0.28–0.75).\n\nOverall, tirzepatide offers meaningful advantages over basal insulin in both weight management and hypoglycemia safety.",
+ "verdicts": [
+  {
+   "claim": "In the SURPASS-6 trial, the estimated mean change from baseline in body weight was −9.0 kg with tirzepatide and +3.2 kg with insulin lispro, for an estimated treatment difference of −12.2 kg in favor of tirzepatide.",
+   "cited_quote": "Estimated mean change from baseline in body weight was -9.0 kg with tirzepatide and 3.2 kg with insulin lispro (estimated treatment difference, -12.2 kg [95% CI, -13.4 to -10.9]).",
+   "source": "37786396",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Estimated mean change from baseline in body weight was -9.0 kg with tirzepatide and 3.2 kg with insulin lispro (estimated treatment difference, -12.2 kg [95% CI, -13.4 to -10.9]).\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A meta-analysis of three phase 3 RCTs (SURPASS-3, SURPASS-4, SURPASS-AP-Combo) found that once-weekly tirzepatide significantly decreased body weight by a weighted mean difference of −10.61 kg compared with daily long-acting insulin.",
+   "cited_quote": "once-weekly tirzepatide significantly decreased HbA1c (WMD -1.08%, 95% CI (-1.37, -0.78)), 2h-posprandial blood sugar (BS) (WMD -28.19 mg/dL, 95% CI (-44.98, -11.41)), pre-meal BS (WMD -11.86 mg/dL, 95% CI (-22.83, -0.9)), body weight (WMD -10.61 kg, 95% CI (-13.24, -7.97))",
+   "source": "39210008",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Three randomized clinical trials, namely SURPASS-3, SURPASS-4, and SURPASS-AP-Combo...were included\" and \"once-weekly tirzepatide significantly decreased...body weight (WMD -10.61 kg, 95% CI (-13.24, -7.97))\" compared with \"daily insulin glargine and degludec.\"",
+   "confidence": 0.97
+  },
+  {
+   "claim": "In SURPASS-6, hypoglycemia event rates were 0.4 events per patient-year with tirzepatide versus 4.4 events per patient-year with insulin lispro.",
+   "cited_quote": "Hypoglycemia event rates (blood glucose level <54 mg/dL or severe hypoglycemia) were 0.4 events per patient-year with tirzepatide (pooled) and 4.4 events per patient-year with insulin lispro.",
+   "source": "37786396",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Hypoglycemia event rates (blood glucose level <54 mg/dL or severe hypoglycemia) were 0.4 events per patient-year with tirzepatide (pooled) and 4.4 events per patient-year with insulin lispro.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The meta-analysis of three phase 3 RCTs confirmed a significantly lower risk of hypoglycemia (blood glucose ≤70 mg/dL) with tirzepatide compared with long-acting insulin (RR 0.46, 95% CI 0.28–0.75).",
+   "cited_quote": "with a lower risk of hypoglycemia defined as BS ≤ 70 mg/dL (RR 0.46, 95% CI (0.28, 0.75))",
+   "source": "39210008",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states \"a lower risk of hypoglycemia defined as BS ≤ 70 mg/dL (RR 0.46, 95% CI (0.28, 0.75))\" from three randomized clinical trials (SURPASS-3, SURPASS-4, and SURPASS-AP-Combo) comparing tirzepatide with long-acting or ultra-long-acting insulin.",
+   "confidence": 0.97
+  },
+  {
+   "claim": "The dose-dependent superiority of tirzepatide over basal insulin in bodyweight reduction was also confirmed in a meta-analysis of randomized clinical trials.",
+   "cited_quote": "The dose-dependent superiority of tirzepatide was also seen in the bodyweight reduction effect with all comparators.",
+   "source": "36274410",
+   "label": "unsupported",
+   "faithful": false,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "partial",
+   "rationale": "The passage confirms \"The dose-dependent superiority of tirzepatide was also seen in the bodyweight reduction effect with all comparators,\" which includes basal insulin, and the study is a pooled analysis of clinical trials. However, the passage describes it as a \"pooled analysis\" rather than explicitly labeling it a \"meta-analysis of randomized clinical trials,\" providing only partial confirmation of the specific claim's framing.",
+   "confidence": 0.72
+  },
+  {
+   "claim": "In SURPASS-6, tirzepatide's superiority over insulin lispro in HbA1c reduction was achieved without increased hypoglycemia, consistent with its known safety profile.",
+   "cited_quote": "weekly tirzepatide compared with prandial insulin as an additional treatment with insulin glargine demonstrated reductions in HbA1c and body weight with less hypoglycemia.",
+   "source": "37786396",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage states \"statistical superiority was achieved\" for HbA1c reduction with tirzepatide vs insulin lispro, and that \"Hypoglycemia event rates...were 0.4 events per patient-year with tirzepatide (pooled) and 4.4 events per patient-year with insulin lispro,\" confirming superiority in HbA1c reduction with substantially less hypoglycemia.",
+   "confidence": 0.9
+  }
+ ]
+}

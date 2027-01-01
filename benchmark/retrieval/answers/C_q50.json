@@ -1,0 +1,121 @@
+{
+ "system": "C",
+ "question_id": "q50",
+ "pmids": [
+  "24517339",
+  "37161691",
+  "30760125",
+  "22632452"
+ ],
+ "answer": "Yes, SGLT2 inhibitors are associated with an increased risk of genital mycotic infections. Evidence from multiple clinical studies of canagliflozin (an SGLT2 inhibitor) consistently shows higher rates of genital mycotic infections compared to placebo or active controls, in both men and women with type 2 diabetes mellitus (T2DM). Similarly, ertugliflozin, another SGLT2 inhibitor, also shows elevated rates of genital mycotic infections compared to glimepiride. The infections are generally mild to moderate in intensity, respond to standard antifungal treatments, and rarely lead to study discontinuation. Importantly, however, SGLT2 inhibitors do not appear to increase the risk of non-genital skin and soft tissue infections.",
+ "verdicts": [
+  {
+   "claim": "Canagliflozin was associated with higher genital mycotic infection incidence than placebo in both females and males in placebo-controlled studies.",
+   "cited_quote": "In Population 1, genital mycotic infection incidence was higher with canagliflozin 100 and 300 mg than placebo (95% confidence intervals excluded zero) in females (10.4%, 11.4%, 3.2%) and males (4.2%, 3.7%, 0.6%).",
+   "source": "24517339",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"In Population 1, genital mycotic infection incidence was higher with canagliflozin 100 and 300 mg than placebo (95% confidence intervals excluded zero) in females (10.4%, 11.4%, 3.2%) and males (4.2%, 3.7%, 0.6%),\" with Population 1 being the placebo-controlled studies group.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "Genital mycotic infections with canagliflozin were generally mild to moderate in intensity, none were serious, and few led to discontinuation.",
+   "cited_quote": "These were generally mild to moderate in intensity, none were serious, and few led to discontinuation.",
+   "source": "24517339",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"These were generally mild to moderate in intensity, none were serious, and few led to discontinuation.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Most genital mycotic infection events with canagliflozin were treated with antifungal therapies and responded to standard treatments.",
+   "cited_quote": "Most events with canagliflozin were treated with antifungal therapies, and median symptom duration following treatment initiation was similar across groups.",
+   "source": "24517339",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 99.4,
+   "support": "supports",
+   "rationale": "The passage states \"Most events with canagliflozin were treated with antifungal therapies\" and the conclusions confirm \"events were generally mild to moderate in intensity and responded to standard treatments.\"",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Canagliflozin treatment was associated with an increase in vaginal Candida colonization in women with T2DM.",
+   "cited_quote": "Of those with negative cultures at baseline, 31% of canagliflozin and 14% of placebo/sitagliptin subjects converted to positive at week 12 (OR, 2.8; 95% CI, 1.0-7.3 for canagliflozin vs. placebo/sitagliptin).",
+   "source": "22632452",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Canagliflozin treatment was associated with an increase in vaginal colonization with Candida species and in VVAE in women with T2DM.\"",
+   "confidence": 1.0
+  },
+  {
+   "claim": "Canagliflozin was associated with a higher rate of vulvovaginal adverse events compared to placebo/sitagliptin.",
+   "cited_quote": "Two placebo/sitagliptin (3%) and 16 canagliflozin subjects (10%) experienced VVAE.",
+   "source": "22632452",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Two placebo/sitagliptin (3%) and 16 canagliflozin subjects (10%) experienced VVAE,\" clearly showing a higher rate of vulvovaginal adverse events in the canagliflozin group compared to placebo/sitagliptin.",
+   "confidence": 0.99
+  },
+  {
+   "claim": "A positive vaginal culture for Candida at baseline was a significant risk factor for vulvovaginal adverse events in canagliflozin-treated women.",
+   "cited_quote": "Positive vaginal culture for Candida species at baseline was a risk factor for VVAE (OR, 9.1; 95% CI, 2.4-34.0).",
+   "source": "22632452",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"Positive vaginal culture for Candida species at baseline was a risk factor for VVAE (OR, 9.1; 95% CI, 2.4-34.0),\" confirming it was a statistically significant risk factor.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "Ertugliflozin, another SGLT2 inhibitor, was also associated with higher rates of genital mycotic infections compared to glimepiride in both men and women.",
+   "cited_quote": "Genital mycotic infections were reported in 5.3%, 2.6% and 0% of men, respectively, and 9.2%, 12.3% and 1.4% of women, respectively.",
+   "source": "30760125",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states genital mycotic infection rates for ertugliflozin vs. glimepiride: \"Genital mycotic infections were reported in 5.3%, 2.6% and 0% of men, respectively, and 9.2%, 12.3% and 1.4% of women, respectively\" — showing both ertugliflozin doses had higher rates than glimepiride (0% in men, 1.4% in women) for both sexes.",
+   "confidence": 0.98
+  },
+  {
+   "claim": "Canagliflozin did not increase the risk of non-genital skin and soft tissue infections compared to placebo.",
+   "cited_quote": "No difference was observed in non-genital SSTI rates between canagliflozin and placebo (24.0 events/1000 person-years vs. 23.9 events/1000 person-years, respectively; hazard ratio [HR] 0.97, 95% confidence interval [CI] 0.85-1.11; P = 0.70).",
+   "source": "37161691",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 99.6,
+   "support": "supports",
+   "rationale": "The passage directly states \"No difference was observed in non-genital SSTI rates between canagliflozin and placebo (24.0 events/1000 person-years vs. 23.9 events/1000 person-years, respectively; hazard ratio [HR] 0.97, 95% confidence interval [CI] 0.85-1.11; P = 0.70)\" and concludes \"Canagliflozin did not affect risk of non-genital SSTIs or non-genital fungal SSTIs compared with placebo.\"",
+   "confidence": 0.99
+  },
+  {
+   "claim": "The findings suggest that any SGLT2 inhibitor-mediated change in skin microenvironment is unlikely to have meaningful clinical consequences for non-genital infections.",
+   "cited_quote": "These findings suggest that any SGLT2 inhibitor-mediated change in skin microenvironment is unlikely to have meaningful clinical consequences.",
+   "source": "37161691",
+   "label": "supported",
+   "faithful": true,
+   "located": true,
+   "locate_score": 100.0,
+   "support": "supports",
+   "rationale": "The passage directly states: \"These findings suggest that any SGLT2 inhibitor-mediated change in skin microenvironment is unlikely to have meaningful clinical consequences,\" which aligns precisely with the claim, in the context of non-genital SSTIs and fungal infections.",
+   "confidence": 0.99
+  }
+ ]
+}
